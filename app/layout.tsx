@@ -12,6 +12,8 @@ import "./globals.css";
 import "./v2-life.css";
 /* Architecture pass: Menu + location whisper + Atlas root territories */
 import "./orientation.css";
+/* Phase 2.1 — Observatory hub + Atlas presentation botanical atmosphere */
+import "./phase-2-rooms.css";
 
 export const metadata: Metadata = {
   title: {

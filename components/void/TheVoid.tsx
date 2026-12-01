@@ -23,9 +23,133 @@ import {
   type TerritoryWorkTrace,
 } from "@/lib/atlas/territory-landmarks";
 import { TerritoryField } from "@/components/atlas-v1/TerritoryField";
-import { ATLAS_MODELS_DOORWAY } from "@/lib/world/orientation";
+import { TERRAIN_MENU } from "@/lib/world/orientation";
 import { cn } from "@/lib/utils";
 import "@/components/atlas-v1/atlas-field.css";
+import "@/components/atlas-v1/atlas-entrance.css";
+import "@/components/atlas-v1/atlas-landscape.css";
+
+/** Atlas menu doorway — resolved from TERRAIN_MENU to keep a single authored source. */
+const ATLAS_MODELS_DOORWAY =
+  TERRAIN_MENU.find((destination) => destination.href === "/atlas")?.within ?? {
+    label: "Models & instruments",
+    hint: "Explore interactive frameworks.",
+    links: [{ href: "/evolutionary-spiral", label: "Evolutionary Spiral" }],
+  };
+
+/** Intrinsic artwork size — keeps aspect ratio / prevents layout shift */
+const LIVING_FIELD = {
+  width: 1672,
+  height: 941,
+  webp: "/images/atlas/living-field.webp",
+  png: "/images/atlas/living-field.png",
+} as const;
+
+function AtlasLandscapeArt() {
+  return (
+    <picture className="atlas-landscape__media">
+      <source srcSet={LIVING_FIELD.webp} type="image/webp" />
+      <img
+        src={LIVING_FIELD.png}
+        width={LIVING_FIELD.width}
+        height={LIVING_FIELD.height}
+        alt=""
+        decoding="async"
+        fetchPriority="high"
+      />
+    </picture>
+  );
+}
+
+/** Quiet brass compass beneath the orientation lede. */
+function AtlasOrientOrnament() {
+  return (
+    <svg
+      className="atlas-map-head__ornament"
+      viewBox="0 0 48 48"
+      aria-hidden
+    >
+      <circle cx="24" cy="24" r="2.2" fill="currentColor" opacity="0.9" />
+      <circle
+        cx="24"
+        cy="24"
+        r="9"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="0.7"
+        opacity="0.55"
+      />
+      <circle
+        cx="24"
+        cy="24"
+        r="15.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="0.55"
+        strokeDasharray="1.2 3.2"
+        opacity="0.4"
+      />
+      <path
+        d="M24 6.5 L24 12.5 M24 35.5 L24 41.5 M6.5 24 L12.5 24 M35.5 24 L41.5 24"
+        stroke="currentColor"
+        strokeWidth="0.75"
+        strokeLinecap="round"
+        opacity="0.7"
+      />
+      <path
+        d="M12.8 12.8 L16.6 16.6 M31.4 31.4 L35.2 35.2 M35.2 12.8 L31.4 16.6 M16.6 31.4 L12.8 35.2"
+        stroke="currentColor"
+        strokeWidth="0.55"
+        strokeLinecap="round"
+        opacity="0.45"
+      />
+    </svg>
+  );
+}
+
+/**
+ * Subtle locus strands from the central root convergence to each territory.
+ * viewBox maps 0–1000 → stage % so paths share the same box as CSS loci
+ * (independent of artwork object-fit cropping).
+ */
+function AtlasLocusStrands() {
+  return (
+    <svg
+      className="atlas-landscape__strands"
+      viewBox="0 0 1000 1000"
+      preserveAspectRatio="none"
+      aria-hidden
+    >
+      {/* Hub ≈ artwork convergence */}
+      <circle className="atlas-landscape__hub" cx="500" cy="520" r="3.2" />
+      {/* Living systems — upper center (41%, 31%) */}
+      <path
+        className="atlas-landscape__strand"
+        d="M500 520 C 480 450, 450 380, 415 312"
+      />
+      {/* Reality — middle right (67%, 43%) */}
+      <path
+        className="atlas-landscape__strand"
+        d="M500 520 C 570 495, 635 455, 675 432"
+      />
+      {/* Participation — lower right (64%, 70%) */}
+      <path
+        className="atlas-landscape__strand"
+        d="M500 520 C 555 575, 610 645, 645 698"
+      />
+      {/* Meaning — lower left (13%, 71%) */}
+      <path
+        className="atlas-landscape__strand"
+        d="M500 520 C 385 585, 245 670, 138 708"
+      />
+      {/* Time — middle left (10.5%, 46%) */}
+      <path
+        className="atlas-landscape__strand"
+        d="M500 520 C 375 500, 230 480, 112 462"
+      />
+    </svg>
+  );
+}
 
 function usePrefersReducedMotion() {
   const [reduced, setReduced] = useState(false);
@@ -223,7 +347,6 @@ function TerritorySection({
       }}
     >
       <TerritoryField territoryId={territoryId} />
-      <div className="atlas-territory__mark" aria-hidden />
       <div className="atlas-territory__body">
         <button
           type="button"
@@ -243,26 +366,31 @@ function TerritorySection({
             e.stopPropagation();
           }}
         >
-          <h2 id={`territory-${territoryId}`} className="atlas-territory__name">
-            {label}
-          </h2>
-          <p className="atlas-territory__whisper">{whisper}</p>
-          {!inspected && placements.length > 0 && (
-            <p className="atlas-territory__rest-cue" aria-hidden>
-              {openQuestionCount > 0
-                ? openQuestionCount === 1
-                  ? "One living question"
-                  : `${openQuestionCount} living questions`
-                : formingCount === 1
-                  ? "One question forming"
-                  : `${formingCount} questions forming`}
-            </p>
-          )}
-          {!inspected && placements.length === 0 && (
-            <p className="atlas-territory__rest-cue" aria-hidden>
-              Still gathering
-            </p>
-          )}
+          <span className="atlas-territory__locus" aria-hidden>
+            <span className="atlas-territory__mark" />
+          </span>
+          <span className="atlas-territory__copy">
+            <h2 id={`territory-${territoryId}`} className="atlas-territory__name">
+              {label}
+            </h2>
+            <p className="atlas-territory__whisper">{whisper}</p>
+            {!inspected && placements.length > 0 && (
+              <p className="atlas-territory__rest-cue" aria-hidden>
+                {openQuestionCount > 0
+                  ? openQuestionCount === 1
+                    ? "One living question"
+                    : `${openQuestionCount} living questions`
+                  : formingCount === 1
+                    ? "One question forming"
+                    : `${formingCount} questions forming`}
+              </p>
+            )}
+            {!inspected && placements.length === 0 && (
+              <p className="atlas-territory__rest-cue" aria-hidden>
+                Still gathering
+              </p>
+            )}
+          </span>
         </button>
 
         {inspected && (
@@ -346,56 +474,69 @@ export function TheVoid({ onChoose, surface = "threshold" }: Props) {
             !reduced && "the-void-language--enter",
           )}
         >
-          <header className="atlas-map-head">
-            <p className="atlas-map-head__eyebrow">Atlas</p>
-            <h1 className="atlas-map-head__title">Root territories</h1>
-            <p className="atlas-map-head__lede">
-              Permanent regions of inquiry. Beneath them, questions forming now.
-            </p>
-          </header>
-
           <div
-            ref={fieldRef}
-            className="atlas-territories"
-            role="list"
+            className="atlas-field-map atlas-field-map--landscape"
             data-field-active={activeId ? "true" : undefined}
             data-field-open={inspectedId ? "true" : undefined}
           >
-            {ROOT_TERRITORIES.map((territory) => {
-              const inspected = inspectedId === territory.id;
-              const attended =
-                !inspectedId && attentionId === territory.id;
-              const lit = inspected || attended;
-              return (
-                <TerritorySection
-                  key={territory.id}
-                  territoryId={territory.id}
-                  depth={territory.depth}
-                  label={territory.label}
-                  whisper={territory.whisper}
-                  placements={placementsForTerritory(territory.id)}
-                  onChoose={onChoose}
-                  inspected={inspected}
-                  attended={attended}
-                  receded={Boolean(inspectedId) && !inspected}
-                  onAttend={() => {
-                    if (inspectedId) return;
-                    setAttentionId(territory.id);
-                  }}
-                  onLeave={() => {
-                    setAttentionId((id) =>
-                      id === territory.id ? null : id,
-                    );
-                  }}
-                  onToggleInspect={() => {
-                    setAttentionId(null);
-                    setInspectedId((id) =>
-                      id === territory.id ? null : territory.id,
-                    );
-                  }}
-                />
-              );
-            })}
+            <div className="atlas-landscape">
+              <AtlasLandscapeArt />
+              <div className="atlas-landscape__veil" aria-hidden />
+              <AtlasLocusStrands />
+
+              <header className="atlas-map-head atlas-map-head--orient">
+                <p className="atlas-map-head__eyebrow">Atlas</p>
+                <h1 className="atlas-map-head__title">Root Territories</h1>
+                <p className="atlas-map-head__lede">
+                  Permanent regions of inquiry. Beneath them, questions forming
+                  now.
+                </p>
+                <AtlasOrientOrnament />
+              </header>
+
+              <div
+                ref={fieldRef}
+                className="atlas-territories"
+                role="list"
+                data-field-active={activeId ? "true" : undefined}
+                data-field-open={inspectedId ? "true" : undefined}
+              >
+                {ROOT_TERRITORIES.map((territory) => {
+                  const inspected = inspectedId === territory.id;
+                  const attended =
+                    !inspectedId && attentionId === territory.id;
+                  return (
+                    <TerritorySection
+                      key={territory.id}
+                      territoryId={territory.id}
+                      depth={territory.depth}
+                      label={territory.label}
+                      whisper={territory.whisper}
+                      placements={placementsForTerritory(territory.id)}
+                      onChoose={onChoose}
+                      inspected={inspected}
+                      attended={attended}
+                      receded={Boolean(inspectedId) && !inspected}
+                      onAttend={() => {
+                        if (inspectedId) return;
+                        setAttentionId(territory.id);
+                      }}
+                      onLeave={() => {
+                        setAttentionId((id) =>
+                          id === territory.id ? null : id,
+                        );
+                      }}
+                      onToggleInspect={() => {
+                        setAttentionId(null);
+                        setInspectedId((id) =>
+                          id === territory.id ? null : territory.id,
+                        );
+                      }}
+                    />
+                  );
+                })}
+              </div>
+            </div>
           </div>
 
           <nav

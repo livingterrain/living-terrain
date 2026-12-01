@@ -578,8 +578,12 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
   return (
     <div
       ref={shellRef}
-      className="atlas-v1-realm min-h-[100dvh] bg-[#030405] text-ivory"
-      style={{ backgroundColor: "#030405", color: "#ebe6dc", minHeight: "100dvh" }}
+      className="atlas-v1-realm min-h-[100dvh] text-ivory"
+      style={{
+        backgroundColor: "var(--lt-charcoal-green)",
+        color: "var(--lt-ivory)",
+        minHeight: "100dvh",
+      }}
     >
       <div
         className="atlas-v1-wash pointer-events-none fixed inset-0"

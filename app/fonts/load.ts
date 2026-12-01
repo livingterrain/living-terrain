@@ -45,3 +45,47 @@ export const notoSerifHebrew = localFont({
   display: "swap",
   weight: "100 900",
 });
+
+/** Atlas typography prototype — Cormorant Garamond (display) */
+export const cormorantGaramond = localFont({
+  src: [
+    {
+      path: "./CormorantGaramond-latin-variable.woff2",
+      weight: "300 700",
+      style: "normal",
+    },
+    {
+      path: "./CormorantGaramond-latin-italic-variable.woff2",
+      weight: "300 700",
+      style: "italic",
+    },
+  ],
+  variable: "--font-cormorant-garamond",
+  display: "swap",
+});
+
+/** Atlas typography prototype — Cinzel (cartographic labels) */
+export const cinzel = localFont({
+  src: "./Cinzel-latin-variable.woff2",
+  variable: "--font-cinzel",
+  display: "swap",
+  weight: "400 900",
+});
+
+/** Atlas typography prototype — EB Garamond (reading / descriptions) */
+export const ebGaramond = localFont({
+  src: [
+    {
+      path: "./EBGaramond-latin-variable.woff2",
+      weight: "400 800",
+      style: "normal",
+    },
+    {
+      path: "./EBGaramond-latin-italic-variable.woff2",
+      weight: "400 800",
+      style: "italic",
+    },
+  ],
+  variable: "--font-eb-garamond",
+  display: "swap",
+});

@@ -22,6 +22,13 @@
   --lt-cool: #7a8a9a;
   --lt-cool-dim: color-mix(in srgb, #7a8a9a 35%, transparent);
 
+  /* Phase 2.0 — botanical identity (chrome-first; do not alias over legacy tokens) */
+  --lt-charcoal-green: #101715;
+  --lt-forest: #24382e;
+  --lt-moss: #687b62;
+  --lt-brass: #ad9471;
+  --lt-ivory: #e8e1d1;
+
   --lt-rule: color-mix(in srgb, #ebe6dc 8%, transparent);
   --lt-rule-strong: color-mix(in srgb, #ebe6dc 14%, transparent);
 
