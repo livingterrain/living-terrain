@@ -64,6 +64,7 @@ export default async function ThreadPage({ params }: PageProps) {
       }
       navBefore={<AtlasJourneyReturn />}
       returnHref="/essays"
+      returnLabel="Return to Writing"
       variant="library"
     >
       <p>{thread.description}</p>

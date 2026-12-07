@@ -21,6 +21,7 @@ import {
 } from "@/lib/content";
 import type { Book, Project } from "@/lib/content/types";
 import { refFromProject } from "@/lib/relationships";
+import { atlasHrefForQuestionSlug } from "@/lib/atlas/question-links";
 
 interface ChamberPageProps {
   project: Project;
@@ -121,7 +122,7 @@ export function ChamberPage({ project, lead = "A book chamber." }: ChamberPagePr
             <ChamberRelatedEssays essays={relatedEssays} />
             <ChamberConnections
               questions={questions.map((q) => ({
-                href: "/atlas",
+                href: atlasHrefForQuestionSlug(q.slug),
                 title: q.title,
                 subtitle: q.description,
               }))}

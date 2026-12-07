@@ -17,7 +17,7 @@ export default function ThreadsIndexPage() {
       kicker="Thread"
       title="Threads across the work"
       whisper="Recurring patterns, followed across territories."
-      returnLinks={[{ href: "/essays", label: "Return to the shelf" }]}
+      returnLinks={[{ href: "/essays", label: "Writing" }]}
     >
       <ul className="sanctuary-reading__index">
         {THREADS.map((thread) => (

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useId, useState } from "react";
+import { SearchDialog } from "@/components/search/SearchDialog";
 
 /**
  * `also` lists related route prefixes that should mark a room current
@@ -60,6 +61,13 @@ export function SanctuaryNav({
           );
         })}
       </ul>
+
+      <div className="sanctuary-nav__tools">
+        <SearchDialog
+          variant="sanctuary"
+          triggerClassName="sanctuary-nav__search"
+        />
+      </div>
 
       <button
         type="button"

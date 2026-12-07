@@ -2,13 +2,24 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useCallback, useMemo, useState } from "react";
+import { useCallback, useLayoutEffect, useMemo, useState } from "react";
 import { AtlasV1 } from "@/components/atlas-v1/AtlasV1";
 import {
   SanctuaryTerritory,
   formatTerritoryLabel,
 } from "@/components/sanctuary/SanctuaryTerritory";
 import { SanctuaryShell } from "@/components/sanctuary/SanctuaryShell";
+import { SearchDialog } from "@/components/search/SearchDialog";
+import { ATLAS_MODELS_DOORWAY } from "@/lib/world/orientation";
+import {
+  ATLAS_QUESTION_PARAM,
+  parseAtlasQuestionParam,
+} from "@/lib/atlas/question-links";
+import {
+  loadJourneyReturnSnapshot,
+  JOURNEY_RETURN_RESUME_PARAM,
+  JOURNEY_RETURN_RESUME_VALUE,
+} from "@/lib/atlas-v1/journey-return";
 import {
   ROOT_TERRITORIES,
   type RootTerritoryId,
@@ -45,6 +56,25 @@ export function SanctuaryAtlas({
   }, []);
 
   const territories = useMemo(() => ROOT_TERRITORIES, []);
+
+  // Deep links — presentation adapter only; AtlasV1 owns all journey logic.
+  //  /atlas?question=<id>  → open that authored journey (bootstrapQuestionId)
+  //  /atlas?resume=journey → mount AtlasV1, which restores the saved journey
+  //                          from its own `window.location.search` handshake.
+  useLayoutEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (
+      params.get(JOURNEY_RETURN_RESUME_PARAM) === JOURNEY_RETURN_RESUME_VALUE
+    ) {
+      // Only hand off when a valid snapshot exists; otherwise stay in the courtyard.
+      if (loadJourneyReturnSnapshot()) setMode({ kind: "journey" });
+      return;
+    }
+    const questionId = parseAtlasQuestionParam(
+      params.get(ATLAS_QUESTION_PARAM),
+    );
+    if (questionId) setMode({ kind: "journey", questionId });
+  }, []);
 
   if (mode.kind === "journey") {
     return (
@@ -87,9 +117,15 @@ export function SanctuaryAtlas({
             Living Terrain
           </Link>
           <p className="sanctuary-atlas__chrome-place">Atlas</p>
-          <Link href="/essays" className="sanctuary-atlas__chrome-link">
-            Follow on Substack
-          </Link>
+          <div className="sanctuary-atlas__chrome-tools">
+            <SearchDialog
+              variant="sanctuary"
+              triggerClassName="sanctuary-nav__search"
+            />
+            <Link href="/essays" className="sanctuary-atlas__chrome-link">
+              Writing
+            </Link>
+          </div>
         </header>
 
         <div className="sanctuary-atlas__heading">
@@ -130,6 +166,21 @@ export function SanctuaryAtlas({
           </button>
           <Link href="/atlas/charts">Charted maps →</Link>
         </div>
+
+        <nav
+          className="sanctuary-atlas__instruments"
+          aria-label="Models and instruments"
+        >
+          <Link
+            href={ATLAS_MODELS_DOORWAY.links[0].href}
+            className="sanctuary-btn sanctuary-atlas__instruments-link"
+          >
+            Models &amp; Instruments →
+          </Link>
+          <p className="sanctuary-atlas__instruments-hint">
+            {ATLAS_MODELS_DOORWAY.hint} Begin with the Evolutionary Spiral.
+          </p>
+        </nav>
       </div>
     </SanctuaryShell>
   );

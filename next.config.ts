@@ -57,6 +57,22 @@ const nextConfig: NextConfig = {
         destination: "/atlas",
         permanent: true,
       },
+      // Specific question hubs whose text is an authored Atlas journey open that
+      // journey (courtyard reads ?question= → AtlasV1 bootstrapQuestionId).
+      // Mirrors QUESTION_SLUG_TO_JOURNEY in lib/atlas/question-links.ts
+      // (verified by scripts/test-question-links.ts). Temporary (307) so the
+      // mapping can grow without poisoning browser caches.
+      {
+        source: "/questions/what-lies-beneath-perception",
+        destination: "/atlas?question=beneath-perception",
+        permanent: false,
+      },
+      {
+        source: "/questions/how-do-we-inhabit-time",
+        destination: "/atlas?question=inhabit-time",
+        permanent: false,
+      },
+      // Hubs with no authored journey continue to the Atlas entrance.
       {
         source: "/questions/:slug",
         destination: "/atlas",

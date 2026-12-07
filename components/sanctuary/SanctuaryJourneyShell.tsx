@@ -42,7 +42,7 @@ export function SanctuaryJourneyShell({
               className="sanctuary-journey__return"
               onClick={onRequestSanctuaryEntrance}
             >
-              Return to sanctuary Atlas →
+              Return to the Atlas →
             </button>
           ) : (
             <span />
