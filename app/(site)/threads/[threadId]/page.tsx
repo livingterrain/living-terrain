@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { LanternReadingShell } from "@/components/world/LanternReadingShell";
+import { SanctuaryReadingShell } from "@/components/sanctuary";
 import { AtlasJourneyReturn } from "@/components/reading/AtlasJourneyReturn";
 import { ThreadAtlasBridge } from "@/components/reading/ThreadAtlasBridge";
 import { ThreadCoOccurrence } from "@/components/reading/ThreadCoOccurrence";
@@ -43,7 +43,8 @@ export default async function ThreadPage({ params }: PageProps) {
   const essays = getEssaysByThreadId(thread.id);
 
   return (
-    <LanternReadingShell
+    <SanctuaryReadingShell
+      room="thread"
       collection="Thread"
       title={thread.label}
       afterContent={
@@ -66,6 +67,6 @@ export default async function ThreadPage({ params }: PageProps) {
       variant="library"
     >
       <p>{thread.description}</p>
-    </LanternReadingShell>
+    </SanctuaryReadingShell>
   );
 }

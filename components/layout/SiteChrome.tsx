@@ -5,6 +5,27 @@ import { Header } from "@/components/layout/Header";
 import { SoundMuteControl } from "@/components/sound";
 
 /**
+ * Routes that render their own Sanctuary chrome (SanctuaryNav) instead of the
+ * legacy Header. Observatory sub-routes are listed individually — never
+ * `/observatory/*` wholesale — so unmigrated Observatory rooms keep their chrome.
+ */
+const SANCTUARY_READING_PREFIXES = [
+  "/inquiry",
+  "/essays",
+  "/field-notes",
+  "/threads",
+  "/atlas/charts",
+  "/observatory/growing",
+  "/observatory/observations",
+] as const;
+
+function isSanctuaryReading(pathname: string) {
+  return SANCTUARY_READING_PREFIXES.some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`),
+  );
+}
+
+/**
  * Site chrome — TerrainOrientation (Living Terrain + Menu) is the global shell.
  * Sanctuary prototype pages (`/`, `/observatory`, `/atlas`) supply their own chrome.
  */
@@ -14,7 +35,8 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   const sanctuaryShell =
     pathname === "/" ||
     pathname === "/observatory" ||
-    pathname === "/observatory/";
+    pathname === "/observatory/" ||
+    isSanctuaryReading(pathname);
   const bare = atlasJourney;
 
   return (

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withCanonical } from "@/lib/seo";
-import { LanternReadingShell } from "@/components/world/LanternReadingShell";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import { THREADS, threadHref } from "@/lib/threads";
 
 export const metadata: Metadata = withCanonical("/threads", {
@@ -11,21 +11,30 @@ export const metadata: Metadata = withCanonical("/threads", {
 
 export default function ThreadsIndexPage() {
   return (
-    <LanternReadingShell
-      collection="Thread"
+    <SanctuaryRoomShell
+      room="threads"
+      kicker="Thread"
       title="Threads across the work"
-      subtitle="Recurring patterns, followed across territories."
-      returnHref="/essays"
-      variant="library"
+      whisper="Recurring patterns, followed across territories."
+      returnLinks={[{ href: "/essays", label: "Return to the shelf" }]}
     >
-      <ul className="space-y-8">
+      <ul className="sanctuary-reading__index">
         {THREADS.map((thread) => (
           <li key={thread.id}>
-            <Link href={threadHref(thread.id)}>{thread.label}</Link>
-            <p>{thread.description}</p>
+            <Link
+              href={threadHref(thread.id)}
+              className="sanctuary-reading__index-link"
+            >
+              <span className="sanctuary-reading__index-title">
+                {thread.label}
+              </span>
+              <span className="sanctuary-reading__index-note">
+                {thread.description}
+              </span>
+            </Link>
           </li>
         ))}
       </ul>
-    </LanternReadingShell>
+    </SanctuaryRoomShell>
   );
 }

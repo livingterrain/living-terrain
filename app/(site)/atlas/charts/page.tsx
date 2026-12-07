@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
 import Link from "next/link";
 import { AtlasArchive } from "@/components/atlas/AtlasArchive";
-import { Room } from "@/components/environment";
+import { SanctuarySurface } from "@/components/sanctuary";
 
 export const metadata: Metadata = withCanonical("/atlas/charts", {
-  title: "Mapped investigations",
+  title: "Charted maps",
   description:
     "Domains of inquiry and completed investigations hung as cartographic plates in Living Terrain.",
 });
@@ -15,18 +15,17 @@ export const metadata: Metadata = withCanonical("/atlas/charts", {
  */
 export default function AtlasChartsPage() {
   return (
-    <Room kind="atlas">
-      <div className="px-6 pt-10 sm:px-10 lg:px-16">
+    <SanctuarySurface tone="atlas" room="charted-maps">
+      <div className="px-6 pt-8 sm:px-10 lg:px-16">
         <div className="mx-auto max-w-3xl">
-          <Link
-            href="/atlas"
-            className="type-meta transition-colors duration-[1.4s] hover:text-charcoal-muted"
-          >
+          <Link href="/atlas" className="sanctuary-reading__link">
             ← Enter through a question
           </Link>
         </div>
       </div>
-      <AtlasArchive />
-    </Room>
+      <div className="sanctuary-reading__charts">
+        <AtlasArchive />
+      </div>
+    </SanctuarySurface>
   );
 }

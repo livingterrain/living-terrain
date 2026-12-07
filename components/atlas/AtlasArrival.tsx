@@ -5,7 +5,7 @@ export function AtlasArrival() {
   return (
     <header className="px-6 pb-20 pt-10 sm:px-10 sm:pb-28 sm:pt-16 lg:px-16">
       <div className="mx-auto max-w-3xl">
-        <p className="type-chamber">Mapped investigations</p>
+        <p className="type-chamber">Charted maps</p>
 
         <h1 className="type-display mt-8 max-w-2xl text-balance">
           Completed investigations

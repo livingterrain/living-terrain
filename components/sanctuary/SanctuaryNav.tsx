@@ -4,13 +4,25 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useId, useState } from "react";
 
-const LINKS = [
+/**
+ * `also` lists related route prefixes that should mark a room current
+ * (reading surfaces that belong to a room but live at their own routes).
+ */
+const LINKS: readonly {
+  href: string;
+  label: string;
+  also?: readonly string[];
+}[] = [
   { href: "/", label: "Home" },
   { href: "/observatory", label: "Observatory" },
   { href: "/atlas", label: "Atlas" },
-  { href: "/inquiry", label: "The Shelves" },
-  { href: "/essays", label: "Writing" },
-] as const;
+  { href: "/inquiry", label: "The Shelves", also: ["/field-notes"] },
+  { href: "/essays", label: "Writing", also: ["/threads"] },
+];
+
+function isPrefix(pathname: string, prefix: string) {
+  return pathname === prefix || pathname.startsWith(`${prefix}/`);
+}
 
 export function SanctuaryNav({
   tone = "forest",
@@ -37,7 +49,8 @@ export function SanctuaryNav({
           const current =
             link.href === "/"
               ? pathname === "/"
-              : pathname === link.href || pathname.startsWith(`${link.href}/`);
+              : isPrefix(pathname, link.href) ||
+                (link.also?.some((p) => isPrefix(pathname, p)) ?? false);
           return (
             <li key={link.href}>
               <Link href={link.href} aria-current={current ? "page" : undefined}>
