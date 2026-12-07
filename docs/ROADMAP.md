@@ -2,10 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 04.1 Continuity)  
-**Baseline:** Visual checkpoint `e7cc4dc` (recoverable). Living Sanctuary preferred-candidate line: `feature/living-sanctuary-sprint02`.  
-**Sprint 04 report:** `docs/references/sprint-04/SPRINT_04_REPORT.md`.  
-**Sprint 04.1 report:** `docs/references/sprint-04.1/SPRINT_041_REPORT.md`.
+**Last updated:** 2026-12-07 (Sprint 05 Discoverability)  
+**Production:** `main` @ Sanctuary 04.1 (`f638d77` / docs `fe64e72`).  
+**Sprint 05 (local):** `feature/living-sanctuary-sprint05` — `docs/references/sprint-05/SPRINT_05_REPORT.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -126,11 +125,17 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M12 — Sprint 04.1 Feature Recovery / Continuity · **Done** (local)
+### M12 — Sprint 04.1 Feature Recovery / Continuity · **Done** (production)
 
-**Evidence:** `docs/references/sprint-04.1/SPRINT_041_REPORT.md`; click-through 40/40.  
-**Includes:** Sanctuary books/chambers/status states; Substack sync (112); Visual Maps public retirement; DNA search documented not found.  
-**Not included:** production push; O3 identity close; DNA invention / Spiral Living-Systems link pending human.
+**Evidence:** deployed `f638d77`; report `docs/references/sprint-04.1/SPRINT_041_REPORT.md`.
+
+---
+
+### M13 — Sprint 05 Discoverability and Living Connections · **Done** (local feature branch)
+
+**Evidence:** `docs/references/sprint-05/SPRINT_05_REPORT.md`; build + 24/24 click-through.  
+**Includes:** Models & Instruments; Sanctuary search; question deep links; residual chrome; Thread connectivity; orientation proposals.  
+**Not included:** push/deploy; O3 close; author-intro approval.
 
 ---
 

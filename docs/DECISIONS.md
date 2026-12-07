@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 04.1 Continuity)  
+**Last updated:** 2026-12-07 (Sprint 05 Discoverability)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -71,6 +71,9 @@ Journey integration via presentation adapter (not engine rewrite) is in-scope. A
 ### A16 — Visual Maps temporarily retired from public visitor experience
 **Source:** Sprint 04.1 Agent D + human direction.  
 Public links removed; `/visual-maps` redirects to `/inquiry`; source/artwork preserved for restore (`docs/references/sprint-04.1/visual-maps-archive.md`). Does not retire Atlas charted maps or other instruments.
+
+### A17 — Sprint 05 Discoverability and Living Connections authorized
+**Source:** Human instruction (2026-12-07): from production main; restore Spiral entrance + search; residual Sanctuary chrome; content connectivity without inventing claims; orientation proposals; no push/deploy without approval.
 
 ---
 

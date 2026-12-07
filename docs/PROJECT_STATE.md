@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 04.1 production deploy)  
+**Last updated:** 2026-12-07 (Sprint 05 Discoverability — local feature branch)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Production (Verified 2026-12-07)
@@ -11,6 +11,17 @@
 | Deployed commit | `f638d77` on `main` |
 | Vercel deployment | `living-terrain-qs22g2ic1-living-terrain.vercel.app` (Ready, aliased to production) |
 | Rollback tag | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
+
+### Sprint 05 (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint05` |
+| Base | production `fe64e72` |
+| Report | `docs/references/sprint-05/SPRINT_05_REPORT.md` |
+| Highlights | Models & Instruments; Sanctuary search; question deep links; residual chrome; 21 Thread assignments; O3 recommendations |
+| QA | 24/24 click-through; production build pass |
+| Preview | `http://127.0.0.1:3001` |
 
 ---
 
