@@ -133,7 +133,7 @@ Integrity tooling is repaired; human review of Cohesion 3B completeness still op
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
 
 ### O6 — Push / production promotion
-Not decided for `e7cc4dc` or Sprint 01 branches. Agents must not push or deploy without explicit ask.
+**Updated 2026-12-07:** Sprint 04.1 Sanctuary released to production on `main` @ `f638d77` (https://chelseathacker.com) after explicit human deploy request. Rollback tag: `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
 
 ### O7 — Refresh stale corpus counts in canon prose
 **Source:** Sprint 01 Agent C.  
@@ -152,9 +152,9 @@ Question is under r5 but starts at `relationship` (r3). Intentional whitelist, o
 Approve, revise, or reject inferred items before agents treat them as normative.
 
 ### O11 — Living Sanctuary production adoption
-**Source:** Chelsea-approved references + Sprint 02–04 on `feature/living-sanctuary-sprint02`.  
-**Updated (Sprint 04):** Sanctuary is the **preferred candidate** for visitor presentation (A13); Phase 2.3 remains recoverable.  
-Still open: promote to production / merge into primary integration line / retire other presentations?
+**Source:** Chelsea-approved references + Sprint 02–04.1.  
+**Updated (2026-12-07 deploy):** Sanctuary is live on production `main` @ `f638d77`. Phase 2.3 remains recoverable via tag `checkpoint/pre-sanctuary-04.1-prod`.  
+Still open: whether to retire alternate experimental presentations/branches; territory plate acceptance (O14).
 
 ### O12 — Further Sanctuary chrome (residual rooms)
 **Source:** Sprint 04 Surfaces residual.  

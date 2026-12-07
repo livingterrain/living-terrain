@@ -1,7 +1,16 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Living Sanctuary Sprint 04.1 Continuity)  
+**Last updated:** 2026-12-07 (Sprint 04.1 production deploy)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Production (Verified 2026-12-07)
+
+| Item | Value |
+|---|---|
+| Live URL | https://chelseathacker.com |
+| Deployed commit | `f638d77` on `main` |
+| Vercel deployment | `living-terrain-qs22g2ic1-living-terrain.vercel.app` (Ready, aliased to production) |
+| Rollback tag | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
 
 ---
 
