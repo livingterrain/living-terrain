@@ -2,7 +2,8 @@
 
 **Purpose:** Persistent instructions for autonomous agents working in this repository.  
 **Last updated:** 2026-12-07  
-**Checkpoint commit:** `e7cc4dc` — *Establish botanical visual identity and living Atlas foundation*
+**Checkpoint commit:** `e7cc4dc` — *Establish botanical visual identity and living Atlas foundation*  
+**Creative Reference Library:** `docs/references/` (required consultation before creative / architectural / editorial work)
 
 This file does not redefine Living Terrain’s philosophy. Philosophy and world canon already exist. Agents **implement** the world; they do not invent it.
 
@@ -17,14 +18,30 @@ This file does not redefine Living Terrain’s philosophy. Philosophy and world 
 | 3 | `.cursor/rules/living-terrain-atlas-canon.mdc` | World rooms, Atlas types, terminology freeze |
 | 4 | `.cursor/rules/atlas-journey-protected.mdc` | Protected Atlas journey interaction |
 | 5 | `.cursor/rules/substack-essay-import.mdc` | Essay import constraints |
-| 6 | `docs/PROJECT_STATE.md` | Verified current state |
-| 7 | `docs/DECISIONS.md` | Accepted / deferred / open decisions |
-| 8 | `docs/ROADMAP.md` | Software milestones |
-| 9 | `docs/DESIGN_SYSTEM.md` | Visual identity as implemented |
-| 10 | `docs/VISION.md` | Condensed vision pointers (non-normative summary) |
-| 11 | `docs/atlas-2.0-phase-0.md`, `ATLAS_CANONICAL_MAP.md`, First Principles / Editorial docs | Deep canon |
+| 6 | `docs/references/REFERENCE_INDEX.md` + companion reference docs | Creative Reference Library (catalog of approved / exploratory / rejected / awaiting-review materials) |
+| 7 | `docs/PROJECT_STATE.md` | Verified current state |
+| 8 | `docs/DECISIONS.md` | Accepted / deferred / open decisions |
+| 9 | `docs/ROADMAP.md` | Software milestones |
+| 10 | `docs/DESIGN_SYSTEM.md` | Visual identity as implemented |
+| 11 | `docs/VISION.md` | Condensed vision pointers (non-normative summary) |
+| 12 | `docs/atlas-2.0-phase-0.md`, `ATLAS_CANONICAL_MAP.md`, First Principles / Editorial docs | Deep canon |
 
 If sources conflict, prefer **canon rules + PROJECT_STATE + DECISIONS** over older prose roadmaps. The writing roadmap (`LIVING_TERRAIN_ROADMAP.md`) is **editorial**, not a software feature list.
+
+### Creative Reference Library (mandatory before creative / architectural / editorial work)
+
+Before undertaking **creative**, **architectural**, or **editorial** development, agents **must** consult:
+
+| Doc | When |
+|---|---|
+| `docs/references/REFERENCE_INDEX.md` | Always — inventory + classifications + missing materials |
+| `docs/references/CREATIVE_DIRECTION.md` | Visual identity, Atlas landscape, typography, visitor language |
+| `docs/references/INTELLECTUAL_FOUNDATIONS.md` | Philosophy, rooms/types, editorial maps, terminology |
+| `docs/references/EXPERIENCE_PRINCIPLES.md` | Design laws, epistemic modes, protected journeys, recognition |
+
+Then open the **canonical asset/doc paths** listed there (do not invent missing preferences). Folder catalogs: `docs/references/visual/{accepted,inspiration,rejected}/` and `docs/references/writing/`.
+
+Routine mechanical fixes (lint, broken sync scripts, type errors) that do not change visitor presentation or canon may proceed without a full library reread, but must still obey hard constraints below.
 
 ---
 
@@ -67,7 +84,7 @@ If sources conflict, prefer **canon rules + PROJECT_STATE + DECISIONS** over old
 
 When a human approves a milestone (or points to a ROADMAP item as approved):
 
-1. **Orient** — Read PROJECT_STATE, DECISIONS, relevant canon; confirm branch and HEAD.
+1. **Orient** — Read PROJECT_STATE, DECISIONS, relevant canon; for creative/architectural/editorial work also consult `docs/references/` (see Creative Reference Library above); confirm branch and HEAD.
 2. **Scope** — Restate verified goals, out-of-scope items, and approval gates. Stop if creative/architectural ambiguity remains.
 3. **Implement** — Complete the approved milestone end-to-end in-repo. Prefer small, coherent commits only when the human asks for commits.
 4. **Verify** — Run the checks that match the change:
@@ -122,6 +139,7 @@ Do not invent philosophical or design requirements.
 
 | Path | Notes |
 |---|---|
+| `docs/references/` | Creative Reference Library (index + direction + foundations + experience) |
 | `components/void/TheVoid.tsx` | Atlas entrance (Phase 2.3 landscape) |
 | `components/atlas-v1/` | Atlas UI, journeys, landscape/entrance/typography CSS |
 | `lib/atlas/`, `lib/atlas-v1/` | Atlas data + journey layer |
