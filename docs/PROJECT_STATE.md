@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness — local feature branch)  
+**Last updated:** 2026-12-07 (Sprint 05.1 production deploy)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Production (Verified 2026-12-07)
@@ -8,20 +8,22 @@
 | Item | Value |
 |---|---|
 | Live URL | https://chelseathacker.com |
-| Deployed commit | `f638d77` on `main` |
-| Vercel deployment | `living-terrain-qs22g2ic1-living-terrain.vercel.app` (Ready, aliased to production) |
-| Rollback tag | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
+| Deployed commit | `d40ce92` on `main` (Sprint 05.1) |
+| Vercel deployment | `living-terrain-jjocj3p7q-living-terrain.vercel.app` (Ready; aliased to production) |
+| Rollback tag | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72` |
+| Prior rollback | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
+| Prod QA | 11/11 PASS (nav, search, Atlas, journey, Spiral, The Text, About, books, essays; Visual Maps → `/inquiry`) |
+| Aliases | Unchanged (`substack-aliases.json` not modified) |
 
-### Sprint 05.1 (local, not pushed)
+### Sprint 05.1 (shipped to production)
 
 | Item | Value |
 |---|---|
-| Branch | `feature/living-sanctuary-sprint05.1` |
+| Branch | merged via `main` @ `d40ce92` (from `feature/living-sanctuary-sprint05.1`) |
 | Base | Sprint 05 tip `8f07086` |
 | Report | `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md` |
 | Highlights | O3 `same-work` recorded (no aliases); homepage byline + About intro; The Text Sanctuary typography |
-| QA | 32/32 click-through; production build pass |
-| Preview | `http://127.0.0.1:3001` |
+| Local QA | 32/32 click-through; production build pass |
 
 ### Sprint 05 (local predecessor)
 
@@ -236,7 +238,6 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 
 ## Unresolved / watch
 
-- Push/deploy / primary-line merge of Sanctuary (O11); Sprint 05.1 still local.  
 - Four territory plates approval (O14).  
 - Pathway slug policy (O13).  
 - O3 alias / route policy after recorded `same-work` (decisions recorded; aliases not implemented).  

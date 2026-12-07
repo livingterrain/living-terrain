@@ -2,10 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness)  
-**Production:** `main` @ Sanctuary 04.1 (`f638d77` / docs `fe64e72`).  
-**Sprint 05 (local):** `feature/living-sanctuary-sprint05` @ `8f07086`.  
-**Sprint 05.1 (local):** `feature/living-sanctuary-sprint05.1` — `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`.
+**Last updated:** 2026-12-07 (Sprint 05.1 production)  
+**Production:** `main` @ Sprint 05.1 (`d40ce92`); rollback `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`).  
+**Report:** `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -140,11 +139,11 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M14 — Sprint 05.1 Release readiness · **Done** (local feature branch)
+### M14 — Sprint 05.1 Release readiness · **Done** (production)
 
-**Evidence:** `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`; build + 32/32 click-through.  
+**Evidence:** production `main` @ `d40ce92`; `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`; local 32/32 + prod 11/11.  
 **Includes:** O3 `same-work` decisions (no aliases); homepage byline + About intro; The Text Sanctuary typography; Visual Maps remains retired.  
-**Not included:** push/deploy; aliasing / duplicate-route migration.
+**Not included:** aliasing / duplicate-route migration.
 
 ---
 

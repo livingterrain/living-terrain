@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness)  
+**Last updated:** 2026-12-07 (Sprint 05.1 production deploy)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -141,7 +141,7 @@ Evidence: `docs/references/sprint-05.1/o3-verification.md`.
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
 
 ### O6 — Push / production promotion
-**Updated 2026-12-07:** Sprint 04.1 Sanctuary released to production on `main` @ `f638d77` (https://chelseathacker.com) after explicit human deploy request. Rollback tag: `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
+**Updated 2026-12-07 (Sprint 05.1):** Production `main` @ `d40ce92` on https://chelseathacker.com. Rollback tag: `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Prior: Sprint 04.1 @ `f638d77`; tag `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
 
 ### O7 — Refresh stale corpus counts in canon prose
 **Source:** Sprint 01 Agent C.  
@@ -160,8 +160,8 @@ Question is under r5 but starts at `relationship` (r3). Intentional whitelist, o
 Approve, revise, or reject inferred items before agents treat them as normative.
 
 ### O11 — Living Sanctuary production adoption
-**Source:** Chelsea-approved references + Sprint 02–04.1.  
-**Updated (2026-12-07 deploy):** Sanctuary is live on production `main` @ `f638d77`. Phase 2.3 remains recoverable via tag `checkpoint/pre-sanctuary-04.1-prod`.  
+**Source:** Chelsea-approved references + Sprint 02–05.1.  
+**Updated (2026-12-07 Sprint 05.1 deploy):** Sanctuary (through Sprint 05.1) is live on production `main` @ `d40ce92`. Rollback: `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Phase 2.3 remains recoverable via older tags/branches.  
 Still open: whether to retire alternate experimental presentations/branches; territory plate acceptance (O14).
 
 ### O12 — Further Sanctuary chrome (residual rooms)
