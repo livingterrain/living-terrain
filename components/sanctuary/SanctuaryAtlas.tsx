@@ -99,22 +99,26 @@ export function SanctuaryAtlas({
           <div className="sanctuary-atlas__rule" aria-hidden />
         </div>
 
-        <div className="sanctuary-atlas__field" role="list">
+        <ul className="sanctuary-atlas__field">
           {territories.map((territory) => (
-            <button
-              key={territory.id}
-              type="button"
-              className="sanctuary-territory"
-              data-id={territory.id}
-              role="listitem"
-              aria-label={`${formatTerritoryLabel(territory.label)}. ${territory.whisper}`}
-              onClick={() => openTerritory(territory.id)}
-            >
-              <span className="sanctuary-territory__label">{formatTerritoryLabel(territory.label)}</span>
-              <span className="sanctuary-territory__whisper">{territory.whisper}</span>
-            </button>
+            <li key={territory.id}>
+              <button
+                type="button"
+                className="sanctuary-territory"
+                data-id={territory.id}
+                aria-label={`${formatTerritoryLabel(territory.label)}. ${territory.whisper}`}
+                onClick={() => openTerritory(territory.id)}
+              >
+                <span className="sanctuary-territory__label">
+                  {formatTerritoryLabel(territory.label)}
+                </span>
+                <span className="sanctuary-territory__whisper">
+                  {territory.whisper}
+                </span>
+              </button>
+            </li>
           ))}
-        </div>
+        </ul>
 
         <div className="sanctuary-atlas__footer">
           <button

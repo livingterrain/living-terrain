@@ -626,6 +626,9 @@
 .sanctuary-atlas__field {
   position: relative;
   z-index: 2;
+  list-style: none;
+  margin: 0;
+  padding: 0;
   min-height: min(70vh, 38rem);
   margin: 0;
   padding: 0;
