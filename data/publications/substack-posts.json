@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-23T07:38:21.786Z",
+  "generatedAt": "2026-12-07T16:07:00.976Z",
   "posts": [
+    {
+      "guid": "https://livingterrain.substack.com/p/in-case-you-need-me-one-day",
+      "canonicalUrl": "https://livingterrain.substack.com/p/in-case-you-need-me-one-day",
+      "slug": "in-case-you-need-me-one-day",
+      "title": "In Case You Need Me One Day",
+      "subtitle": "On motherhood, writing, and leaving something of ourselves available to the future.",
+      "description": "On motherhood, writing, and leaving something of ourselves available to the future.",
+      "excerpt": "On motherhood, writing, and leaving something of ourselves available to the future.",
+      "publishedAt": "2026-12-07",
+      "publishedTimestamp": "Mon, 07 Dec 2026 15:54:51 GMT",
+      "author": "Chelsea Thacker",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!IaCG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d2a4c27-9ff4-44d9-96f0-70a9cd167a4a_5712x3213.jpeg",
+      "tags": [],
+      "publicationStatus": "published",
+      "postId": "228266745",
+      "essayId": "substack-rss-a8ab105e0961",
+      "essaySlug": "in-case-you-need-me-one-day"
+    },
+    {
+      "guid": "https://livingterrain.substack.com/p/the-evolution-of-what-we-recognize",
+      "canonicalUrl": "https://livingterrain.substack.com/p/the-evolution-of-what-we-recognize",
+      "slug": "the-evolution-of-what-we-recognize",
+      "title": "The Evolution of What We Recognize as Intelligence",
+      "subtitle": "On writing, the ecology of human thought, and the relationship between individual and collective understanding.",
+      "description": "On writing, the ecology of human thought, and the relationship between individual and collective understanding.",
+      "excerpt": "On writing, the ecology of human thought, and the relationship between individual and collective understanding.",
+      "publishedAt": "2026-12-07",
+      "publishedTimestamp": "Mon, 07 Dec 2026 15:40:59 GMT",
+      "author": "Chelsea Thacker",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!Ns2-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda881ad7-91e9-4ec8-bf46-e67de4cf4645_1456x816.png",
+      "tags": [],
+      "publicationStatus": "published",
+      "postId": "228246129",
+      "essayId": "substack-rss-76afacc662ef",
+      "essaySlug": "the-evolution-of-what-we-recognize"
+    },
+    {
+      "guid": "https://livingterrain.substack.com/p/the-resistance-of-reality",
+      "canonicalUrl": "https://livingterrain.substack.com/p/the-resistance-of-reality",
+      "slug": "the-resistance-of-reality",
+      "title": "The Resistance of Reality",
+      "subtitle": "On spiritual orientation, material existence, and the long work of becoming.",
+      "description": "On spiritual orientation, material existence, and the long work of becoming.",
+      "excerpt": "On spiritual orientation, material existence, and the long work of becoming.",
+      "publishedAt": "2026-12-04",
+      "publishedTimestamp": "Fri, 04 Dec 2026 15:33:00 GMT",
+      "author": "Chelsea Thacker",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!U5u-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00e4775b-7e58-464e-a0b7-4c09cb685456_1456x816.png",
+      "tags": [],
+      "publicationStatus": "published",
+      "postId": "227840465",
+      "essayId": "substack-rss-6601c440d634",
+      "essaySlug": "the-resistance-of-reality"
+    },
+    {
+      "guid": "https://livingterrain.substack.com/p/what-if-we-are-studying-the-consequences",
+      "canonicalUrl": "https://livingterrain.substack.com/p/what-if-we-are-studying-the-consequences",
+      "slug": "what-if-we-are-studying-the-consequences",
+      "title": "What If We Are Studying the Consequences?",
+      "subtitle": "On causality, adaptation, and the hidden histories of living systems.",
+      "description": "On causality, adaptation, and the hidden histories of living systems.",
+      "excerpt": "On causality, adaptation, and the hidden histories of living systems.",
+      "publishedAt": "2026-12-01",
+      "publishedTimestamp": "Tue, 01 Dec 2026 14:05:57 GMT",
+      "author": "Chelsea Thacker",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!ErTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d917362-dce0-430e-95e8-f34abcb0ee64_1456x816.png",
+      "tags": [],
+      "publicationStatus": "published",
+      "postId": "227357029",
+      "essayId": "substack-rss-fdb32a707dcf",
+      "essaySlug": "what-if-we-are-studying-the-consequences"
+    },
+    {
+      "guid": "https://livingterrain.substack.com/p/the-safety-to-become-yourself",
+      "canonicalUrl": "https://livingterrain.substack.com/p/the-safety-to-become-yourself",
+      "slug": "the-safety-to-become-yourself",
+      "title": "The Safety to Become Yourself",
+      "subtitle": "On love, loss, and the relationships that shape what becomes possible.",
+      "description": "On love, loss, and the relationships that shape what becomes possible.",
+      "excerpt": "On love, loss, and the relationships that shape what becomes possible.",
+      "publishedAt": "2026-11-23",
+      "publishedTimestamp": "Mon, 23 Nov 2026 16:36:46 GMT",
+      "author": "Chelsea Thacker",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!OLUj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fced0c259-80c0-405b-9eb3-d32cdfc29177_1456x816.png",
+      "tags": [],
+      "publicationStatus": "published",
+      "postId": "226192415",
+      "essayId": "substack-rss-33575e367a6f",
+      "essaySlug": "the-safety-to-become-yourself"
+    },
     {
       "guid": "https://livingterrain.substack.com/p/the-conditions-that-make-us-well",
       "canonicalUrl": "https://livingterrain.substack.com/p/the-conditions-that-make-us-well",
@@ -17,7 +107,8 @@
       "tags": [],
       "publicationStatus": "published",
       "essayId": "substack-rss-7e77a97060fc",
-      "essaySlug": "the-conditions-that-make-us-well"
+      "essaySlug": "the-conditions-that-make-us-well",
+      "postId": "226050680"
     },
     {
       "guid": "https://livingterrain.substack.com/p/the-capacity-to-become",
@@ -34,7 +125,8 @@
       "tags": [],
       "publicationStatus": "published",
       "essayId": "substack-rss-cbdfd6b68e44",
-      "essaySlug": "the-capacity-to-become"
+      "essaySlug": "the-capacity-to-become",
+      "postId": "225795243"
     },
     {
       "guid": "https://livingterrain.substack.com/p/the-body-is-telling-a-story",
@@ -51,7 +143,8 @@
       "tags": [],
       "publicationStatus": "published",
       "essayId": "substack-rss-00bbe3220eaa",
-      "essaySlug": "the-body-is-telling-a-story"
+      "essaySlug": "the-body-is-telling-a-story",
+      "postId": "224302148"
     },
     {
       "guid": "https://livingterrain.substack.com/p/the-conditions-of-capacity",
@@ -68,7 +161,8 @@
       "tags": [],
       "publicationStatus": "published",
       "essayId": "substack-rss-7c05f2359961",
-      "essaySlug": "the-conditions-of-capacity"
+      "essaySlug": "the-conditions-of-capacity",
+      "postId": "224299305"
     },
     {
       "guid": "https://livingterrain.substack.com/p/the-resistance-that-makes-us",

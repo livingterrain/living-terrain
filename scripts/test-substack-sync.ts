@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { getEssayReadSource, getEssayReadUrl } from "../lib/content";
+import { fetchCompleteSubstackArchive } from "../lib/content-sync/substack-archive";
 import { materializeSubstackPost } from "../lib/content-sync/materialize-essays";
 import { fetchSubstackRss, SUBSTACK_RSS_HEADERS, syncSubstackRegistry } from "../lib/content-sync/sync";
 import type { Essay } from "../lib/content/types";
@@ -190,7 +191,36 @@ assert.deepEqual(withFieldNotes.skipped, ["field-note-001", "field-note-002"]);
 assert.equal(withFieldNotes.registry.posts.some((post) => post.slug.startsWith("field-note-")), false);
 assert.ok(withFieldNotes.registry.posts.some((post) => post.slug === "the-future-rarely-arrives-from-nowhere"));
 
-console.log("test-substack-sync A–O OK");
+// P. Archive pagination handles the cursor-based `{ posts, nextCursor }` shape (and the legacy bare-array shape).
+const archiveRaw = (id: number, slug: string, date: string) => ({
+  id,
+  title: slug,
+  canonical_url: `https://livingterrain.substack.com/p/${slug}`,
+  slug,
+  post_date: `${date}T12:00:00.000Z`,
+  description: "A described post.",
+  audience: "everyone",
+  type: "newsletter",
+});
+const cursorRequests: string[] = [];
+const cursorPages: Record<string, unknown> = {
+  "": { posts: Array.from({ length: 12 }, (_, i) => archiveRaw(100 - i, `a-${i}`, "2026-12-01")), nextCursor: "c1" },
+  c1: { posts: [archiveRaw(1, "last", "2026-01-01")], nextCursor: null },
+};
+const cursorArchive = await fetchCompleteSubstackArchive("https://livingterrain.substack.com", async (input) => {
+  const url = new URL(String(input));
+  assert.equal(url.searchParams.has("offset"), false, "cursor mode must not send offset");
+  cursorRequests.push(url.searchParams.get("cursor") ?? "");
+  return new Response(JSON.stringify(cursorPages[url.searchParams.get("cursor") ?? ""]), { status: 200 });
+});
+assert.equal(cursorArchive.posts.length, 13);
+assert.deepEqual(cursorRequests, ["", "c1"]);
+const legacyArchive = await fetchCompleteSubstackArchive("https://livingterrain.substack.com", async () =>
+  new Response(JSON.stringify([archiveRaw(5, "legacy", "2026-01-02")]), { status: 200 }),
+);
+assert.equal(legacyArchive.posts.length, 1);
+
+console.log("test-substack-sync A–P OK");
 }
 
 main().catch((error) => {
