@@ -1,0 +1,196 @@
+/*
+ * Sanctuary chrome for instrument rooms (The Text, Evolutionary Spiral) and
+ * residual surfaces (Search). Presentation only.
+ *
+ * Instruments keep their own layout, behaviour and CSS. This file only
+ *   1. supplies the Sanctuary forest field behind them,
+ *   2. re-binds legacy colour tokens (scoped to `.sanctuary-instrument`) so the
+ *      instruments resolve to Sanctuary cream / gold / forest instead of the
+ *      older cool-grey palette, and
+ *   3. nudges the arrival heading to the Sanctuary display face.
+ * It does NOT touch type scale, spacing, hit targets, or instrument geometry.
+ */
+
+.sanctuary-instrument {
+  /* Legacy token bridge — same mapping as `.sanctuary-reading`, colours only. */
+  --color-charcoal: var(--sanctuary-cream);
+  --color-charcoal-muted: color-mix(in srgb, var(--sanctuary-cream) 84%, var(--sanctuary-fern));
+  --color-charcoal-faint: color-mix(in srgb, var(--sanctuary-cream) 64%, var(--sanctuary-forest-deep));
+  --color-ivory: var(--sanctuary-cream);
+  --color-rule: color-mix(in srgb, var(--sanctuary-gold) 46%, var(--sanctuary-forest-deep));
+  --color-rule-light: color-mix(in srgb, var(--sanctuary-gold) 58%, var(--sanctuary-forest-deep));
+  --color-gold: var(--sanctuary-gold-soft);
+  --color-gold-muted: var(--sanctuary-gold);
+  --color-gold-faint: color-mix(in srgb, var(--sanctuary-gold) 82%, var(--sanctuary-forest-deep));
+  --color-forest: var(--sanctuary-gold-soft);
+  --color-forest-muted: var(--sanctuary-gold);
+  --color-forest-faint: var(--sanctuary-gold);
+  --color-forest-light: var(--sanctuary-gold-soft);
+
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  overflow-x: clip;
+  color: var(--sanctuary-cream);
+  background-color: var(--sanctuary-forest-deep);
+  background-image:
+    radial-gradient(
+      ellipse 70% 38% at 78% 0%,
+      color-mix(in srgb, var(--sanctuary-moss) 46%, transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 52% 34% at 4% 62%,
+      color-mix(in srgb, var(--sanctuary-olive) 30%, transparent),
+      transparent 72%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sanctuary-forest) 40%, var(--sanctuary-forest-deep)),
+      var(--sanctuary-forest-deep)
+    );
+  -webkit-font-smoothing: antialiased;
+}
+
+.sanctuary-instrument a:focus-visible,
+.sanctuary-instrument button:focus-visible {
+  outline-color: var(--sanctuary-gold);
+}
+
+/* The Text — Observatory “Witness” tokens, bound to Sanctuary colour. */
+.sanctuary-instrument .threshold-room--observatory {
+  --obs-ink: var(--sanctuary-cream);
+  --obs-body: color-mix(in srgb, var(--sanctuary-cream) 88%, var(--sanctuary-fern));
+  --obs-muted: color-mix(in srgb, var(--sanctuary-cream) 72%, var(--sanctuary-forest-deep));
+  --obs-faint: color-mix(in srgb, var(--sanctuary-cream) 58%, var(--sanctuary-forest-deep));
+  --obs-status: color-mix(in srgb, var(--sanctuary-cream) 62%, var(--sanctuary-forest-deep));
+  --obs-question: color-mix(in srgb, var(--sanctuary-cream) 78%, var(--sanctuary-fern));
+  --obs-accent: var(--sanctuary-gold-soft);
+  --obs-rule: color-mix(in srgb, var(--sanctuary-gold) 30%, var(--sanctuary-forest-deep));
+  --obs-gold-whisper: var(--sanctuary-gold);
+}
+
+/* Arrival heading — Sanctuary display face (size/spacing stay the instrument's own). */
+.sanctuary-instrument .world-arrival h1,
+.sanctuary-instrument .obs-arrival h1,
+.sanctuary-instrument .obs-studio__file-title {
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+}
+
+/* Instrument glass — the older cool-navy panels become forest glass. */
+.sanctuary-instrument .obs-room-tone__btn {
+  background: color-mix(in srgb, var(--sanctuary-forest-deep) 82%, transparent);
+}
+
+.sanctuary-instrument .obs-room-tone__panel {
+  background: color-mix(in srgb, var(--sanctuary-forest-deep) 94%, transparent);
+}
+
+.sanctuary-instrument .obs-text-compare__select {
+  background: color-mix(in srgb, var(--sanctuary-forest-deep) 84%, transparent);
+}
+
+/* ───────────────────────────  Search  ─────────────────────────── */
+
+.sanctuary-search {
+  display: block;
+}
+
+.sanctuary-search__field {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0;
+  font-family: var(--sanctuary-reading);
+  font-size: clamp(1.2rem, 2.4vw, 1.4rem);
+  line-height: 1.4;
+  color: var(--sanctuary-cream);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 46%, transparent);
+  border-radius: 0;
+  outline: none;
+  transition: border-color 0.5s var(--sanctuary-ease);
+}
+
+.sanctuary-search__field::placeholder {
+  font-style: italic;
+  color: color-mix(in srgb, var(--sanctuary-cream) 54%, var(--sanctuary-forest-deep));
+}
+
+.sanctuary-search__field:focus-visible {
+  border-bottom-color: var(--sanctuary-gold-soft);
+  outline: 2px solid var(--sanctuary-gold);
+  outline-offset: 4px;
+}
+
+.sanctuary-search__field::-webkit-search-cancel-button {
+  filter: invert(0.85) sepia(0.4);
+}
+
+.sanctuary-search__status {
+  margin: 1.6rem 0 0;
+  font-style: italic;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--sanctuary-cream) 66%, var(--sanctuary-forest-deep));
+}
+
+.sanctuary-search__results {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sanctuary-search__result {
+  border-top: 1px solid color-mix(in srgb, var(--sanctuary-gold) 22%, transparent);
+}
+
+.sanctuary-search__result:last-child {
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 22%, transparent);
+}
+
+.sanctuary-search__link {
+  display: block;
+  padding: 1.25rem 0;
+}
+
+.sanctuary-search__type {
+  margin: 0;
+  font-family: var(--sanctuary-label);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-search__title {
+  margin: 0.4rem 0 0;
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  line-height: 1.2;
+  color: var(--sanctuary-cream);
+  transition: color 0.5s var(--sanctuary-ease);
+}
+
+.sanctuary-search__excerpt {
+  margin: 0.45rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: color-mix(in srgb, var(--sanctuary-cream) 78%, var(--sanctuary-fern));
+}
+
+.sanctuary-search__link:hover .sanctuary-search__title,
+.sanctuary-search__link:focus-visible .sanctuary-search__title {
+  color: var(--sanctuary-gold-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sanctuary-search__field,
+  .sanctuary-search__title {
+    transition: none;
+  }
+}

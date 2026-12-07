@@ -24,6 +24,10 @@ const SANCTUARY_READING_PREFIXES = [
   "/join",
   "/observatory/growing",
   "/observatory/observations",
+  "/observatory/the-text",
+  "/evolutionary-spiral",
+  "/search",
+  "/themes",
 ] as const;
 
 function isSanctuaryReading(pathname: string) {

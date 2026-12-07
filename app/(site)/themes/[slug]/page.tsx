@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
-import { Thread } from "@/components/thread";
 import { RealmExperience } from "@/components/realms";
-import { TextLink } from "@/components/design-system";
-import { FadeIn } from "@/components/motion/FadeIn";
+import { SanctuaryReadingShell, SanctuaryShell } from "@/components/sanctuary";
 import { ThemeThreadContinuation } from "@/components/reading/ThemeThreadContinuation";
 import { getAllThemes, getThemeBySlug } from "@/lib/content";
 import { getThemeHub, isImmersiveRealm } from "@/lib/realms";
@@ -40,7 +36,11 @@ export default async function ThemePage({ params }: PageProps) {
   if (isImmersiveRealm(slug)) {
     const hub = getThemeHub(slug);
     if (hub) {
-      return <RealmExperience hub={hub} />;
+      return (
+        <SanctuaryShell>
+          <RealmExperience hub={hub} />
+        </SanctuaryShell>
+      );
     }
   }
 
@@ -48,30 +48,17 @@ export default async function ThemePage({ params }: PageProps) {
     NODE_WHISPERS[theme.id] ?? "A path through the terrain";
 
   return (
-    <Room kind="reading">
-      <RoomThreshold kind="reading" title={theme.title} whisper={whisper}>
-        {theme.description && (
-          <p className="type-lead mt-4 text-base sm:text-lg">{theme.description}</p>
-        )}
-        <ThemeThreadContinuation themeSlug={theme.slug} />
-      </RoomThreshold>
-
-      <section className="pb-32 pt-10 sm:pb-40">
-        <Container narrow>
-          <FadeIn>
-            <Thread
-              nodeRef={refFromTheme(theme)}
-              returnHref={`/themes/${theme.slug}`}
-            />
-          </FadeIn>
-
-          <div className="mt-16 border-t border-rule/50 pt-8">
-            <TextLink href="/" className="type-body text-sm">
-              ← Return to the threshold
-            </TextLink>
-          </div>
-        </Container>
-      </section>
-    </Room>
+    <SanctuaryReadingShell
+      room="theme"
+      collection="Theme"
+      title={theme.title}
+      subtitle={whisper}
+      nodeRef={refFromTheme(theme)}
+      returnHref={`/themes/${theme.slug}`}
+      returnLinks={[{ href: "/", label: "Return to the threshold" }]}
+      afterContent={<ThemeThreadContinuation themeSlug={theme.slug} />}
+    >
+      {theme.description && <p>{theme.description}</p>}
+    </SanctuaryReadingShell>
   );
 }

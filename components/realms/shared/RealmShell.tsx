@@ -44,10 +44,14 @@ export function RealmShell({
       >
         <TerrainLink
           href="/"
-          className="text-[0.6875rem] tracking-[0.08em] transition-opacity duration-700 hover:opacity-80"
-          style={{ color: config.palette.textMuted }}
+          className="text-[0.6875rem] uppercase tracking-[0.18em] transition-opacity duration-700 hover:opacity-80"
+          style={{
+            color: config.palette.textMuted,
+            /* Sanctuary label face when the page supplies SanctuaryShell; legacy otherwise. */
+            fontFamily: "var(--sanctuary-label, inherit)",
+          }}
         >
-          ← The map
+          ← Return to the threshold
         </TerrainLink>
       </motion.header>
 

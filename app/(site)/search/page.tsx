@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
 import { SearchPageClient } from "@/components/search/SearchPageClient";
-import { PageHeader } from "@/components/layout/PageHeader";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 
 export const metadata: Metadata = withCanonical("/search", {
   robots: { index: false, follow: false },
@@ -11,13 +11,14 @@ export const metadata: Metadata = withCanonical("/search", {
 
 export default function SearchPage() {
   return (
-    <>
-      <PageHeader
-        label="Discover"
-        title="Search"
-        description="Search across all writing — essays, books, questions, and field notes."
-      />
+    <SanctuaryRoomShell
+      room="search"
+      kicker="Discover"
+      title="Search"
+      whisper="Search across all writing — essays, books, questions, and field notes."
+      returnLinks={[{ href: "/", label: "Back to the terrain" }]}
+    >
       <SearchPageClient />
-    </>
+    </SanctuaryRoomShell>
   );
 }

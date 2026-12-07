@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
 import { EvolutionarySpiralPage } from "@/components/evolutionary-spiral";
+import { SanctuaryInstrumentShell } from "@/components/sanctuary";
 import { SPIRAL_COPY } from "@/lib/evolutionary-spiral";
 
 export const metadata: Metadata = withCanonical("/evolutionary-spiral", {
@@ -9,5 +10,9 @@ export const metadata: Metadata = withCanonical("/evolutionary-spiral", {
 });
 
 export default function EvolutionarySpiralRoutePage() {
-  return <EvolutionarySpiralPage />;
+  return (
+    <SanctuaryInstrumentShell room="evolutionary-spiral">
+      <EvolutionarySpiralPage />
+    </SanctuaryInstrumentShell>
+  );
 }
