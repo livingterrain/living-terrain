@@ -14,7 +14,7 @@ Caveat: in Next.js dev, `notFound()` / `redirect()` on streamed pages can report
 | `/observatory/observations` | Redirect to hub | **FIXED** | `redirect("/observatory#obs-field")` → ObservatoryV1 Field observations |
 | `/observatory/observations/[slug]` | Observation detail | OK | Unchanged |
 | `/observatory/the-text` | The text | OK | Pathway linked |
-| `/observatory/threads` | — | **STILL soft-404** | Unlinked; Sanctuary pathway uses `/threads` instead |
+| `/observatory/threads` | — | **STILL soft-404** (Sprint 03) → redirect to `/threads` in Sprint 04 | Unlinked; see `../sprint-04/threads-consolidation.md` |
 | `/threads` | Thread index | **FIXED** | From `THREADS` vocabulary |
 | `/threads/[threadId]` | Thread page | OK | Click-through PASS |
 | `/atlas` | Sanctuary courtyard | OK | No Phase 2.3 Void / living-field on entrance |
@@ -37,5 +37,5 @@ Caveat: in Next.js dev, `notFound()` / `redirect()` on streamed pages can report
 ## Remaining (not blockers for entrance→journey continuity)
 
 - SanctuaryShell not yet applied to `/inquiry`, `/essays`, `/atlas/charts`, Observatory reading shells  
-- `/observatory/threads` soft-404 (unlinked)  
+- ~~`/observatory/threads` soft-404~~ → redirects to `/threads` (Sprint 04)  
 - Per-territory artwork beyond Living Systems  
