@@ -4,7 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useMemo, useState } from "react";
 import { AtlasV1 } from "@/components/atlas-v1/AtlasV1";
-import { SanctuaryLivingSystems } from "@/components/sanctuary/SanctuaryLivingSystems";
+import {
+  SanctuaryTerritory,
+  formatTerritoryLabel,
+} from "@/components/sanctuary/SanctuaryTerritory";
 import { SanctuaryShell } from "@/components/sanctuary/SanctuaryShell";
 import {
   ROOT_TERRITORIES,
@@ -53,44 +56,13 @@ export function SanctuaryAtlas({
     );
   }
 
-  if (mode.kind === "territory" && mode.id === "r1-living-systems") {
+  if (mode.kind === "territory") {
     return (
-      <SanctuaryLivingSystems
+      <SanctuaryTerritory
+        territoryId={mode.id}
         onBack={backToEntrance}
         onEnterJourney={enterJourney}
       />
-    );
-  }
-
-  if (mode.kind === "territory") {
-    const t = territories.find((item) => item.id === mode.id);
-    return (
-      <SanctuaryShell>
-        <div className="lt-sanctuary sanctuary-territory-page">
-          <div className="sanctuary-territory-hero">
-            <div>
-              <p className="sanctuary-crumb">
-                <button type="button" onClick={backToEntrance}>
-                  Atlas
-                </button>
-                {" / "}
-                {t?.label}
-              </p>
-              <h1 className="sanctuary-territory-hero__title">{t?.label}</h1>
-              <p className="sanctuary-territory-hero__whisper">{t?.whisper}</p>
-              <p style={{ marginTop: "1.25rem" }}>
-                <button
-                  type="button"
-                  className="sanctuary-btn"
-                  onClick={() => enterJourney()}
-                >
-                  Enter living journeys →
-                </button>
-              </p>
-            </div>
-          </div>
-        </div>
-      </SanctuaryShell>
     );
   }
 
@@ -134,10 +106,10 @@ export function SanctuaryAtlas({
               className="sanctuary-territory"
               data-id={territory.id}
               role="listitem"
-              aria-label={`${territory.label}. ${territory.whisper}`}
+              aria-label={`${formatTerritoryLabel(territory.label)}. ${territory.whisper}`}
               onClick={() => openTerritory(territory.id)}
             >
-              <span className="sanctuary-territory__label">{territory.label}</span>
+              <span className="sanctuary-territory__label">{formatTerritoryLabel(territory.label)}</span>
               <span className="sanctuary-territory__whisper">{territory.whisper}</span>
             </button>
           ))}
