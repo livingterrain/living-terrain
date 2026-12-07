@@ -685,3 +685,195 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ═════════════════════════════════════════════════════════════════════════
+ * Sprint 04.1 — legacy surfaces brought into Sanctuary
+ * Books, book (map) pages, chambers, structure sections, questions, quotations,
+ * about, join, and the not-found / error / loading states.
+ * Presentation only; content components are unchanged.
+ * ═════════════════════════════════════════════════════════════════════════ */
+
+/* Cards / plaques that were authored as pale `ivory` panels on the old light
+   rooms. On Sanctuary they become a quiet moss tint with a gold hairline. */
+.sanctuary-reading:is(
+    [data-room="chamber"],
+    [data-room="book"],
+    [data-room="books"],
+    [data-room="question"],
+    [data-room="questions"],
+    [data-room="structure-section"]
+  )
+  :is([class*="bg-ivory"], [class*="from-ivory"]) {
+  background-image: none;
+  background-color: color-mix(in srgb, var(--sanctuary-forest) 82%, var(--sanctuary-olive));
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 30%, transparent);
+}
+
+.sanctuary-reading:is(
+    [data-room="chamber"],
+    [data-room="book"],
+    [data-room="books"],
+    [data-room="question"],
+    [data-room="questions"]
+  )
+  a:is([class*="bg-ivory"], [class*="from-ivory"]):is(:hover, :focus-visible),
+.sanctuary-reading:is([data-room="chamber"], [data-room="question"], [data-room="questions"])
+  .group:is(:hover, :focus-visible)
+  [class*="bg-ivory"] {
+  background-color: color-mix(in srgb, var(--sanctuary-forest) 68%, var(--sanctuary-olive));
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 55%, transparent);
+}
+
+/* Timeline / strata dots keep their small round shape. */
+.sanctuary-reading:is([data-room="chamber"], [data-room="questions"]) .rounded-full[class*="bg-ivory"] {
+  background-color: var(--sanctuary-gold);
+  border-color: var(--sanctuary-gold-soft);
+}
+
+/* Book (map) page */
+.sanctuary-reading__book {
+  position: relative;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 9vh, 5.5rem) clamp(1.25rem, 5vw, 2.5rem) clamp(4rem, 10vh, 6.5rem);
+}
+
+/* Prose blocks authored directly in a page (About) */
+.sanctuary-reading__text {
+  font-size: clamp(1.14rem, 1.9vw, 1.26rem);
+  line-height: 1.78;
+  color: var(--lantern-body);
+}
+
+.sanctuary-reading__text > p {
+  margin: 0;
+}
+
+.sanctuary-reading__text > p + p {
+  margin-top: 1.5rem;
+}
+
+.sanctuary-reading__text a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--sanctuary-gold) 45%, transparent);
+  text-underline-offset: 0.2em;
+}
+
+/* Join invitation */
+.sanctuary-reading__room--join {
+  padding-top: clamp(4rem, 12vh, 7rem);
+}
+
+/* "Further in the chamber" list (structure sections) */
+.sanctuary-reading__continue {
+  margin-top: clamp(2.25rem, 6vh, 3.25rem);
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sanctuary-rule);
+}
+
+.sanctuary-reading__continue ul {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.sanctuary-reading__continue-link {
+  display: block;
+  padding: 0.7rem 0;
+  min-height: 2.75rem;
+}
+
+.sanctuary-reading__continue-title {
+  display: block;
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+  font-size: clamp(1.3rem, 2.4vw, 1.5rem);
+  line-height: 1.25;
+  color: var(--sanctuary-cream);
+  transition: color 220ms var(--sanctuary-ease);
+}
+
+.sanctuary-reading__continue-link:hover .sanctuary-reading__continue-title,
+.sanctuary-reading__continue-link:focus-visible .sanctuary-reading__continue-title {
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-reading__continue-meta {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 1rem;
+  color: var(--lantern-meta);
+}
+
+/* Books shelf */
+.sanctuary-reading[data-room="books"] .shelf-book h2 {
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+}
+
+.sanctuary-reading[data-room="books"] .shelf-book p.type-meta {
+  font-family: var(--sanctuary-label);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* ── Status surfaces: not-found · error · loading ── */
+.sanctuary-status {
+  display: flex;
+  min-height: 60vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.sanctuary-status__dot {
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 999px;
+  background: var(--sanctuary-gold);
+  opacity: 0.55;
+}
+
+.sanctuary-reading__action {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 1.08rem;
+  min-height: 2.75rem;
+  color: var(--sanctuary-gold-soft);
+  cursor: pointer;
+  text-align: left;
+  transition: color 220ms var(--sanctuary-ease);
+}
+
+.sanctuary-reading__action:hover,
+.sanctuary-reading__action:focus-visible {
+  color: var(--sanctuary-cream);
+}
+
+/* A not-found surface carries its own Sanctuary nav — hide the legacy header
+   that the site chrome would otherwise add for unmigrated route prefixes. */
+body:has([data-room="not-found"]) header.world-presence,
+body:has([data-room="route-error"]) header.world-presence {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sanctuary-status__dot {
+    animation: sanctuary-status-breath 3.6s ease-in-out infinite;
+  }
+}
+
+@keyframes sanctuary-status-breath {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
