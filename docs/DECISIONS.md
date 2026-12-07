@@ -138,8 +138,20 @@ Evidence: `docs/references/sprint-05.1/o3-verification.md`.
 **Still open (separate approval):** aliases, `EXCLUDED_DUPLICATE_SLUGS` removal, duplicate-route redirect policy, whether Atlas e66 title should follow the live published title. Recording a decision does not merge or re-route.
 
 ### O4 — Medium-only republication backlog
-**Source:** Cohesion notes + Sprint 01 review.  
-74 Medium-only Atlas essays historically listed; sequencing not decided. Date-only unmatched candidates: e7, e67, e71, e74, e96 (e66 overlaps O3).
+**Source:** Cohesion notes + Sprint 01 review + Sprint 07 WS C.  
+74 Medium inventory rows historically listed; Sprint 07 confirms *The Ancient Purpose of Looking Up* has no Substack registry edition (high-priority queue). Sequencing for the broader Medium-only set still undecided. See `docs/references/sprint-07/WS_C_PUBLICATION_RECONCILIATION.md`.
+
+### O15 — Sprint 07 homepage / Observatory copy proposals
+**Source:** Sprint 07 WS A.  
+Rotate featured investigations from recent Substack titles; soften “Open” while notebooks are empty; optional homepage lede revision.
+
+### O16 — The Text question + intro revision
+**Source:** Sprint 07 WS D.  
+Adopt “What lies beneath the words we inherit?” and drafted landing copy — or revise. Not implemented.
+
+### O17 — The Celestial Terrain instrument
+**Source:** Sprint 07 WS D brief.  
+Whether/when to build; Observatory vs Atlas home; Visual Maps restore vs migrate; relation to *Looking Up* republication. Not built.
 
 ### O5 — When to deepen Observatory creatively
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
