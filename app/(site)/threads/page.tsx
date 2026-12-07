@@ -6,7 +6,8 @@ import { THREADS, threadHref } from "@/lib/threads";
 
 export const metadata: Metadata = withCanonical("/threads", {
   title: "Threads",
-  description: "Recurring patterns followed across the work.",
+  description:
+    "Essay Threads — recurring patterns followed across the writing and territories of the work.",
 });
 
 export default function ThreadsIndexPage() {
