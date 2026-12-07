@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SanctuaryNav } from "@/components/sanctuary/SanctuaryNav";
+import { SanctuaryShell } from "@/components/sanctuary/SanctuaryShell";
 import { getTerritoryMatrix } from "@/lib/atlas/territory-landmarks";
 import { VOID_QUESTIONS } from "@/lib/atlas-v1/questions";
 import type { AtlasV1QuestionId } from "@/lib/atlas-v1/content";
@@ -25,6 +26,7 @@ export function SanctuaryLivingSystems({
   });
 
   return (
+    <SanctuaryShell>
     <div className="lt-sanctuary sanctuary-territory-page">
       <SanctuaryNav />
       <header className="sanctuary-territory-hero">
@@ -59,7 +61,7 @@ export function SanctuaryLivingSystems({
           />
         </div>
 
-        <div className="sanctuary-territory-body__panel">
+        <div className="sanctuary-territory-body__panel sanctuary-surface--parchment">
           <section className="sanctuary-panel-block" aria-labelledby="living-questions">
             <h2 id="living-questions">Living questions</h2>
             <ul className="sanctuary-panel-list">
@@ -152,5 +154,6 @@ export function SanctuaryLivingSystems({
         </div>
       </div>
     </div>
+    </SanctuaryShell>
   );
 }

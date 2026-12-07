@@ -1,4 +1,5 @@
 export { SanctuaryNav } from "./SanctuaryNav";
+export { SanctuaryShell } from "./SanctuaryShell";
 export { SanctuaryHome } from "./SanctuaryHome";
 export { SanctuaryObservatory } from "./SanctuaryObservatory";
 export { SanctuaryAtlas } from "./SanctuaryAtlas";

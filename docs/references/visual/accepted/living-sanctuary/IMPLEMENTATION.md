@@ -17,8 +17,15 @@
 ## Design system
 
 - Tokens + layout: `app/sanctuary.css`
-- Fonts: Cormorant Garamond, EB Garamond, Cinzel (Atlas layout) + Source Serif UI variable where available
+- Font shell: `SanctuaryShell` applies next/font CSS variables (`--font-cormorant-garamond`, `--font-eb-garamond`, `--font-cinzel`) so stacks resolve; without it, undefined vars invalidate `font-family` and Inter wins
+- Display: Cormorant Garamond · Editorial/body: EB Garamond · Institutional labels: Cinzel
 - Nav: `SanctuaryNav` — native links; illustrative reference labels mapped to real rooms (`/inquiry` = The Shelves)
+
+## Sprint 02.1 fidelity notes
+
+- Fixed font inheritance; browser-verified computed families (Cormorant / EB Garamond / Cinzel)
+- Olive undertones + CSS surface grain on panels; parchment editorial column on Living Systems
+- Atlas veil lightened; territory titles pathway-aligned; entrance whispers SR-only (titles match reference)
 
 ## Constraints honored
 
