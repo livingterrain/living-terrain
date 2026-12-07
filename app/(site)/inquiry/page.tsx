@@ -6,7 +6,7 @@ import { getAllMaps, getAllEssays } from "@/lib/content";
 
 export const metadata: Metadata = withCanonical("/inquiry", {
   title: "The Shelves",
-  description: "Books, essays, and visual maps — work made for Living Terrain.",
+  description: "Books and essays — work made for Living Terrain.",
 });
 
 export default function InquiryPage() {

@@ -21,7 +21,7 @@ export const ATLAS_DATA: AtlasData = {
     name: "Living Terrain",
     title: "Living Terrain",
     description:
-      "Living Terrain is the evolving body of work of Chelsea M. Thacker — essays, books, and visual maps, and the relationships that connect them.",
+      "Living Terrain is the evolving body of work of Chelsea M. Thacker — essays, books, and the relationships that connect them.",
     url: "https://chelseathacker.com",
     author: "Chelsea M. Thacker",
     substackUrl: "https://livingterrain.substack.com",

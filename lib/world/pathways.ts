@@ -20,7 +20,7 @@ export const PATHWAYS: WorldPathway[] = [
   {
     href: "/inquiry",
     label: "The shelves",
-    hint: "Books, essays, and visual maps",
+    hint: "Books and essays",
   },
   {
     href: "/observatory",

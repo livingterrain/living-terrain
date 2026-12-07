@@ -38,6 +38,20 @@ const nextConfig: NextConfig = {
         destination: "/inquiry",
         permanent: false,
       },
+      // Sprint 04.1 — Visual Maps temporarily retired from public view.
+      // Source preserved in lib/visual-maps, components/visual-maps,
+      // app/(site)/visual-maps, public/images/maps/astrology.
+      // Restore: see docs/references/sprint-04.1/visual-maps-archive.md
+      {
+        source: "/visual-maps",
+        destination: "/inquiry",
+        permanent: false,
+      },
+      {
+        source: "/visual-maps/:path*",
+        destination: "/inquiry",
+        permanent: false,
+      },
       {
         source: "/questions",
         destination: "/atlas",

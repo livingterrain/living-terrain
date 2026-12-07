@@ -112,6 +112,7 @@ function buildRegistry(): CanonicalObject[] {
     });
   }
 
+  // Visual Maps: retired from public view (Sprint 04.1); kept as archived objects.
   for (const collection of getVisualMapCollections()) {
     objects.push({
       id: collection.slug,
@@ -119,7 +120,7 @@ function buildRegistry(): CanonicalObject[] {
       title: collection.title,
       route: collectionHref(collection.slug),
       sourceModule: VISUAL_MAPS_MODULE,
-      visibility: "public",
+      visibility: "archived",
     });
     for (const plate of collection.items) {
       objects.push({
@@ -128,7 +129,7 @@ function buildRegistry(): CanonicalObject[] {
         title: plate.title,
         route: plateHref(collection.slug, plate.slug),
         sourceModule: VISUAL_MAPS_MODULE,
-        visibility: "public",
+        visibility: "archived",
         collectionId: collection.slug,
       });
     }
