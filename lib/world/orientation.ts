@@ -46,7 +46,7 @@ export const TERRAIN_MENU: readonly MenuDestination[] = [
   {
     href: "/inquiry",
     label: "The Shelves",
-    hint: "Books, essays, and visual maps.",
+    hint: "Books and essays.",
   },
   {
     href: "/observatory",
