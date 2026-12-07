@@ -1,0 +1,513 @@
+/* ═══════════════════════════════════════════════════════════
+   Phase 2.2 — Atlas entrance spatial field
+   Mycelial / cartographic composition for root territories.
+   Scoped to Atlas void entrance only. Does not touch journey
+   logic, Evolutionary Spiral, homepage, or Observatory.
+   ═══════════════════════════════════════════════════════════ */
+
+.atlas-field-map {
+  --atlas-entrance-ivory: var(--lt-ivory, #e8e1d1);
+  --atlas-entrance-brass: var(--lt-brass, #ad9471);
+  --atlas-entrance-moss: var(--lt-moss, #687b62);
+  --atlas-entrance-forest: var(--lt-forest, #24382e);
+  --atlas-entrance-charcoal: var(--lt-charcoal-green, #101715);
+
+  position: relative;
+  width: 100%;
+  margin: 0 auto 2.75rem;
+  isolation: isolate;
+}
+
+.the-void-language--territories .atlas-field-map,
+.the-void-language--territories .atlas-field-map .atlas-territories,
+.the-void-language--territories .atlas-field-map .atlas-territory__inspect,
+.the-void-language--territories .atlas-field-map .atlas-territory__q-btn,
+.the-void-language--territories .atlas-field-map .atlas-territory__trace-link {
+  pointer-events: auto;
+}
+
+/* Widen language column only for the spatial Atlas entrance */
+.the-void-language--territories:has(.atlas-field-map) {
+  max-width: min(68rem, 94vw);
+}
+
+.the-void-language--territories:has(.atlas-field-map) .atlas-map-head {
+  max-width: 34rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+
+.the-void-language--territories:has(.atlas-field-map) .atlas-map-head__lede {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ——— Cartographic / mycelial web (decorative) ——— */
+
+.atlas-field-map__web {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: visible;
+  color: var(--atlas-entrance-moss);
+  opacity: 0.72;
+  transition: opacity 0.85s cubic-bezier(0.38, 0.02, 0.42, 1);
+}
+
+.atlas-field-map[data-field-open="true"] .atlas-field-map__web {
+  opacity: 0.22;
+}
+
+.atlas-field-map__orbit {
+  fill: none;
+  stroke: color-mix(in srgb, var(--atlas-entrance-moss) 28%, transparent);
+  stroke-width: 0.9;
+  vector-effect: non-scaling-stroke;
+}
+
+.atlas-field-map__orbit--soft {
+  stroke: color-mix(in srgb, var(--atlas-entrance-brass) 16%, transparent);
+  stroke-dasharray: 2 7;
+}
+
+.atlas-field-map__contour {
+  fill: none;
+  stroke: color-mix(in srgb, var(--atlas-entrance-forest) 55%, var(--atlas-entrance-moss));
+  stroke-width: 0.7;
+  opacity: 0.35;
+  vector-effect: non-scaling-stroke;
+}
+
+.atlas-field-map__strand {
+  fill: none;
+  stroke: color-mix(in srgb, var(--atlas-entrance-moss) 48%, var(--atlas-entrance-brass));
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  opacity: 0.7;
+  vector-effect: non-scaling-stroke;
+  transition: opacity 0.7s cubic-bezier(0.38, 0.02, 0.42, 1),
+    stroke 0.7s cubic-bezier(0.38, 0.02, 0.42, 1);
+}
+
+.atlas-field-map__strand--secondary {
+  stroke: color-mix(in srgb, var(--atlas-entrance-forest) 35%, var(--atlas-entrance-moss));
+  stroke-width: 0.95;
+  opacity: 0.48;
+}
+
+.atlas-field-map[data-field-active="true"] .atlas-field-map__strand {
+  opacity: 0.72;
+}
+
+.atlas-field-map__node {
+  fill: color-mix(in srgb, var(--atlas-entrance-brass) 55%, var(--atlas-entrance-ivory));
+  opacity: 0.55;
+}
+
+.atlas-field-map__hub {
+  pointer-events: none;
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  z-index: 0;
+  width: 5.5rem;
+  height: 5.5rem;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.85s cubic-bezier(0.38, 0.02, 0.42, 1),
+    transform 0.85s cubic-bezier(0.38, 0.02, 0.42, 1);
+}
+
+.atlas-field-map[data-field-open="true"] .atlas-field-map__hub {
+  opacity: 0.28;
+  transform: translate(-50%, -50%) scale(0.86);
+}
+
+.atlas-field-map__hub-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--atlas-entrance-brass) 28%, transparent);
+  box-shadow: 0 0 28px color-mix(in srgb, var(--atlas-entrance-forest) 35%, transparent);
+}
+
+.atlas-field-map__hub-core {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--atlas-entrance-brass) 70%, var(--atlas-entrance-ivory));
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--atlas-entrance-ivory) 18%, transparent),
+    0 0 22px color-mix(in srgb, var(--atlas-entrance-brass) 30%, transparent);
+}
+
+.atlas-field-map__hub-label {
+  position: absolute;
+  top: calc(100% + 0.55rem);
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: 0.625rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--atlas-entrance-ivory) 38%, transparent);
+}
+
+/* Territories sit above the web */
+.atlas-field-map .atlas-territories {
+  position: relative;
+  z-index: 1;
+}
+
+/* ——— Desktop / large tablet: spatial field ——— */
+/* Landscape mode (Phase 2.3) uses atlas-landscape.css instead. */
+
+@media (min-width: 900px) {
+  .atlas-field-map:not(.atlas-field-map--landscape) {
+    min-height: 34rem;
+    margin-bottom: 3.25rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territories {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-rows: minmax(7.5rem, auto) minmax(8.5rem, auto) minmax(7.5rem, auto);
+    column-gap: 1rem;
+    row-gap: 1.35rem;
+    min-height: 32rem;
+    align-items: start;
+  }
+
+  /* Override stacked list geometry from orientation.css */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory {
+    display: block;
+    width: 100%;
+    max-width: 17.5rem;
+    padding: 0.85rem 0.9rem 1rem;
+    border-radius: 0.15rem;
+    background: color-mix(in srgb, var(--atlas-entrance-charcoal) 28%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-moss) 12%, transparent);
+    transition:
+      opacity 0.85s cubic-bezier(0.38, 0.02, 0.42, 1),
+      transform 0.85s cubic-bezier(0.38, 0.02, 0.42, 1),
+      background 0.85s cubic-bezier(0.38, 0.02, 0.42, 1),
+      box-shadow 0.85s cubic-bezier(0.38, 0.02, 0.42, 1);
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__mark {
+    position: absolute;
+    top: 1.15rem;
+    left: 0.95rem;
+    margin-top: 0;
+    z-index: 2;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__body {
+    padding-left: 1.1rem;
+  }
+
+  /* Living systems — north */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r1-living-systems"] {
+    grid-column: 4 / 10;
+    grid-row: 1;
+    justify-self: center;
+    align-self: start;
+  }
+
+  /* Reality / structure — northeast */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r2-reality-structure"] {
+    grid-column: 9 / 13;
+    grid-row: 2;
+    justify-self: end;
+    align-self: center;
+  }
+
+  /* Participation — southeast */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r3-participation"] {
+    grid-column: 8 / 13;
+    grid-row: 3;
+    justify-self: end;
+    align-self: end;
+  }
+
+  /* Meaning / orientation — southwest */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r4-meaning-orientation"] {
+    grid-column: 1 / 5;
+    grid-row: 3;
+    justify-self: start;
+    align-self: end;
+  }
+
+  /* Time / emergence — northwest */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r5-time-emergence"] {
+    grid-column: 1 / 5;
+    grid-row: 2;
+    justify-self: start;
+    align-self: center;
+  }
+
+  /* Soft presence on attention */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-attended="true"],
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory:focus-within {
+    background: color-mix(in srgb, var(--atlas-entrance-forest) 42%, transparent);
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-brass) 22%, transparent),
+      0 0 34px color-mix(in srgb, var(--atlas-entrance-forest) 28%, transparent);
+    transform: translateY(-2px);
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-attended="true"] .atlas-territory__rest-cue,
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory:focus-within .atlas-territory__rest-cue {
+    color: color-mix(in srgb, var(--atlas-entrance-brass) 55%, var(--atlas-entrance-ivory));
+  }
+
+  /* OPEN: compact constellation of neighbors + focus plate */
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] {
+    min-height: 0;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.85rem 1.15rem;
+    min-height: 0;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territory {
+    position: relative;
+    top: auto;
+    left: auto;
+    max-width: 10.5rem;
+    padding: 0.55rem 0.65rem 0.65rem;
+    order: 1;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__whisper,
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__rest-cue,
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__field {
+    display: none;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__name {
+    font-size: 0.875rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territory[data-inspected="true"] {
+    flex: 1 1 100%;
+    order: 2;
+    max-width: 36rem;
+    margin-top: 1.15rem;
+    padding: 1.35rem 1.4rem 1.65rem;
+    background: color-mix(in srgb, var(--atlas-entrance-forest) 38%, transparent);
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-brass) 26%, transparent),
+      0 0 48px color-mix(in srgb, var(--atlas-entrance-forest) 32%, transparent);
+    transform: none;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-field-map__hub {
+    display: none;
+  }
+}
+
+/* ——— Mid widths: softened spatial map ——— */
+
+@media (min-width: 640px) and (max-width: 899px) {
+  .atlas-field-map:not(.atlas-field-map--landscape) {
+    min-height: 28rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territories {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.35rem 1.5rem;
+    min-height: 26rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory {
+    display: block;
+    max-width: none;
+    padding: 0.75rem 0.8rem 0.9rem;
+    border-radius: 0.15rem;
+    background: color-mix(in srgb, var(--atlas-entrance-charcoal) 24%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-moss) 12%, transparent);
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__mark {
+    position: absolute;
+    top: 1.05rem;
+    left: 0.85rem;
+    margin-top: 0;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__body {
+    padding-left: 1.05rem;
+  }
+
+  /* Living systems spans top as the primary northern zone */
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r1-living-systems"] {
+    grid-column: 1 / -1;
+    max-width: 22rem;
+    justify-self: center;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r5-time-emergence"] {
+    grid-column: 1;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r2-reality-structure"] {
+    grid-column: 2;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r4-meaning-orientation"] {
+    grid-column: 1;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-territory="r3-participation"] {
+    grid-column: 2;
+  }
+
+  .atlas-field-map__hub {
+    top: 42%;
+    width: 4.25rem;
+    height: 4.25rem;
+    opacity: 0.85;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territories {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    min-height: 0;
+  }
+
+  .atlas-field-map[data-field-open="true"] .atlas-territory[data-receded="true"] {
+    max-width: none;
+    padding: 0.45rem 0.55rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__whisper,
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"]
+    .atlas-territory[data-receded="true"]
+    .atlas-territory__rest-cue {
+    display: none;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territory[data-inspected="true"] {
+    order: -1;
+    padding: 1.1rem 1.15rem 1.35rem;
+    background: color-mix(in srgb, var(--atlas-entrance-forest) 36%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-brass) 24%, transparent);
+  }
+}
+
+/* ——— Small viewports: mapped spine, not a plain TOC ——— */
+
+@media (max-width: 639px) {
+  .the-void-language--territories:has(.atlas-field-map) .atlas-map-head {
+    text-align: left;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .the-void-language--territories:has(.atlas-field-map) .atlas-map-head__lede {
+    margin-left: 0;
+  }
+
+  .atlas-field-map {
+    margin-bottom: 2.25rem;
+    padding-left: 0.35rem;
+  }
+
+  .atlas-field-map__web {
+    opacity: 0.32;
+    left: -0.5rem;
+    width: calc(100% + 1rem);
+  }
+
+  .atlas-field-map__hub {
+    display: none;
+  }
+
+  .atlas-field-map .atlas-territories {
+    display: flex;
+    flex-direction: column;
+    gap: 1.55rem;
+    padding: 0.35rem 0 0.35rem 1.15rem;
+    border-left: 1px solid color-mix(in srgb, var(--atlas-entrance-moss) 28%, transparent);
+    box-shadow: inset 2px 0 12px color-mix(in srgb, var(--atlas-entrance-forest) 18%, transparent);
+  }
+
+  .atlas-field-map .atlas-territory {
+    display: grid;
+    grid-template-columns: 0.75rem 1fr;
+    gap: 0.75rem;
+    padding: 0.35rem 0.15rem 0.45rem;
+    margin-left: 0;
+  }
+
+  .atlas-field-map .atlas-territory:nth-child(even) {
+    margin-left: 0.85rem;
+  }
+
+  .atlas-field-map .atlas-territory:nth-child(odd) {
+    margin-left: 0.15rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__mark {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-top: 0.55rem;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory__body {
+    padding-left: 0;
+  }
+
+  .atlas-field-map[data-field-open="true"] .atlas-territory[data-receded="true"] {
+    opacity: 0.42;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape)[data-field-open="true"] .atlas-territory[data-inspected="true"] {
+    margin-left: 0;
+    padding: 0.85rem 0.65rem 1.1rem;
+    background: color-mix(in srgb, var(--atlas-entrance-forest) 30%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas-entrance-brass) 18%, transparent);
+  }
+}
+
+/* ——— Reduced motion ——— */
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-field-map__web,
+  .atlas-field-map__hub,
+  .atlas-field-map__strand,
+  .atlas-field-map .atlas-territory {
+    transition: none !important;
+  }
+
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory[data-attended="true"],
+  .atlas-field-map:not(.atlas-field-map--landscape) .atlas-territory:focus-within {
+    transform: none;
+  }
+}

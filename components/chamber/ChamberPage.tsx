@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import {
   ChamberBegin,
@@ -10,7 +11,7 @@ import {
   ChamberThemes,
   ChamberWhy,
 } from "@/components/chamber";
-import { Room } from "@/components/environment";
+import { SanctuarySurface } from "@/components/sanctuary";
 import { Thread } from "@/components/thread";
 import {
   getCurrentEdition,
@@ -41,7 +42,7 @@ export function ChamberPage({ project, lead = "A book chamber." }: ChamberPagePr
   const chamberRoute = `/chambers/${project.slug}`;
 
   return (
-    <Room kind="chamber">
+    <SanctuarySurface tone="atlas" room="chamber">
       <header className="relative border-b border-rule/40 px-6 py-24 sm:px-10 sm:py-32 lg:py-40">
         <Container narrow>
           <p className="type-lead text-base sm:text-lg">{lead}</p>
@@ -77,21 +78,21 @@ export function ChamberPage({ project, lead = "A book chamber." }: ChamberPagePr
               <ChamberFieldJournal url={project.purchaseUrl} />
             )}
             <p className="type-body text-[0.875rem] text-charcoal-muted">
-              <a
+              <Link
                 href={`/atlas/${project.slug}`}
                 className="transition-colors duration-[1.2s] hover:text-charcoal"
               >
                 ← Return to the book
-              </a>
+              </Link>
               <span className="mx-2 text-charcoal-faint/60" aria-hidden="true">
                 ·
               </span>
-              <a
+              <Link
                 href="/inquiry"
                 className="transition-colors duration-[1.2s] hover:text-charcoal"
               >
                 The Shelves
-              </a>
+              </Link>
             </p>
           </div>
         </Container>
@@ -139,6 +140,6 @@ export function ChamberPage({ project, lead = "A book chamber." }: ChamberPagePr
           </div>
         </Container>
       </div>
-    </Room>
+    </SanctuarySurface>
   );
 }

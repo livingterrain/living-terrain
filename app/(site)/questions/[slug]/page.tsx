@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import { QuestionHubRoom } from "@/components/rooms";
 import { Thread } from "@/components/thread";
 import { QuietDiscovery } from "@/components/reading/QuietDiscovery";
@@ -42,25 +41,18 @@ export default async function QuestionPage({ params }: PageProps) {
   const discoveryCue = pickDiscoveryCue(nodeRef);
 
   return (
-    <Room kind="pathways">
-      <RoomThreshold kind="pathways" title={question.title}>
-        {question.subtitle && (
-          <p className="type-lead mt-4 text-base sm:text-lg">{question.subtitle}</p>
-        )}
-      </RoomThreshold>
-
-      <section className="pb-24 pt-8 sm:pb-32">
-        <Container narrow>
-          <QuestionHubRoom hub={hub} />
-          <TerrainConnectionInvite nodeRef={nodeRef} className="mt-10" />
-          <Thread
-            nodeRef={nodeRef}
-            returnHref={`/questions/${question.slug}`}
-          />
-        </Container>
-      </section>
-
+    <SanctuaryRoomShell
+      room="question"
+      tone="atlas"
+      kicker="Question"
+      title={question.title}
+      whisper={question.subtitle}
+      returnLinks={[{ href: "/questions", label: "Questions" }]}
+    >
+      <QuestionHubRoom hub={hub} />
+      <TerrainConnectionInvite nodeRef={nodeRef} className="mt-10" />
+      <Thread nodeRef={nodeRef} returnHref={`/questions/${question.slug}`} />
       {discoveryCue && <QuietDiscovery nodeRef={nodeRef} cue={discoveryCue} />}
-    </Room>
+    </SanctuaryRoomShell>
   );
 }

@@ -1,0 +1,216 @@
+# Living Terrain — Project State
+
+**Last updated:** 2026-12-07 (Living Sanctuary Sprint 04.1 Continuity)  
+**Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+---
+
+## Verified — git / branch
+
+| Item | Value |
+|---|---|
+| Visual checkpoint | `e7cc4dc` — Establish botanical visual identity and living Atlas foundation |
+| Docs framework checkpoint | `c3b0a4f` — docs: establish autonomous agent knowledge framework |
+| Active docs branch | `feature/atlas-dimensional-environment` @ `c3b0a4f` (+ Sprint 01 state-doc commit if present) |
+| Checkpoint also on | `feature/living-observatory-homepage` (ahead of origin locally at `e7cc4dc` last verified) |
+| Stack | Next.js 15 App Router, React 19, Turbopack local dev on `127.0.0.1:3001` |
+
+### Sprint 01 worktrees (local, not pushed)
+
+| Workstream | Branch | Tip | Worktree |
+|---|---|---|---|
+| Engineering integrity | `sprint01/engineering-integrity` | `0892765` | `../living-terrain-sprint01-engineering` |
+| Atlas architecture | `sprint01/atlas-architecture` | `4639cea` | `../living-terrain-sprint01-atlas` |
+| Content integrity | `sprint01/content-integrity` | `7f622a7` | `../living-terrain-sprint01-content` |
+
+Nothing from Sprint 01 has been merged into the visual checkpoint or pushed.
+
+---
+
+## Verified — rooms & major surfaces
+
+| Room | Route | Notes |
+|---|---|---|
+| Constellation | `/` | Homepage / threshold world (`.lt-v2`); not rewritten by Phase 2 room CSS |
+| Atlas | `/atlas` | Entrance via `TheVoid` landscape mode; charts at `/atlas/charts`; maps at `/atlas/[slug]` |
+| Shelves | `/inquiry` | Ongoing inquiry |
+| Observatory | `/observatory` | Hub + nested routes (growing, observations, the-text, cinematic, etc.) |
+| Evolutionary Spiral | `/evolutionary-spiral` | Separate instrument; build-gated tests |
+
+Other notable routes (non-exhaustive): `/essays`, `/threads/[threadId]`, `/themes/[slug]`, `/chambers/[slug]`, `/questions`, `/field-notes`, `/visual-maps`, `/join`.
+
+---
+
+## Verified — Atlas architecture (data)
+
+- Five root territories in `lib/atlas/architecture.ts` (`r1`–`r5`).
+- Atlas 2.0 types: Territory · Thread · Artifact · Investigation (`docs/atlas-2.0-phase-0.md`, `lib/atlas/model.ts`).
+- Journeys / living questions via Atlas V1 layer (`lib/atlas-v1/`, `components/atlas-v1/`).
+- Thread vocabulary: `lib/threads/vocabulary.ts`; assignments in publication data.
+- Terminology freeze: Thread / Trail / Strand / Pathway (canon rule).
+- Sprint 01 investigation proposal (unmerged): `docs/proposals/sprint-01-atlas-architecture.md` on `sprint01/atlas-architecture`.
+
+**Architecture findings (Verified via Sprint 01 Agent B):** Territory → essays/books is *derived* (concept → evidence → source), not authored; `/chambers/[slug]` is work/map interior, not Territory interior; 112/120 essays lack trusted canonical relations (Thread-only default remains correct for growth).
+
+---
+
+## Verified — Phase 2 visual foundation (`e7cc4dc`)
+
+Included in the checkpoint commit (24 files), notably:
+
+- `app/phase-2-rooms.css` — Observatory + Atlas botanical retints  
+- Atlas fonts + `app/(site)/atlas/layout.tsx` + `atlas-typography.css`  
+- `atlas-entrance.css`, `atlas-landscape.css`  
+- `components/void/TheVoid.tsx` — **landscape** entrance  
+- `public/images/atlas/living-field.png` / `.webp`  
+- Supporting chrome/token touches (`orientation.css`, `v2-foundation.css`, Header, RoomAtmosphere, AtlasV1)
+
+**Human status:** Phase 2.3 recovery visually verified as a **working checkpoint**, not declared the forever-final Atlas design. Sprint 01 did not alter it.
+
+**Rejected:** Phase 2.4 geometric dimensional placeholder (removed; not in `e7cc4dc`).
+
+---
+
+## Verified — experimental prep (dimensional branch)
+
+On `feature/atlas-dimensional-environment` only (local dirs; empty):
+
+```
+public/images/atlas/dimensional/
+  environment/
+  territories/
+```
+
+No dimensional UI implementation in source. Landscape presentation unchanged. Dimensional work remains exploratory and is not a prerequisite for other development.
+
+---
+
+## Verified — Sprint 01 mechanical outcomes (on workstream branches)
+
+- **Engineering:** SearchDialog memo dependency fix (`0892765`); `tsc`, lint (warnings only), `npm run build` passed on that branch.
+- **Content:** Substack archive cursor pagination + 4 post-ID backfills (`7f622a7`); publication integrity scripts green after fix. Review: `docs/reviews/sprint-01-content-decisions.md` (on content branch).
+- **Architecture:** Proposal only (`4639cea`); no runtime changes. Canon checks passed at base.
+
+---
+
+## Verified — quality gates
+
+From `package.json`:
+
+- `npm run build` runs `verify-canonical` + `test-evolutionary-spiral` + `next build`
+- Publication / thread / Substack / Atlas journey editorial scripts exist and were exercised in Sprint 01 content/architecture streams
+
+---
+
+## Verified — corpus model (Sprint 01 re-measure)
+
+**Verified 2026-12-07** on `sprint01/content-integrity` after post-ID backfill:
+
+- Atlas essay records: **120** (hand-authored)  
+- Publication registry: **107** posts  
+- Rendered corpus: **181** = 120 Atlas + **61** registry-only  
+- Thread assignments resolve for 112 essays in the 181 rendered set  
+- Registry-only without Threads: **30** of 61  
+
+Older canon prose still cites 95 registry / 169 rendered (2026-10-01 snapshot) — **stale; do not invent editorial updates**; mechanical count refresh is Open (see DECISIONS O7).
+
+Registry-only essays render but do not imply Atlas membership.
+
+---
+
+## Inferred
+
+- `feature/living-observatory-homepage` remains the likely integration branch for Phase 2 visual work until dimensional work is approved and merged.
+- Empty dimensional folders will need `.gitkeep` or real assets before git tracks them.
+- Merging Sprint 01 engineering + content branches into the integration line is safe mechanically after review; architecture branch is docs-only.
+
+---
+
+## Verified — Creative Reference Library
+
+Path: `docs/references/`. Agents must consult before creative / architectural / editorial work (`AGENTS.md`).
+
+Includes: direction / foundations / experience catalogs; accepted screenshots; Substack essay index; voice/tone draft; Sprint 01 consolidation; Sprint 02 backlog; Living Sanctuary approved refs.
+
+Live Substack archive cross-check (2026-12-07): **112** public newsletter posts vs **107** in registry — 5 not yet registered (listed in essay index).
+
+---
+
+## Verified — Living Sanctuary Sprint 02 (experimental)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Refs | `docs/references/visual/accepted/living-sanctuary/` |
+| Artwork | `public/images/sanctuary/*.webp` |
+| Surfaces | `/`, `/observatory`, `/atlas` (+ Living Systems territory + AtlasV1 journey handoff) |
+| Accepted site | Preserved on `feature/atlas-dimensional-environment` / checkpoint `e7cc4dc` (Phase 2.3) |
+
+Adoption vs Phase 2.3 remains **Open (O11)**.
+
+---
+
+## Verified — Living Sanctuary Sprint 03 (continuity)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start checkpoint | `dab10b8` |
+| Report | `docs/references/sprint-03/SPRINT_03_REPORT.md` |
+| Route matrix | `docs/references/sprint-03/route-verification-matrix.md` |
+| Click-through | `docs/references/sprint-03/qa-clickthrough-results.md` (56/56 PASS; Chromium + WebKit × desktop/mobile) |
+| Screenshots | `docs/references/sprint-03/screenshots/` |
+| Journey presentation | `surfacePresentation="sanctuary"` + `SanctuaryJourneyShell` — Phase 2.3 Void not mounted on Sanctuary Atlas path |
+| Territories | All five Root Territories via `SanctuaryTerritory` (real matrix content; Living Systems has territory media) |
+| Route fixes | `/observatory/growing`, `/observatory/observations` → `#obs-field`, `/threads` index |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
+
+**Residual (Sprint 03; largely closed in Sprint 04):** see Sprint 04 below.
+
+---
+
+## Verified — Living Sanctuary Sprint 04 (Completion)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start | `41156d3` |
+| Report | `docs/references/sprint-04/SPRINT_04_REPORT.md` |
+| Status | Sanctuary **preferred candidate** (A13); Phase 2.3 recoverable |
+| Surfaces | Shelves, Writing (+ essay/field-note reading), charts, Obs growing/observations reading, Threads via `SanctuaryReadingShell` |
+| Threads | Canonical `/threads`; `/observatory/threads` → `/threads` (A14) |
+| Territories | All five have environmental media; four new plates **exploratory** (O14) |
+| QA | `docs/references/sprint-04/qa-clickthrough-results.md` — 36/36 PASS |
+| Screenshots | `docs/references/sprint-04/screenshots/` |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
+
+**Residual (Sprint 04):** largely addressed in Sprint 04.1 for books/chambers/questions; Visual Maps retired; Pathway slug policy (O13) and plate approval (O14) remain.
+
+---
+
+## Verified — Living Sanctuary Sprint 04.1
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start | `ddb40b9` |
+| Report | `docs/references/sprint-04.1/SPRINT_041_REPORT.md` |
+| Surfaces | Books, `/atlas/[slug]`, chambers, questions, quotations, about/join + Sanctuary loading/error/not-found |
+| Essays | Registry **112** = live Substack; rendered corpus **186**; Dec 2026 posts present |
+| Visual Maps | Publicly retired; redirects to `/inquiry`; source archived |
+| DNA instrument | **Not found** in recoverable history (`dna-recovery.md`) |
+| QA | 40/40 click-through PASS; canonical + substack-sync OK |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
+
+---
+
+## Unresolved / watch
+
+- Push/deploy / primary-line merge of Sanctuary (O11).  
+- Four territory plates approval (O14).  
+- Pathway slug policy (O13).  
+- Two publication identity pairs (O3).  
+- Whether remembered DNA = Evolutionary Spiral (link from Living Systems?) or off-repo.  
+- Custom dimensional artwork not yet supplied.  
+- Atlas architecture Phases 1 + 3; Territory vs chambers wording.  
+- Voice/tone inferred items I1–I6.  

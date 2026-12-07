@@ -83,6 +83,9 @@ assert.ok(!("body" in (obs ?? {})));
 const plate = getCanonicalObject("astrology-planets");
 assert.equal(plate?.type, "VISUAL_MAP_PLATE");
 assert.equal(plate?.collectionId, "astrology");
+// Visual Maps retired from public view (Sprint 04.1): object stays in the
+// registry as `archived`; the public URL redirects to /inquiry.
+assert.equal(plate?.visibility, "archived");
 assert.equal(plate?.route, "/visual-maps/astrology/planets");
 
 for (const relation of relations) {

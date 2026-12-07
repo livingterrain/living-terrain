@@ -123,7 +123,7 @@ function ArchiveLayers() {
 function ObservatoryLayers() {
   return (
     <svg
-      className="world-observatory-marks absolute inset-0 h-full w-full text-[color:var(--lt-cool)]"
+      className="world-observatory-marks absolute inset-0 h-full w-full text-[color:var(--lt-moss)]"
       viewBox="0 0 1440 2400"
       preserveAspectRatio="xMidYMid slice"
       fill="none"

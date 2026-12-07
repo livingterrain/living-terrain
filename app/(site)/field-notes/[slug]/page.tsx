@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { LanternReadingShell } from "@/components/world/LanternReadingShell";
+import { SanctuaryReadingShell } from "@/components/sanctuary";
 import { renderBody } from "@/components/reading/Prose";
 import { getAllFieldNotes, getFieldNoteBySlug } from "@/lib/content";
 import { refFromFieldNote } from "@/lib/relationships";
@@ -34,7 +34,8 @@ export default async function FieldNotePage({ params }: PageProps) {
   const nodeRef = refFromFieldNote(note);
 
   return (
-    <LanternReadingShell
+    <SanctuaryReadingShell
+      room="field-note"
       collection="Field Note"
       title={note.title ?? "Field Note"}
       meta={
@@ -48,6 +49,6 @@ export default async function FieldNotePage({ params }: PageProps) {
       variant="notebook"
     >
       <div className="italic">{renderBody(note.body)}</div>
-    </LanternReadingShell>
+    </SanctuaryReadingShell>
   );
 }

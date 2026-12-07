@@ -31,7 +31,7 @@ const DESTINATIONS: Destination[] = [
   {
     href: "/inquiry",
     label: "The Shelves",
-    hint: "Books, essays, and visual maps.",
+    hint: "Books and essays.",
     region: "shelves",
   },
   {

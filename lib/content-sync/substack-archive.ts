@@ -42,6 +42,26 @@ function normalizeArchivePost(source: PublicArchivePost): SubstackFeedPost {
   };
 }
 
+interface ArchivePage {
+  items: unknown[];
+  nextCursor: string | null;
+  legacy: boolean;
+}
+
+/**
+ * Substack's public archive endpoint has changed shape before: it first returned a bare array paged
+ * by `offset`, and now returns `{ posts, nextCursor }` paged by `cursor` (offset is rejected with 400).
+ * Accept both so the sync keeps working across either shape.
+ */
+function parseArchivePage(body: unknown): ArchivePage {
+  if (Array.isArray(body)) return { items: body, nextCursor: null, legacy: true };
+  if (body && typeof body === "object" && Array.isArray((body as { posts?: unknown }).posts)) {
+    const { posts, nextCursor } = body as { posts: unknown[]; nextCursor?: string | null };
+    return { items: posts, nextCursor: typeof nextCursor === "string" && nextCursor ? nextCursor : null, legacy: false };
+  }
+  throw new Error("Substack archive page was not an array or { posts } object");
+}
+
 export async function fetchCompleteSubstackArchive(
   publicationUrl: string,
   fetcher: typeof fetch = fetch,
@@ -51,18 +71,26 @@ export async function fetchCompleteSubstackArchive(
   const errors: ArchiveFetchResult["errors"] = [];
   const seen = new Set<string>();
   const limit = 12;
+  let cursor: string | null = null;
+  let legacyOffsetMode = false;
 
   for (let page = 0; page < maxPages; page += 1) {
     const endpoint = new URL("/api/v1/archive", publicationUrl);
     endpoint.searchParams.set("sort", "new");
-    endpoint.searchParams.set("search", "");
-    endpoint.searchParams.set("offset", String(page * limit));
     endpoint.searchParams.set("limit", String(limit));
+    if (legacyOffsetMode) {
+      endpoint.searchParams.set("search", "");
+      endpoint.searchParams.set("offset", String(page * limit));
+    } else if (cursor) {
+      endpoint.searchParams.set("cursor", cursor);
+    }
     const response = await fetcher(endpoint, { headers: { "user-agent": "LivingTerrainBackfill/1.0" } });
     if (!response.ok) throw new Error(`Substack archive returned ${response.status}`);
-    const pageItems = await response.json() as unknown;
-    if (!Array.isArray(pageItems)) throw new Error("Substack archive page was not an array");
+    const parsedPage = parseArchivePage(await response.json() as unknown);
+    const pageItems = parsedPage.items;
     if (pageItems.length === 0) break;
+    // A bare array means the legacy offset API; page by offset from here.
+    if (page === 0 && parsedPage.legacy) legacyOffsetMode = true;
 
     pageItems.forEach((raw, index) => {
       const post = normalizeArchivePost(raw as PublicArchivePost);
@@ -76,6 +104,8 @@ export async function fetchCompleteSubstackArchive(
       }
     });
     if (pageItems.length < limit) break;
+    cursor = parsedPage.nextCursor;
+    if (!cursor && !legacyOffsetMode) break;
   }
 
   return { posts, errors };

@@ -13,7 +13,6 @@ import { getGrowingIdeas } from "@/lib/observatory/growing-ideas-data";
 import { getAllVisitorObservations } from "@/lib/observatory/visitor-observations.server";
 import { getReadyPassageSlugs } from "@/lib/observatory/the-text";
 import { THREAD_IDS, threadHref } from "@/lib/threads";
-import { getVisualMapCollections } from "@/lib/visual-maps";
 import { absoluteUrl } from "@/lib/seo";
 
 function entry(
@@ -46,7 +45,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/inquiry", { changeFrequency: "weekly", priority: 0.85 }),
     entry("/books", { changeFrequency: "weekly", priority: 0.8 }),
     entry("/essays", { changeFrequency: "weekly", priority: 0.85 }),
-    entry("/visual-maps", { changeFrequency: "monthly", priority: 0.7 }),
     entry("/join", { changeFrequency: "monthly", priority: 0.65 }),
     entry("/about", { changeFrequency: "monthly", priority: 0.6 }),
   ];
@@ -93,19 +91,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.75,
     }),
   );
-
-  const visualMaps = getVisualMapCollections().flatMap((c) => [
-    entry(`/visual-maps/${c.slug}`, {
-      changeFrequency: "monthly",
-      priority: 0.65,
-    }),
-    ...c.items.map((p) =>
-      entry(`/visual-maps/${c.slug}/${p.slug}`, {
-        changeFrequency: "monthly",
-        priority: 0.6,
-      }),
-    ),
-  ]);
 
   const themes = getAllThemes().map((t) =>
     entry(`/themes/${t.slug}`, {
@@ -159,7 +144,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...theTextPassages,
     ...essays,
     ...sections,
-    ...visualMaps,
     ...themes,
     ...quotations,
     ...fieldNotes,

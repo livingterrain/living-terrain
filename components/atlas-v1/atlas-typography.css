@@ -1,0 +1,337 @@
+/* ═══════════════════════════════════════════════════════════
+   Phase 2.2 — Atlas typography + readability prototype
+   Scoped under .atlas-typo-root (Atlas layout only).
+   Palette, spatial geometry, and journey logic unchanged.
+   ═══════════════════════════════════════════════════════════ */
+
+.atlas-typo-root {
+  --atlas-font-display: var(--font-cormorant-garamond), "Times New Roman", serif;
+  --atlas-font-cartographic: var(--font-cinzel), "Palatino Linotype", serif;
+  --atlas-font-reading: var(--font-eb-garamond), Georgia, serif;
+  --atlas-font-meta: var(--font-inter), system-ui, sans-serif;
+}
+
+/* Clear persistent Header — skipped when landscape is the environment */
+.atlas-typo-root .the-void-language--territories:not(:has(.atlas-field-map--landscape)) {
+  padding-top: max(
+    6.75rem,
+    calc(env(safe-area-inset-top, 0px) + 5.5rem),
+    18vh
+  );
+}
+
+.atlas-typo-root
+  .the-void-language--territories:has(.atlas-field-map):not(
+    :has(.atlas-field-map--landscape)
+  ) {
+  padding-top: max(
+    7.25rem,
+    calc(env(safe-area-inset-top, 0px) + 5.85rem),
+    16vh
+  );
+}
+
+.atlas-typo-root .the-void-language--territories:has(.atlas-field-map--landscape) {
+  padding-top: 0;
+}
+
+/* ——— Map head ——— */
+
+.atlas-typo-root .atlas-map-head__eyebrow {
+  font-family: var(--atlas-font-cartographic);
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.22em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 58%, transparent);
+}
+
+.atlas-typo-root .atlas-map-head__title {
+  font-family: var(--atlas-font-display);
+  font-weight: 550;
+  font-style: normal;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 96%, transparent);
+}
+
+.atlas-typo-root .atlas-map-head__lede {
+  font-family: var(--atlas-font-reading);
+  font-weight: 450;
+  font-style: normal; /* reduce excessive italic */
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 68%, transparent);
+}
+
+/* ——— Territory names (cartographic — spatial entrance) ——— */
+
+.atlas-typo-root .atlas-territory__name {
+  font-family: var(--atlas-font-cartographic);
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.055em;
+  line-height: 1.25;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 92%, transparent);
+}
+
+.atlas-typo-root .atlas-territory--thin .atlas-territory__name {
+  font-weight: 400;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 72%, transparent);
+}
+
+.atlas-typo-root .atlas-territory[data-attended="true"] .atlas-territory__name,
+.atlas-typo-root .atlas-territory:hover .atlas-territory__name,
+.atlas-typo-root .atlas-territory:focus-within .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 98%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__inspect:focus-visible .atlas-territory__name {
+  color: var(--lt-ivory, #e8e1d1);
+  text-shadow: 0 0 28px color-mix(in srgb, var(--lt-brass, #ad9471) 18%, transparent);
+}
+
+.atlas-typo-root .atlas-territory[data-inspected="true"] .atlas-territory__name {
+  font-weight: 500;
+  letter-spacing: 0.045em;
+  color: var(--lt-ivory, #e8e1d1);
+}
+
+/* ——— Descriptions / reading ——— */
+
+.atlas-typo-root .atlas-territory__whisper {
+  font-family: var(--atlas-font-reading);
+  font-weight: 450;
+  font-style: normal; /* was italic — quieter, more readable */
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 62%, transparent);
+}
+
+.atlas-typo-root .atlas-territory[data-attended="true"] .atlas-territory__whisper,
+.atlas-typo-root .atlas-territory:hover .atlas-territory__whisper,
+.atlas-typo-root .atlas-territory:focus-within .atlas-territory__whisper {
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 74%, transparent);
+}
+
+.atlas-typo-root .atlas-territory[data-inspected="true"] .atlas-territory__whisper {
+  font-weight: 450;
+  font-size: 1rem;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 72%, transparent);
+}
+
+/* ——— Phase 2.3 landscape: Cormorant titles, EB italic ledes, warm ivory ——— */
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-map-head__eyebrow {
+  font-family: var(--atlas-font-display);
+  letter-spacing: 0.28em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 72%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-map-head__title {
+  font-family: var(--atlas-font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 97%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-map-head__lede {
+  font-family: var(--atlas-font-reading);
+  font-weight: 400;
+  font-style: italic;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 78%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory__name {
+  font-family: var(--atlas-font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 96%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory--thin .atlas-territory__name {
+  font-weight: 550;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 90%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory[data-attended="true"] .atlas-territory__name,
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory:hover .atlas-territory__name,
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory:focus-within .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 99%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory[data-inspected="true"] .atlas-territory__name {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 98%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory__whisper {
+  font-family: var(--atlas-font-reading);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 82%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory[data-attended="true"] .atlas-territory__whisper,
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory:hover .atlas-territory__whisper,
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory:focus-within .atlas-territory__whisper {
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 90%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-field-map--landscape .atlas-territory[data-inspected="true"] .atlas-territory__whisper {
+  font-style: italic;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 84%, #fff8e7);
+}
+
+.atlas-typo-root .atlas-territory__q-text {
+  font-family: var(--atlas-font-reading);
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 90%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__question--forming .atlas-territory__q-text {
+  font-style: normal;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 58%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__open .atlas-territory__q-text {
+  font-weight: 500;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 94%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__trace-title {
+  font-family: var(--atlas-font-reading);
+  font-weight: 450;
+  font-style: normal;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 70%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__trace--quiet .atlas-territory__trace-title {
+  font-style: normal;
+  font-weight: 400;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 64%, transparent);
+}
+
+.atlas-typo-root .atlas-territory__empty {
+  font-family: var(--atlas-font-reading);
+  font-weight: 400;
+  font-style: normal;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 52%, transparent);
+}
+
+/* ——— Functional metadata (retain sans) ——— */
+
+.atlas-typo-root .atlas-territory__rest-cue {
+  font-family: var(--atlas-font-meta);
+  font-weight: 500;
+  font-style: normal;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: color-mix(in srgb, var(--lt-brass, #ad9471) 42%, var(--lt-ivory, #e8e1d1));
+}
+
+.atlas-typo-root .atlas-territory[data-attended="true"] .atlas-territory__rest-cue,
+.atlas-typo-root .atlas-territory:focus-within .atlas-territory__rest-cue {
+  color: color-mix(in srgb, var(--lt-brass, #ad9471) 62%, var(--lt-ivory, #e8e1d1));
+}
+
+.atlas-typo-root .atlas-territory__q-state,
+.atlas-typo-root .atlas-territory__traces-eyebrow,
+.atlas-typo-root .the-void-facets__name {
+  font-family: var(--atlas-font-meta);
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.14em;
+}
+
+.atlas-typo-root .the-void-facets__gloss {
+  font-family: var(--atlas-font-reading);
+  font-weight: 400;
+  font-style: normal;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 58%, transparent);
+}
+
+.atlas-typo-root .the-void-facets__link {
+  font-family: var(--atlas-font-reading);
+  font-weight: 500;
+}
+
+.atlas-typo-root .atlas-field-map__hub-label {
+  font-family: var(--atlas-font-cartographic);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 48%, transparent);
+}
+
+/* ——— Expanded territory: quiet the decorative field behind text ——— */
+
+.atlas-typo-root .atlas-territory[data-inspected="true"] .atlas-territory__field {
+  opacity: 0.045;
+}
+
+.atlas-typo-root .atlas-territory--deep[data-inspected="true"] .atlas-territory__field {
+  opacity: 0.055;
+}
+
+.atlas-typo-root .atlas-field-map[data-field-open="true"] .atlas-field-map__web {
+  opacity: 0.12;
+}
+
+.atlas-typo-root .atlas-field-map[data-field-open="true"] .atlas-territory[data-inspected="true"] {
+  isolation: isolate;
+}
+
+.atlas-typo-root .atlas-field-map[data-field-open="true"] .atlas-territory[data-inspected="true"] .atlas-territory__body {
+  position: relative;
+  z-index: 2;
+}
+
+/* Receded satellites stay legible but quiet */
+.atlas-typo-root
+  .atlas-territories[data-field-open="true"]
+  .atlas-territory[data-receded="true"]
+  .atlas-territory__name {
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: color-mix(in srgb, var(--lt-ivory, #e8e1d1) 62%, transparent);
+}
+
+@media (max-width: 639px) {
+  .atlas-typo-root .atlas-map-head__title {
+    font-weight: 500;
+  }
+
+  .atlas-typo-root .atlas-territory__name {
+    letter-spacing: 0.045em;
+  }
+
+  .atlas-typo-root .atlas-territory__whisper {
+    font-size: 0.9rem;
+  }
+
+  .atlas-typo-root
+    .the-void-language--territories:not(:has(.atlas-field-map--landscape)),
+  .atlas-typo-root
+    .the-void-language--territories:has(.atlas-field-map):not(
+      :has(.atlas-field-map--landscape)
+    ) {
+    padding-top: max(
+      6.25rem,
+      calc(env(safe-area-inset-top, 0px) + 5.15rem)
+    );
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-typo-root .atlas-territory__name,
+  .atlas-typo-root .atlas-territory__whisper,
+  .atlas-typo-root .atlas-territory__rest-cue,
+  .atlas-typo-root .atlas-territory__q-text {
+    transition: none !important;
+  }
+}

@@ -70,7 +70,11 @@ export const CANONICAL_RELATION_TYPES = [
 
 export type CanonicalRelationType = (typeof CANONICAL_RELATION_TYPES)[number];
 
-export type CanonicalVisibility = "public" | "superseded";
+/**
+ * `archived` — retained in the registry but not publicly routed
+ * (e.g. Visual Maps, retired from public view in Sprint 04.1).
+ */
+export type CanonicalVisibility = "public" | "superseded" | "archived";
 
 export interface CanonicalObject {
   id: string;

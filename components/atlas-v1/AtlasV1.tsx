@@ -32,6 +32,7 @@ import type { AtlasCanonicalView } from "@/lib/canonical/atlas-view";
 import { getQuestionPlacement } from "@/lib/atlas/architecture";
 import { appendThreadPoint } from "@/lib/atlas-v1/living-thread";
 import { LivingThread } from "@/components/atlas-v1/LivingThread";
+import { SanctuaryJourneyShell } from "@/components/sanctuary/SanctuaryJourneyShell";
 import type { AtlasBranchOffer } from "@/lib/atlas/branches";
 import {
   clearJourneyReturnSnapshot,
@@ -152,7 +153,24 @@ function usePrefersReducedMotion() {
   return reduced;
 }
 
-export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
+export function AtlasV1({
+  canonical,
+  bootstrapQuestionId,
+  onRequestSanctuaryEntrance,
+  surfacePresentation = "legacy",
+}: {
+  canonical: AtlasCanonicalView;
+  /** Optional: open a living question journey immediately (Sanctuary prototype handoff). */
+  bootstrapQuestionId?: AtlasV1QuestionId;
+  /** Optional: return control to Sanctuary courtyard entrance. */
+  onRequestSanctuaryEntrance?: () => void;
+  /**
+   * "legacy" (default): Phase 2.3 TheVoid landscape shell.
+   * "sanctuary": Sanctuary chrome/backdrop; TheVoid is never mounted. Journey logic identical.
+   */
+  surfacePresentation?: "legacy" | "sanctuary";
+}) {
+  const sanctuary = surfacePresentation === "sanctuary";
   const reduced = usePrefersReducedMotion();
   const [view, setView] = useState<View>("void");
   const [journey, setJourney] = useState<JourneyState | null>(null);
@@ -165,6 +183,7 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
   const lingerTimer = useRef<number | null>(null);
   const noticeTimer = useRef<number | null>(null);
   const bootstrapped = useRef(false);
+  const sanctuaryBootstrapped = useRef(false);
   const shellRef = useRef<HTMLDivElement>(null);
 
   const clearLinger = useCallback(() => {
@@ -402,6 +421,12 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
     [clearLinger, clearNoticeTimer, pushHistory, scrollTop],
   );
 
+  useEffect(() => {
+    if (!bootstrapQuestionId || sanctuaryBootstrapped.current) return;
+    sanctuaryBootstrapped.current = true;
+    startQuestion(bootstrapQuestionId);
+  }, [bootstrapQuestionId, startQuestion]);
+
   const beginLinger = useCallback(() => {
     if (view !== "journey" || relationsVisible || notice) return;
     clearLinger();
@@ -575,21 +600,39 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
     [clearLinger, clearNoticeTimer, pushHistory, scrollTop],
   );
 
-  return (
+  const realm = (
     <div
       ref={shellRef}
-      className="atlas-v1-realm min-h-[100dvh] bg-[#030405] text-ivory"
-      style={{ backgroundColor: "#030405", color: "#ebe6dc", minHeight: "100dvh" }}
+      className="atlas-v1-realm min-h-[100dvh] text-ivory"
+      style={{
+        backgroundColor: "var(--lt-charcoal-green)",
+        color: "var(--lt-ivory)",
+        minHeight: "100dvh",
+      }}
     >
       <div
         className="atlas-v1-wash pointer-events-none fixed inset-0"
         aria-hidden
       />
 
-      {/* Climate + language live in TheVoid; not trapped in a fixed shell */}
-      <div aria-hidden={voidHidden ? true : undefined}>
-        <TheVoid onChoose={startQuestion} surface={showVoidSurface} />
-      </div>
+      {/* Climate + language live in TheVoid; Sanctuary supplies its own chooser. */}
+      {!sanctuary && (
+        <div aria-hidden={voidHidden ? true : undefined}>
+          <TheVoid onChoose={startQuestion} surface={showVoidSurface} />
+        </div>
+      )}
+
+      {!sanctuary && onRequestSanctuaryEntrance && !showJourney ? (
+        <div className="relative z-20 flex justify-center px-4 pb-6">
+          <button
+            type="button"
+            className="sanctuary-btn"
+            onClick={onRequestSanctuaryEntrance}
+          >
+            Return to sanctuary Atlas →
+          </button>
+        </div>
+      ) : null}
 
       <LivingThread canonical={canonical} />
 
@@ -619,5 +662,17 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
         />
       )}
     </div>
+  );
+
+  if (!sanctuary) return realm;
+
+  return (
+    <SanctuaryJourneyShell
+      showQuestions={!showJourney}
+      onChoose={startQuestion}
+      onRequestSanctuaryEntrance={onRequestSanctuaryEntrance}
+    >
+      {realm}
+    </SanctuaryJourneyShell>
   );
 }

@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import { ShelvesFoyer } from "@/components/reading/ShelvesFoyer";
 import { getAllMaps, getAllEssays } from "@/lib/content";
 
 export const metadata: Metadata = withCanonical("/inquiry", {
   title: "The Shelves",
-  description: "Books, essays, and visual maps — work made for Living Terrain.",
+  description: "Books and essays — work made for Living Terrain.",
 });
 
 export default function InquiryPage() {
@@ -15,20 +14,16 @@ export default function InquiryPage() {
   const essays = getAllEssays().filter((e) => e.status === "published");
 
   return (
-    <Room kind="library">
-      <RoomThreshold
-        kind="library"
-        title="The Shelves"
-        whisper="What has been made."
-        align="left"
-        className="py-6 sm:py-12 md:py-16"
-      />
-
-      <section className="pb-20 pt-0 sm:pb-24">
-        <Container>
-          <ShelvesFoyer books={books} essays={essays} />
-        </Container>
-      </section>
-    </Room>
+    <SanctuaryRoomShell
+      room="shelves"
+      kicker="Ongoing inquiry"
+      title="The Shelves"
+      whisper="What has been made."
+      measure="wide"
+    >
+      <div className="sanctuary-reading__shelves">
+        <ShelvesFoyer books={books} essays={essays} />
+      </div>
+    </SanctuaryRoomShell>
   );
 }

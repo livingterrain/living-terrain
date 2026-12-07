@@ -42,8 +42,8 @@ export function ConnectionWeb({
     >
       <p className="type-folio">{phrase}…</p>
       <ul className="mt-5 space-y-3">
-        {items.map((item) => (
-          <li key={item.href}>
+        {items.map((item, index) => (
+          <li key={`${item.href}-${index}`}>
             <ConnectionLink item={item} />
           </li>
         ))}

@@ -43,3 +43,6 @@ next-env.d.ts
 
 # cursor debug screenshots
 .cursor/*.png
+
+# local agent worktrees
+.worktrees/

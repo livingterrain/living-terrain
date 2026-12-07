@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
-import { AtlasV1 } from "@/components/atlas-v1/AtlasV1";
+import { SanctuaryAtlas } from "@/components/sanctuary/SanctuaryAtlas";
 import { getAtlasCanonicalView } from "@/lib/canonical/atlas-view";
+import "@/app/sanctuary.css";
 
 export const metadata: Metadata = withCanonical("/atlas", {
   title: "The Atlas",
@@ -10,11 +11,10 @@ export const metadata: Metadata = withCanonical("/atlas", {
 });
 
 /**
- * The Atlas — public entry.
- * The Void (attention threshold) → questions → Journey → Evidence → Pause.
- * Charted map plates remain at /atlas/[slug]; the finding aid at /atlas/charts.
+ * Living Sanctuary Atlas entrance (Sprint 02 experimental).
+ * Protected journeys hand off to AtlasV1; Phase 2.3 landscape remains on other branches.
  */
 export default function AtlasPage() {
   const canonical = getAtlasCanonicalView();
-  return <AtlasV1 canonical={canonical} />;
+  return <SanctuaryAtlas canonical={canonical} />;
 }

@@ -40,7 +40,7 @@ export function Header() {
         homeField && !scrolled
           ? "pointer-events-none border-b border-transparent bg-transparent"
           : present
-            ? "world-presence--awake border-b border-rule/20 bg-[color-mix(in_srgb,#06080c_90%,transparent)] backdrop-blur-[4px]"
+            ? "world-presence--awake border-b border-[color-mix(in_srgb,var(--lt-moss)_28%,transparent)] bg-[color-mix(in_srgb,var(--lt-charcoal-green)_90%,transparent)] backdrop-blur-[4px]"
             : "border-b border-transparent bg-transparent",
       )}
       data-world-location={location}

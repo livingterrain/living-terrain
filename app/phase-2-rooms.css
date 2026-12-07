@@ -1,0 +1,349 @@
+/* ═══════════════════════════════════════════════════════════
+   Phase 2.1 — Observatory hub + Atlas presentation atmosphere
+   Botanical natural-history continuity with the homepage.
+   Scoped to room presentation only — not journey logic,
+   not Evolutionary Spiral, not homepage (.lt-v2).
+   ═══════════════════════════════════════════════════════════ */
+
+/* ——— Observatory hub (scientific laboratory) ——— */
+
+.threshold-room--observatory {
+  position: relative;
+  isolation: isolate;
+  /* Headings → warm ivory; body → muted sage/stone; instruments → brass */
+  --obs-ink: var(--lt-ivory);
+  --obs-body: color-mix(in srgb, var(--lt-moss) 42%, #b7c0b4);
+  --obs-muted: color-mix(in srgb, var(--lt-moss) 58%, #9aa398);
+  --obs-faint: color-mix(in srgb, var(--lt-forest) 45%, var(--lt-moss));
+  --obs-status: color-mix(in srgb, var(--lt-brass) 38%, var(--lt-moss));
+  --obs-question: color-mix(in srgb, var(--lt-moss) 35%, var(--lt-ivory));
+  --obs-accent: var(--lt-brass);
+  --obs-rule: color-mix(in srgb, var(--lt-forest) 72%, #14201a);
+  --obs-gold-whisper: var(--lt-brass);
+  color: var(--obs-body);
+}
+
+/* Dimensional charcoal-green chamber wash (lab depth, not black void) */
+.threshold-room--observatory::before {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(
+      ellipse 72% 50% at 18% 12%,
+      color-mix(in srgb, var(--lt-forest) 42%, transparent) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse 55% 40% at 88% 78%,
+      color-mix(in srgb, var(--lt-charcoal-green) 55%, transparent) 0%,
+      transparent 70%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--lt-charcoal-green) 55%, transparent) 0%,
+      transparent 38%,
+      transparent 70%,
+      color-mix(in srgb, var(--lt-charcoal-green) 40%, transparent) 100%
+    );
+  opacity: 0.9;
+}
+
+.threshold-room--observatory > * {
+  position: relative;
+  z-index: 1;
+}
+
+.threshold-room--observatory .obs-arrival .type-room,
+.threshold-room--observatory .obs-arrival .text-charcoal\/90 {
+  color: var(--lt-ivory);
+}
+
+.threshold-room--observatory .obs-arrival .type-body {
+  color: color-mix(in srgb, var(--obs-body) 88%, transparent);
+}
+
+.obs-studio__case:hover,
+.obs-studio__case:focus-visible {
+  background: color-mix(in srgb, var(--lt-brass) 3.5%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lt-moss) 22%, transparent);
+}
+
+.obs-studio__case:hover .obs-studio__case-title,
+.obs-studio__case:focus-visible .obs-studio__case-title {
+  color: var(--lt-ivory);
+}
+
+.obs-studio__case:focus-visible {
+  outline: none;
+}
+
+.obs-studio__case:focus-visible .obs-studio__case-title {
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--lt-brass) 50%, transparent);
+}
+
+.obs-studio__folio::after,
+.obs-studio__case::before,
+.obs-studio__case::after,
+.obs-studio__case-q::before,
+.obs-studio__pin::before {
+  background: color-mix(in srgb, var(--lt-brass) 38%, transparent);
+}
+
+.obs-studio__case:hover::before,
+.obs-studio__case:focus-visible::before {
+  background: color-mix(in srgb, var(--lt-brass) 58%, transparent);
+}
+
+.obs-studio__case:hover::after,
+.obs-studio__case:focus-visible::after {
+  background: color-mix(in srgb, var(--lt-brass) 72%, transparent);
+}
+
+.world-observatory-marks {
+  color: color-mix(in srgb, var(--lt-moss) 70%, var(--lt-brass)) !important;
+}
+
+/* Shared field — Observatory region: forest depth, sparse brass signal */
+.lt-field[data-lt-region="observatory"] {
+  --lt-atm-opacity: 0.34;
+  --lt-depth-cool: color-mix(in srgb, var(--lt-charcoal-green) 70%, var(--lt-forest));
+}
+
+.lt-field[data-lt-region="observatory"] .lt-field__refraction {
+  opacity: 0.42;
+  background:
+    radial-gradient(
+      ellipse 34% 24% at 20% 16%,
+      color-mix(in srgb, var(--lt-forest) 28%, transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 20% 14% at 78% 58%,
+      color-mix(in srgb, var(--lt-brass) 6%, transparent),
+      transparent 72%
+    );
+}
+
+.lt-field[data-lt-region="observatory"] .lt-field__ecliptic-arc--soft {
+  stroke: color-mix(in srgb, var(--lt-moss) 22%, transparent);
+}
+
+/* ——— Atlas presentation (cartographic entry field) ——— */
+
+.atlas-v1-realm {
+  background-color: var(--lt-charcoal-green) !important;
+  color: var(--lt-ivory) !important;
+}
+
+.atlas-v1-wash {
+  background:
+    radial-gradient(
+      ellipse 70% 48% at 68% 36%,
+      color-mix(in srgb, var(--lt-forest) 48%, transparent) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 40% 28% at 12% 88%,
+      color-mix(in srgb, var(--lt-brass) 4%, transparent) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse 28% 18% at 48% 18%,
+      color-mix(in srgb, var(--lt-moss) 8%, transparent),
+      transparent 72%
+    ) !important;
+}
+
+.the-void {
+  background-color: var(--lt-charcoal-green);
+}
+
+.the-void-fog {
+  background:
+    radial-gradient(
+      ellipse 70% 55% at 50% 42%,
+      color-mix(in srgb, var(--lt-forest) 48%, transparent) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 120% 80% at 50% 100%,
+      color-mix(in srgb, var(--lt-charcoal-green) 88%, transparent) 0%,
+      transparent 55%
+    );
+}
+
+.the-void-vignette {
+  background: radial-gradient(
+    ellipse 55% 50% at 50% 45%,
+    transparent 0%,
+    color-mix(in srgb, var(--lt-charcoal-green) 55%, transparent) 72%,
+    var(--lt-charcoal-green) 100%
+  );
+}
+
+.the-void-dust {
+  opacity: 0.2;
+  background-image:
+    radial-gradient(1px 1px at 12% 28%, color-mix(in srgb, var(--lt-ivory) 32%, transparent), transparent),
+    radial-gradient(1px 1px at 38% 62%, color-mix(in srgb, var(--lt-brass) 26%, transparent), transparent),
+    radial-gradient(1px 1px at 71% 41%, color-mix(in srgb, var(--lt-ivory) 20%, transparent), transparent),
+    radial-gradient(1.5px 1.5px at 54% 18%, color-mix(in srgb, var(--lt-brass) 18%, transparent), transparent),
+    radial-gradient(1px 1px at 83% 73%, color-mix(in srgb, var(--lt-ivory) 22%, transparent), transparent),
+    radial-gradient(1px 1px at 22% 81%, color-mix(in srgb, var(--lt-moss) 22%, transparent), transparent);
+}
+
+.lt-field[data-lt-region="atlas"] {
+  --lt-atm-opacity: 0.58;
+  --lt-depth-cool: color-mix(in srgb, var(--lt-charcoal-green) 55%, var(--lt-forest));
+}
+
+.lt-field[data-lt-region="atlas"] .lt-field__orbit {
+  border-color: color-mix(in srgb, var(--lt-moss) 22%, transparent);
+  opacity: 0.75;
+}
+
+.lt-field[data-lt-region="atlas"] .lt-field__refraction {
+  opacity: 0.4;
+  background:
+    radial-gradient(
+      ellipse 42% 28% at 68% 40%,
+      color-mix(in srgb, var(--lt-forest) 22%, transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 22% 16% at 24% 72%,
+      color-mix(in srgb, var(--lt-brass) 5%, transparent),
+      transparent 70%
+    );
+}
+
+/* Atlas entry cartography — ivory / brass / moss (presentation only) */
+.atlas-map-head__eyebrow {
+  color: color-mix(in srgb, var(--lt-ivory) 50%, transparent);
+}
+
+.atlas-map-head__title {
+  color: color-mix(in srgb, var(--lt-ivory) 94%, transparent);
+}
+
+.atlas-map-head__lede {
+  color: color-mix(in srgb, var(--lt-ivory) 58%, transparent);
+}
+
+.atlas-territory__mark {
+  background: color-mix(in srgb, var(--lt-moss) 55%, var(--lt-ivory));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--lt-ivory) 10%, transparent);
+}
+
+.atlas-territory--deep .atlas-territory__mark {
+  background: color-mix(in srgb, var(--lt-brass) 62%, var(--lt-ivory));
+  box-shadow: 0 0 10px color-mix(in srgb, var(--lt-brass) 20%, transparent);
+}
+
+.atlas-territory--forming .atlas-territory__mark {
+  background: color-mix(in srgb, var(--lt-moss) 55%, var(--lt-ivory));
+}
+
+.atlas-territory--thin .atlas-territory__mark {
+  background: color-mix(in srgb, var(--lt-ivory) 22%, transparent);
+}
+
+.atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 86%, transparent);
+}
+
+.atlas-territory--thin .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 58%, transparent);
+}
+
+.atlas-territory__whisper {
+  color: color-mix(in srgb, var(--lt-ivory) 48%, transparent);
+}
+
+.atlas-territory__empty {
+  color: color-mix(in srgb, var(--lt-ivory) 40%, transparent);
+}
+
+.atlas-territory__q-state--alive {
+  color: color-mix(in srgb, var(--lt-brass) 62%, var(--lt-ivory));
+}
+
+.the-void-facets__name,
+.the-void-language--territories .the-void-facets__name {
+  color: color-mix(in srgb, var(--lt-ivory) 72%, transparent);
+}
+
+.the-void-facets__gloss,
+.the-void-language--territories .the-void-facets__gloss {
+  color: color-mix(in srgb, var(--lt-ivory) 50%, transparent);
+}
+
+.the-void-language--territories .the-void-facets__link {
+  color: color-mix(in srgb, var(--lt-brass) 55%, var(--lt-ivory));
+}
+
+.the-void-language--territories .the-void-facets__link:hover,
+.the-void-language--territories .the-void-facets__link:focus-visible {
+  color: var(--lt-ivory);
+}
+
+.the-void-language--territories .the-void-facets__link:focus-visible {
+  outline: 1px solid color-mix(in srgb, var(--lt-brass) 55%, transparent);
+  outline-offset: 3px;
+}
+
+.the-void-facets {
+  border-top-color: color-mix(in srgb, var(--lt-moss) 26%, transparent);
+}
+
+/* Territory field signatures (atlas-field.css ownership — presentation retint) */
+.atlas-territory__field {
+  color: var(--lt-ivory);
+}
+
+.atlas-territory__inspect:focus-visible .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 96%, transparent);
+  text-shadow: 0 0 28px color-mix(in srgb, var(--lt-brass) 16%, transparent);
+}
+
+.atlas-territory[data-attended="true"] .atlas-territory__name,
+.atlas-territory:hover .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 94%, transparent);
+}
+
+.atlas-territory[data-attended="true"] .atlas-territory__whisper,
+.atlas-territory:hover .atlas-territory__whisper {
+  color: color-mix(in srgb, var(--lt-ivory) 52%, transparent);
+}
+
+.atlas-territory[data-inspected="true"] .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 98%, transparent);
+  text-shadow: 0 0 36px color-mix(in srgb, var(--lt-brass) 14%, transparent);
+}
+
+.atlas-territory[data-inspected="true"] .atlas-territory__whisper {
+  color: color-mix(in srgb, var(--lt-ivory) 58%, transparent);
+}
+
+.atlas-territory[data-inspected="true"] .atlas-territory__mark {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--lt-ivory) 22%, transparent),
+    0 0 18px color-mix(in srgb, var(--lt-brass) 28%, transparent);
+}
+
+.atlas-territory::before {
+  background: radial-gradient(
+    ellipse 70% 80% at 28% 40%,
+    color-mix(in srgb, var(--lt-forest) 48%, transparent),
+    transparent 72%
+  );
+}
+
+.atlas-territories[data-field-open="true"]
+  .atlas-territory[data-receded="true"]
+  .atlas-territory__name {
+  color: color-mix(in srgb, var(--lt-ivory) 48%, transparent);
+}

@@ -1,0 +1,1018 @@
+/**
+ * Living Sanctuary — design system (Sprint 02.1 visual fidelity)
+ * Font stacks require `.lt-sanctuary-fonts` (SanctuaryShell) so next/font
+ * variables resolve; otherwise font-family becomes invalid and Inter wins.
+ */
+
+:root {
+  --sanctuary-forest: #1f3429;
+  --sanctuary-forest-deep: #15261e;
+  --sanctuary-olive: #4a5c3f;
+  --sanctuary-moss: #3d5a45;
+  --sanctuary-fern: #6a7f62;
+  --sanctuary-cream: #f4eee0;
+  --sanctuary-parchment: #ebe3d0;
+  --sanctuary-parchment-deep: #e0d5bc;
+  --sanctuary-ink: #1c241e;
+  --sanctuary-ink-soft: #3a463c;
+  --sanctuary-gold: #b8975a;
+  --sanctuary-gold-soft: color-mix(in srgb, var(--sanctuary-gold) 58%, var(--sanctuary-cream));
+  --sanctuary-rule: color-mix(in srgb, var(--sanctuary-gold) 42%, transparent);
+  --sanctuary-ease: cubic-bezier(0.38, 0.02, 0.42, 1);
+
+  /* Named stacks with var() fallbacks — never rely on undefined custom props alone */
+  --sanctuary-display: var(--font-cormorant-garamond, "Cormorant Garamond"), "Cormorant Garamond",
+    "Palatino Linotype", Palatino, serif;
+  --sanctuary-reading: var(--font-eb-garamond, "EB Garamond"), "EB Garamond", "Palatino Linotype",
+    Palatino, serif;
+  --sanctuary-label: var(--font-cinzel, Cinzel), Cinzel, "Trajan Pro", serif;
+}
+
+.lt-sanctuary-fonts,
+.lt-sanctuary {
+  /* Re-bind on the shell so descendants inherit resolved stacks */
+  --sanctuary-display: var(--font-cormorant-garamond, "Cormorant Garamond"), "Cormorant Garamond",
+    "Palatino Linotype", Palatino, serif;
+  --sanctuary-reading: var(--font-eb-garamond, "EB Garamond"), "EB Garamond", "Palatino Linotype",
+    Palatino, serif;
+  --sanctuary-label: var(--font-cinzel, Cinzel), Cinzel, "Trajan Pro", serif;
+}
+
+.lt-sanctuary {
+  color: var(--sanctuary-cream);
+  background-color: var(--sanctuary-forest-deep);
+  background-image:
+    radial-gradient(
+      ellipse at 20% 0%,
+      color-mix(in srgb, var(--sanctuary-olive) 18%, transparent),
+      transparent 55%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sanctuary-forest) 40%, var(--sanctuary-forest-deep)),
+      var(--sanctuary-forest-deep)
+    );
+  min-height: 100vh;
+  overflow-x: clip;
+  font-family: var(--sanctuary-reading);
+  font-weight: 400;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.lt-sanctuary *,
+.lt-sanctuary *::before,
+.lt-sanctuary *::after {
+  /* Prevent global Inter / Tailwind font utilities from winning on children */
+  font-family: inherit;
+}
+
+.lt-sanctuary h1,
+.lt-sanctuary h2,
+.lt-sanctuary h3,
+.lt-sanctuary .sanctuary-home__title,
+.lt-sanctuary .sanctuary-obs__title,
+.lt-sanctuary .sanctuary-atlas__title,
+.lt-sanctuary .sanctuary-territory-hero__title,
+.lt-sanctuary .sanctuary-territory__label {
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+  font-synthesis: none;
+}
+
+.lt-sanctuary a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.lt-sanctuary a:hover,
+.lt-sanctuary a:focus-visible {
+  color: var(--sanctuary-gold-soft);
+}
+
+.lt-sanctuary a:focus-visible,
+.lt-sanctuary button:focus-visible {
+  outline: 2px solid var(--sanctuary-gold);
+  outline-offset: 3px;
+}
+
+/* Subtle olive paper grain (CSS-only; no image weight) */
+.sanctuary-surface {
+  background-color: color-mix(in srgb, var(--sanctuary-forest) 86%, var(--sanctuary-olive));
+  background-image:
+    linear-gradient(
+      160deg,
+      color-mix(in srgb, var(--sanctuary-cream) 6%, transparent),
+      transparent 42%
+    ),
+    radial-gradient(
+      circle at 12% 18%,
+      color-mix(in srgb, var(--sanctuary-gold) 7%, transparent),
+      transparent 46%
+    );
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 20%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--sanctuary-cream) 8%, transparent);
+}
+
+.sanctuary-surface--parchment {
+  background-color: var(--sanctuary-parchment);
+  background-image:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sanctuary-parchment-deep) 35%, transparent),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 80% 0%,
+      color-mix(in srgb, var(--sanctuary-olive) 8%, transparent),
+      transparent 50%
+    );
+  border: 1px solid color-mix(in srgb, var(--sanctuary-ink) 8%, transparent);
+  color: var(--sanctuary-ink);
+  box-shadow: none;
+}
+
+/* —— Chrome —— */
+.sanctuary-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  min-height: 3.1rem;
+  padding: 0.55rem clamp(1.1rem, 3vw, 2.25rem);
+  background: color-mix(in srgb, #0c1410 90%, var(--sanctuary-olive));
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 24%, transparent);
+  backdrop-filter: blur(7px);
+}
+
+.sanctuary-nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--sanctuary-cream);
+}
+
+.sanctuary-nav__mark {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1px solid var(--sanctuary-gold);
+  border-radius: 50% 42% 55% 45%;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sanctuary-gold) 35%, transparent);
+  flex: none;
+}
+
+.sanctuary-nav__links {
+  display: none;
+  align-items: center;
+  gap: clamp(1rem, 2.4vw, 1.75rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.sanctuary-nav__links a {
+  font-family: inherit !important;
+  padding-bottom: 0.12rem;
+}
+
+@media (min-width: 768px) {
+  .sanctuary-nav__links {
+    display: flex;
+  }
+}
+
+.sanctuary-nav__links a[aria-current="page"] {
+  color: var(--sanctuary-gold);
+  box-shadow: inset 0 -1px 0 var(--sanctuary-gold);
+}
+
+.sanctuary-nav__menu {
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 0;
+  color: var(--sanctuary-cream);
+  cursor: pointer;
+  padding: 0.35rem 0.15rem;
+}
+
+@media (min-width: 768px) {
+  .sanctuary-nav__menu {
+    display: none;
+  }
+}
+
+.sanctuary-nav__drawer {
+  display: none;
+  position: absolute;
+  inset: 100% 0 auto;
+  padding: 0.75rem 1.1rem 1rem;
+  background: color-mix(in srgb, var(--sanctuary-forest-deep) 94%, var(--sanctuary-olive));
+  border-bottom: 1px solid var(--sanctuary-rule);
+}
+
+.sanctuary-nav__drawer.is-open {
+  display: block;
+}
+
+.sanctuary-nav__drawer a {
+  display: block;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 18%, transparent);
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1.05rem;
+}
+
+/* —— Home —— */
+.sanctuary-home {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+}
+
+.sanctuary-home__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.sanctuary-home__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% center;
+}
+
+.sanctuary-home__veil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--sanctuary-forest-deep) 82%, var(--sanctuary-olive)) 0%,
+      color-mix(in srgb, var(--sanctuary-forest) 68%, transparent) 32%,
+      color-mix(in srgb, var(--sanctuary-forest-deep) 12%, transparent) 56%,
+      transparent 76%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sanctuary-forest-deep) 28%, transparent),
+      transparent 30%,
+      color-mix(in srgb, var(--sanctuary-forest-deep) 38%, transparent) 100%
+    );
+}
+
+.sanctuary-home__panel {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  width: min(34rem, 100%);
+  margin: clamp(4.5rem, 12vh, 7rem) clamp(1rem, 4vw, 3.5rem) 3rem;
+  padding: clamp(1.35rem, 3vw, 2.15rem) clamp(1.25rem, 3vw, 2rem);
+}
+
+.sanctuary-home__title {
+  margin: 0;
+  font-family: var(--sanctuary-display) !important;
+  font-weight: 500;
+  font-size: clamp(2.75rem, 6.2vw, 3.85rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: var(--sanctuary-cream);
+}
+
+.sanctuary-home__lede {
+  margin: 1.05rem 0 0;
+  max-width: 30ch;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: clamp(1.12rem, 2.2vw, 1.32rem);
+  font-weight: 400;
+  line-height: 1.48;
+  color: color-mix(in srgb, var(--sanctuary-cream) 90%, var(--sanctuary-fern));
+}
+
+.sanctuary-home__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.85rem;
+}
+
+.sanctuary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.55rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-cream) 52%, transparent);
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1.02rem;
+  font-weight: 400;
+  color: var(--sanctuary-cream);
+  background: color-mix(in srgb, var(--sanctuary-forest-deep) 18%, transparent);
+  transition: border-color 220ms var(--sanctuary-ease), background 220ms var(--sanctuary-ease);
+}
+
+.sanctuary-btn:hover,
+.sanctuary-btn:focus-visible {
+  border-color: var(--sanctuary-gold);
+  background: color-mix(in srgb, var(--sanctuary-gold) 12%, transparent);
+}
+
+.sanctuary-home__whisper {
+  display: inline-block;
+  margin-top: 1.2rem;
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: color-mix(in srgb, var(--sanctuary-cream) 80%, transparent);
+}
+
+.sanctuary-home__lower {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  padding: 0 clamp(1rem, 4vw, 3.5rem) clamp(2rem, 5vh, 3rem);
+}
+
+.sanctuary-home__lower .lt-v2__investigating {
+  max-width: 40rem;
+  padding: 1.15rem 1.25rem 1.3rem;
+  background:
+    linear-gradient(
+      165deg,
+      color-mix(in srgb, var(--sanctuary-forest) 70%, var(--sanctuary-olive)),
+      color-mix(in srgb, var(--sanctuary-forest-deep) 82%, transparent)
+    );
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 18%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--sanctuary-cream) 6%, transparent);
+}
+
+.sanctuary-home__lower .lt-v2__investigating,
+.sanctuary-home__lower .lt-v2__investigating * {
+  font-family: var(--sanctuary-reading) !important;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-title {
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.68rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-q {
+  font-family: var(--sanctuary-display) !important;
+  font-size: 1.12rem !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-ctx,
+.sanctuary-home__lower .lt-v2__investigating-follow {
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-title,
+.sanctuary-home__lower .lt-v2__investigating-q,
+.sanctuary-home__lower .lt-v2__investigating-follow {
+  color: var(--sanctuary-cream);
+}
+
+.sanctuary-home__lower .lt-v2__investigating-ctx {
+  color: color-mix(in srgb, var(--sanctuary-cream) 64%, var(--sanctuary-fern));
+}
+
+/* —— Observatory —— */
+.sanctuary-obs {
+  display: grid;
+  min-height: calc(100vh - 3.1rem);
+}
+
+@media (min-width: 960px) {
+  .sanctuary-obs {
+    grid-template-columns: minmax(0, 1.45fr) minmax(18rem, 0.85fr);
+  }
+}
+
+.sanctuary-obs__media {
+  position: relative;
+  min-height: 42vh;
+  isolation: isolate;
+}
+
+.sanctuary-obs__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (min-width: 960px) {
+  .sanctuary-obs__media {
+    min-height: calc(100vh - 3.1rem);
+  }
+}
+
+.sanctuary-obs__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding: clamp(1.6rem, 4vw, 2.85rem);
+  background:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--sanctuary-forest) 92%, var(--sanctuary-olive)),
+      var(--sanctuary-forest)
+    );
+  border-left: 1px solid color-mix(in srgb, var(--sanctuary-gold) 22%, transparent);
+  box-shadow: inset 1px 0 0 color-mix(in srgb, var(--sanctuary-cream) 4%, transparent);
+}
+
+.sanctuary-obs__title {
+  margin: 0;
+  font-family: var(--sanctuary-display) !important;
+  font-size: clamp(2.15rem, 4vw, 2.9rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--sanctuary-cream);
+}
+
+.sanctuary-obs__lede {
+  margin: 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+  font-size: 1.14rem;
+  line-height: 1.52;
+  color: color-mix(in srgb, var(--sanctuary-cream) 84%, var(--sanctuary-fern));
+}
+
+.sanctuary-obs__list {
+  list-style: none;
+  margin: 0.55rem 0 0;
+  padding: 0;
+}
+
+.sanctuary-obs__list li + li {
+  border-top: 1px solid var(--sanctuary-rule);
+}
+
+.sanctuary-obs__list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1.08rem;
+}
+
+.sanctuary-obs__list span[aria-hidden] {
+  color: var(--sanctuary-gold);
+  font-family: var(--sanctuary-display) !important;
+}
+
+.sanctuary-obs__bench {
+  grid-column: 1 / -1;
+  padding: 2rem clamp(1rem, 4vw, 3rem) 3.5rem;
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      color-mix(in srgb, var(--sanctuary-olive) 14%, transparent),
+      transparent 48%
+    ),
+    var(--sanctuary-forest-deep);
+}
+
+.sanctuary-obs__bench .obs-hub,
+.sanctuary-obs__bench {
+  color: color-mix(in srgb, var(--sanctuary-cream) 90%, white);
+  font-family: var(--sanctuary-reading);
+}
+
+.sanctuary-obs__bench h1,
+.sanctuary-obs__bench h2,
+.sanctuary-obs__bench h3 {
+  font-family: var(--sanctuary-display) !important;
+}
+
+/* —— Atlas courtyard —— */
+.sanctuary-atlas {
+  position: relative;
+  min-height: 100vh;
+  color: var(--sanctuary-cream);
+  background: #1a2a20;
+}
+
+.sanctuary-atlas__media {
+  position: absolute;
+  inset: 0;
+}
+
+.sanctuary-atlas__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.sanctuary-atlas__veil {
+  position: absolute;
+  inset: 0;
+  /* Light veil — keep cartographic gold detail readable */
+  background:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, #0c1611 42%, transparent) 0%,
+      transparent 22%,
+      transparent 62%,
+      color-mix(in srgb, #0c1611 36%, transparent) 100%
+    ),
+    radial-gradient(
+      ellipse at 50% 48%,
+      transparent 38%,
+      color-mix(in srgb, #0a120e 22%, transparent) 100%
+    );
+  pointer-events: none;
+}
+
+.sanctuary-atlas__chrome {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1.1rem, 3vw, 2.25rem);
+  background: color-mix(in srgb, #0c1410 55%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 16%, transparent);
+}
+
+.sanctuary-atlas__chrome .sanctuary-nav__brand {
+  font-family: var(--sanctuary-label) !important;
+}
+
+.sanctuary-atlas__chrome-place {
+  margin: 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+}
+
+.sanctuary-atlas__chrome-link {
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 0.92rem;
+  font-style: italic;
+}
+
+.sanctuary-atlas__heading {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: clamp(1.35rem, 4.5vh, 2.75rem) 1rem 0;
+}
+
+.sanctuary-atlas__kicker {
+  margin: 0;
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--sanctuary-cream) 72%, transparent);
+}
+
+.sanctuary-atlas__title {
+  margin: 0.5rem 0 0;
+  font-family: var(--sanctuary-display) !important;
+  font-size: clamp(2.2rem, 5.2vw, 3.15rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 18px color-mix(in srgb, #000 40%, transparent);
+}
+
+.sanctuary-atlas__sub {
+  margin: 0.55rem 0 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+  font-size: 1.08rem;
+  color: color-mix(in srgb, var(--sanctuary-cream) 86%, transparent);
+  text-shadow: 0 1px 12px color-mix(in srgb, #000 35%, transparent);
+}
+
+.sanctuary-atlas__rule {
+  width: 3.25rem;
+  height: 1px;
+  margin: 0.9rem auto 0;
+  background: var(--sanctuary-gold);
+}
+
+.sanctuary-atlas__field {
+  position: relative;
+  z-index: 2;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-height: min(70vh, 38rem);
+  margin: 0;
+  padding: 0;
+}
+
+.sanctuary-territory {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  max-width: 11rem;
+  padding: 0.15rem 0.1rem;
+  border: 0;
+  background: transparent;
+  color: var(--sanctuary-cream);
+  cursor: pointer;
+  text-align: left;
+  transform: translate(-50%, -50%);
+}
+
+.sanctuary-territory__label {
+  font-family: var(--sanctuary-display) !important;
+  font-size: clamp(1.05rem, 2.1vw, 1.28rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: 0.01em;
+  text-shadow:
+    0 1px 10px color-mix(in srgb, #000 55%, transparent),
+    0 0 1px color-mix(in srgb, #000 40%, transparent);
+  box-shadow: inset 0 -1px 0 var(--sanctuary-gold);
+  padding-bottom: 0.12rem;
+}
+
+.sanctuary-territory__whisper {
+  /* Reference entrance shows titles only; keep for screen readers / focus */
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sanctuary-territory:hover .sanctuary-territory__label,
+.sanctuary-territory:focus-visible .sanctuary-territory__label {
+  color: var(--sanctuary-gold-soft);
+}
+
+/*
+ * Pathway-aligned loci for sanctuary-atlas-courtyard plate
+ * (radial walks from central pavilion toward the four corners + south path).
+ */
+.sanctuary-territory[data-id="r1-living-systems"] { left: 18%; top: 26%; }
+.sanctuary-territory[data-id="r2-reality-structure"] { left: 82%; top: 27%; }
+.sanctuary-territory[data-id="r3-participation"] { left: 16%; top: 72%; }
+.sanctuary-territory[data-id="r5-time-emergence"] { left: 50%; top: 84%; }
+.sanctuary-territory[data-id="r4-meaning-orientation"] { left: 84%; top: 74%; }
+
+@media (max-width: 767px) {
+  .sanctuary-atlas__field {
+    display: grid;
+    gap: 0.7rem;
+    min-height: 0;
+    padding: 1.15rem 1rem 1.75rem;
+  }
+
+  .sanctuary-territory {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    transform: none;
+    max-width: none;
+    width: 100%;
+    padding: 0.85rem 0.95rem;
+    background: color-mix(in srgb, var(--sanctuary-forest-deep) 58%, transparent);
+    border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 22%, transparent);
+  }
+
+  .sanctuary-territory__whisper {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0.25rem 0 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+    font-family: var(--sanctuary-reading) !important;
+    font-style: italic;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    color: color-mix(in srgb, var(--sanctuary-cream) 74%, transparent);
+  }
+}
+
+.sanctuary-atlas__footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  justify-content: center;
+  padding: 0 1rem 1.65rem;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 0.98rem;
+}
+
+/* —— Living Systems territory —— */
+.sanctuary-territory-page {
+  background:
+    radial-gradient(
+      ellipse at 30% 0%,
+      color-mix(in srgb, var(--sanctuary-olive) 16%, transparent),
+      transparent 50%
+    ),
+    var(--sanctuary-forest-deep);
+  color: var(--sanctuary-cream);
+  min-height: 100vh;
+}
+
+.sanctuary-territory-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1.35rem, 3vw, 2.15rem) clamp(1.1rem, 4vw, 2.5rem);
+  background:
+    linear-gradient(
+      105deg,
+      color-mix(in srgb, var(--sanctuary-forest) 94%, var(--sanctuary-olive)),
+      var(--sanctuary-forest)
+    );
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 20%, transparent);
+}
+
+@media (min-width: 900px) {
+  .sanctuary-territory-hero {
+    align-items: end;
+  }
+}
+
+.sanctuary-crumb {
+  margin: 0;
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--sanctuary-cream) 68%, transparent);
+}
+
+.sanctuary-crumb button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.sanctuary-territory-hero__title {
+  margin: 0.4rem 0 0;
+  font-family: var(--sanctuary-display) !important;
+  font-size: clamp(2.25rem, 4.2vw, 3.15rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: none;
+}
+
+.sanctuary-territory-hero__whisper {
+  margin: 0.7rem 0 0;
+  max-width: 40rem;
+  font-family: var(--sanctuary-reading) !important;
+  font-style: italic;
+  font-size: 1.14rem;
+  line-height: 1.48;
+  color: color-mix(in srgb, var(--sanctuary-cream) 86%, var(--sanctuary-fern));
+}
+
+.sanctuary-territory-hero__ornament {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(62%, 40rem);
+  z-index: 0;
+  pointer-events: none;
+  background: url("/images/sanctuary/sanctuary-botanical-ornaments.webp") right center / cover no-repeat;
+  opacity: 0.5;
+  mix-blend-mode: soft-light;
+  filter: sepia(0.15) saturate(0.85);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%, #000 100%),
+    linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 55%, #000 100%),
+    linear-gradient(180deg, transparent 0%, #000 30%, #000 70%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+.sanctuary-territory-hero__text {
+  position: relative;
+  z-index: 1;
+}
+
+.sanctuary-territory-body {
+  display: grid;
+  gap: 0;
+}
+
+@media (min-width: 900px) {
+  .sanctuary-territory-body {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    min-height: 70vh;
+  }
+}
+
+.sanctuary-territory-body__media {
+  position: relative;
+  min-height: 16rem;
+  background: color-mix(in srgb, var(--sanctuary-forest) 40%, black);
+}
+
+.sanctuary-territory-body__media img {
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  object-fit: cover;
+}
+
+.sanctuary-territory-body__panel {
+  padding: clamp(1.45rem, 3vw, 2.35rem);
+}
+
+.sanctuary-territory-body__panel h2 {
+  margin: 0;
+  font-family: var(--sanctuary-display) !important;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--sanctuary-ink);
+}
+
+.sanctuary-panel-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+}
+
+.sanctuary-panel-list li + li {
+  border-top: 1px solid color-mix(in srgb, var(--sanctuary-ink) 12%, transparent);
+}
+
+.sanctuary-panel-list a,
+.sanctuary-panel-list button {
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1.08rem;
+  color: var(--sanctuary-ink);
+  cursor: pointer;
+}
+
+.sanctuary-panel-list .meta {
+  font-family: var(--sanctuary-label) !important;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--sanctuary-ink-soft) 80%, transparent);
+}
+
+.sanctuary-panel-block + .sanctuary-panel-block {
+  margin-top: 1.85rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sanctuary-btn,
+  .lt-sanctuary a,
+  .sanctuary-territory {
+    transition: none !important;
+  }
+}
+
+/* —— Sprint 03 cohesion —— */
+
+/* Home: intro dissolves into the cloister; no card edge. */
+.lt-sanctuary .sanctuary-home__panel {
+  background: radial-gradient(
+    ellipse 90% 85% at 30% 50%,
+    color-mix(in srgb, var(--sanctuary-forest-deep) 52%, transparent) 0%,
+    color-mix(in srgb, var(--sanctuary-forest-deep) 30%, transparent) 55%,
+    transparent 100%
+  );
+  border: 0;
+  box-shadow: none;
+  padding: clamp(2rem, 5vw, 3.25rem) clamp(1.5rem, 4vw, 3rem);
+  margin-left: clamp(0rem, 2vw, 1.5rem);
+}
+
+/* Currently Investigating: question → topics → follow, with clear rhythm. */
+.sanctuary-home__lower .lt-v2__investigating-list {
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-list li + li {
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid color-mix(in srgb, var(--sanctuary-gold) 16%, transparent);
+}
+
+.sanctuary-home__lower .lt-v2__investigating-entry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-q {
+  display: block;
+  font-size: 1.22rem !important;
+  line-height: 1.32 !important;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-ctx {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.86rem;
+  font-style: normal;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+
+.sanctuary-home__lower .lt-v2__investigating-follow {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.98rem;
+  color: var(--sanctuary-gold);
+  transition: transform 220ms var(--sanctuary-ease);
+}
+
+.sanctuary-home__lower .lt-v2__investigating-entry:hover .lt-v2__investigating-follow {
+  transform: translateX(0.2rem);
+}
+
+/* Territory interior */
+.sanctuary-territory-page .sanctuary-territory-hero {
+  padding-block: clamp(2rem, 5vw, 3.5rem);
+}
+
+.sanctuary-panel-list__static {
+  display: block;
+  padding: 0.9rem 0;
+  font-family: var(--sanctuary-reading) !important;
+  font-size: 1.08rem;
+  color: var(--sanctuary-ink);
+}
+
+.sanctuary-territory-body[data-has-media="false"] {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}
+
+.sanctuary-territory-body[data-has-media="false"] .sanctuary-territory-body__panel {
+  width: min(100%, 46rem);
+  margin-inline: auto;
+}
+
+.sanctuary-territory-body__cta {
+  margin: 1.75rem 0 0;
+}
+
+.sanctuary-btn--ink {
+  color: var(--sanctuary-ink);
+  border-color: color-mix(in srgb, var(--sanctuary-ink) 35%, transparent);
+}

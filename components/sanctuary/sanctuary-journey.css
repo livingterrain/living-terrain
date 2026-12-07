@@ -1,0 +1,131 @@
+/* Sanctuary presentation for protected Atlas journeys. Namespaced .sanctuary-journey* only. */
+
+.sanctuary-journey {
+  position: relative;
+  min-height: 100dvh;
+}
+
+.sanctuary-journey__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 50% at 70% 30%, color-mix(in srgb, var(--sanctuary-moss) 55%, transparent), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 10% 90%, color-mix(in srgb, var(--sanctuary-olive) 40%, transparent), transparent 70%),
+    var(--sanctuary-forest-deep);
+}
+
+/* Override legacy realm charcoal + wash so the olive field reads through. */
+.sanctuary-journey .atlas-v1-realm {
+  position: relative;
+  z-index: 1;
+  background-color: transparent !important;
+}
+
+.sanctuary-journey .atlas-v1-wash {
+  display: none;
+}
+
+.sanctuary-journey__chrome {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem clamp(1rem, 4vw, 2.5rem);
+}
+
+.sanctuary-journey__place {
+  font-family: var(--sanctuary-label);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-journey__return {
+  font-family: var(--sanctuary-reading);
+  font-size: 1rem;
+  color: var(--sanctuary-cream);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--sanctuary-rule);
+  padding: 0.2rem 0;
+  cursor: pointer;
+}
+
+.sanctuary-journey__return:hover,
+.sanctuary-journey__return:focus-visible {
+  border-bottom-color: var(--sanctuary-gold);
+}
+
+.sanctuary-journey__questions {
+  position: relative;
+  z-index: 10;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 8vh, 5rem) 1.5rem 4rem;
+  text-align: center;
+  color: var(--sanctuary-cream);
+}
+
+.sanctuary-journey__kicker {
+  font-family: var(--sanctuary-label);
+  font-size: 0.74rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-journey__title {
+  margin-top: 0.6rem;
+  font-family: var(--sanctuary-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.sanctuary-journey__rule {
+  width: 4rem;
+  height: 1px;
+  margin: 1.4rem auto;
+  background: var(--sanctuary-rule);
+}
+
+.sanctuary-journey__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.sanctuary-journey__question {
+  display: block;
+  width: 100%;
+  padding: 0.7rem 0.5rem;
+  font-family: var(--sanctuary-reading);
+  font-size: 1.2rem;
+  color: var(--sanctuary-cream);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  transition: color 220ms var(--sanctuary-ease);
+}
+
+button.sanctuary-journey__question:hover,
+button.sanctuary-journey__question:focus-visible {
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-journey__question--forming {
+  cursor: default;
+  opacity: 0.55;
+  font-style: italic;
+}
+
+.sanctuary-journey__question--forming em {
+  font-size: 0.85em;
+  margin-left: 0.4rem;
+}
