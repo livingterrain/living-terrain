@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07  
+**Last updated:** 2026-12-07 (Sprint 01 close)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -9,12 +9,21 @@
 
 | Item | Value |
 |---|---|
-| Checkpoint commit | `e7cc4dc14f990cdcc4fcb2ff4830883746b4675f` |
-| Checkpoint message | Establish botanical visual identity and living Atlas foundation |
-| Parent | `40a4a42` (self-hosted fonts for Vercel builds) |
-| Experimental branch | `feature/atlas-dimensional-environment` (created from `e7cc4dc`) |
-| Checkpoint also on | `feature/living-observatory-homepage` (was ahead of origin by 1 at commit time; push status may change) |
+| Visual checkpoint | `e7cc4dc` — Establish botanical visual identity and living Atlas foundation |
+| Docs framework checkpoint | `c3b0a4f` — docs: establish autonomous agent knowledge framework |
+| Active docs branch | `feature/atlas-dimensional-environment` @ `c3b0a4f` (+ Sprint 01 state-doc commit if present) |
+| Checkpoint also on | `feature/living-observatory-homepage` (ahead of origin locally at `e7cc4dc` last verified) |
 | Stack | Next.js 15 App Router, React 19, Turbopack local dev on `127.0.0.1:3001` |
+
+### Sprint 01 worktrees (local, not pushed)
+
+| Workstream | Branch | Tip | Worktree |
+|---|---|---|---|
+| Engineering integrity | `sprint01/engineering-integrity` | `0892765` | `../living-terrain-sprint01-engineering` |
+| Atlas architecture | `sprint01/atlas-architecture` | `4639cea` | `../living-terrain-sprint01-atlas` |
+| Content integrity | `sprint01/content-integrity` | `7f622a7` | `../living-terrain-sprint01-content` |
+
+Nothing from Sprint 01 has been merged into the visual checkpoint or pushed.
 
 ---
 
@@ -39,6 +48,9 @@ Other notable routes (non-exhaustive): `/essays`, `/threads/[threadId]`, `/theme
 - Journeys / living questions via Atlas V1 layer (`lib/atlas-v1/`, `components/atlas-v1/`).
 - Thread vocabulary: `lib/threads/vocabulary.ts`; assignments in publication data.
 - Terminology freeze: Thread / Trail / Strand / Pathway (canon rule).
+- Sprint 01 investigation proposal (unmerged): `docs/proposals/sprint-01-atlas-architecture.md` on `sprint01/atlas-architecture`.
+
+**Architecture findings (Verified via Sprint 01 Agent B):** Territory → essays/books is *derived* (concept → evidence → source), not authored; `/chambers/[slug]` is work/map interior, not Territory interior; 112/120 essays lack trusted canonical relations (Thread-only default remains correct for growth).
 
 ---
 
@@ -53,7 +65,7 @@ Included in the checkpoint commit (24 files), notably:
 - `public/images/atlas/living-field.png` / `.webp`  
 - Supporting chrome/token touches (`orientation.css`, `v2-foundation.css`, Header, RoomAtmosphere, AtlasV1)
 
-**Human status:** Phase 2.3 recovery visually verified as a **working checkpoint**, not declared the forever-final Atlas design.
+**Human status:** Phase 2.3 recovery visually verified as a **working checkpoint**, not declared the forever-final Atlas design. Sprint 01 did not alter it.
 
 **Rejected:** Phase 2.4 geometric dimensional placeholder (removed; not in `e7cc4dc`).
 
@@ -69,7 +81,15 @@ public/images/atlas/dimensional/
   territories/
 ```
 
-No dimensional UI implementation in source. Landscape presentation unchanged.
+No dimensional UI implementation in source. Landscape presentation unchanged. Dimensional work remains exploratory and is not a prerequisite for other development.
+
+---
+
+## Verified — Sprint 01 mechanical outcomes (on workstream branches)
+
+- **Engineering:** SearchDialog memo dependency fix (`0892765`); `tsc`, lint (warnings only), `npm run build` passed on that branch.
+- **Content:** Substack archive cursor pagination + 4 post-ID backfills (`7f622a7`); publication integrity scripts green after fix. Review: `docs/reviews/sprint-01-content-decisions.md` (on content branch).
+- **Architecture:** Proposal only (`4639cea`); no runtime changes. Canon checks passed at base.
 
 ---
 
@@ -78,17 +98,23 @@ No dimensional UI implementation in source. Landscape presentation unchanged.
 From `package.json`:
 
 - `npm run build` runs `verify-canonical` + `test-evolutionary-spiral` + `next build`
-- Additional scripts exist for publication integrity, threads, Atlas journey editorial, Substack sync, etc.
+- Publication / thread / Substack / Atlas journey editorial scripts exist and were exercised in Sprint 01 content/architecture streams
 
 ---
 
-## Verified — corpus model (canon snapshot as of 2026-10-01 notes)
+## Verified — corpus model (Sprint 01 re-measure)
 
-From atlas canon / cohesion notes (re-verify with scripts before relying on counts):
+**Verified 2026-12-07** on `sprint01/content-integrity` after post-ID backfill:
 
-- Atlas essay records: 120 (hand-authored)  
-- Publication registry + unclaimed posts → rendered corpus historically noted as 169 = 120 + 49  
-- Registry-only essays render but do not imply Atlas membership  
+- Atlas essay records: **120** (hand-authored)  
+- Publication registry: **107** posts  
+- Rendered corpus: **181** = 120 Atlas + **61** registry-only  
+- Thread assignments resolve for 112 essays in the 181 rendered set  
+- Registry-only without Threads: **30** of 61  
+
+Older canon prose still cites 95 registry / 169 rendered (2026-10-01 snapshot) — **stale; do not invent editorial updates**; mechanical count refresh is Open (see DECISIONS O7).
+
+Registry-only essays render but do not imply Atlas membership.
 
 ---
 
@@ -96,12 +122,15 @@ From atlas canon / cohesion notes (re-verify with scripts before relying on coun
 
 - `feature/living-observatory-homepage` remains the likely integration branch for Phase 2 visual work until dimensional work is approved and merged.
 - Empty dimensional folders will need `.gitkeep` or real assets before git tracks them.
+- Merging Sprint 01 engineering + content branches into the integration line is safe mechanically after review; architecture branch is docs-only.
 
 ---
 
 ## Unresolved / watch
 
-- Push/deploy status of `e7cc4dc` to origin/production (do not assume).  
-- Two publication identity pairs awaiting human decision (Cohesion 3B).  
+- Push/deploy status of `e7cc4dc` / Sprint 01 branches (do not assume; do not push without ask).  
+- Two publication identity pairs (O3) — see `docs/reviews/sprint-01-content-decisions.md`.  
 - Custom dimensional artwork not yet supplied.  
-- Whether/when landscape is superseded.
+- Whether/when landscape is superseded.  
+- Approval for Atlas architecture proposal Phases 1 + 3 (guardrails / attachment protocol).  
+- Canon wording: Territory interior vs `/chambers` (doc-only correction proposed).  

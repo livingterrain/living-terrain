@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07  
+**Last updated:** 2026-12-07 (Sprint 01 close)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -35,7 +35,7 @@ No bookstore patterns; field journal links are marginal whispers.
 
 ### A7 — Phase 2.3 botanical Atlas landscape is the accepted working entrance
 **Source:** Human visual verification after surgical recovery (2026-12-01 conversation).  
-Committed in `e7cc4dc`. Checkpoint, not claimed as eternal final design.
+Committed in `e7cc4dc`. Checkpoint, not claimed as eternal final design. Sprint 01 preserved it.
 
 ### A8 — Phase 2.0–2.3 botanical visual identity foundation
 **Source:** Commit `e7cc4dc`.  
@@ -44,6 +44,10 @@ Observatory/Atlas botanical tokens; Atlas-scoped typography; landscape artwork +
 ### A9 — Dimensional asset folders may be prepared without changing presentation
 **Source:** Human instruction (2026-12-01): create experimental branch + empty `public/images/atlas/dimensional/{environment,territories}/`.  
 Preparation only.
+
+### A10 — Autonomous Sprint 01 authorized
+**Source:** Human instruction (2026-12-07): commit docs checkpoint; run parallel Agents A/B/C; maximize independent progress; no push/deploy/deps/creative redesign; update state docs; return consolidated report.  
+Dimensional artwork remains exploratory, not a prerequisite.
 
 ---
 
@@ -63,10 +67,14 @@ Significant visual regression vs approved artistic direction. Removed from tree 
 
 ### D2 — Editorial integration of registry-only essays
 **Source:** Canon / cohesion notes.  
-Requires approval; publication ≠ canonical Atlas relation.
+Requires approval; publication ≠ canonical Atlas relation. Sprint 01 count: 61 registry-only (30 without Threads).
 
 ### D3 — Automatic `/themes/*` → `/threads/*` redirects
 **Source:** Explicitly decided against (2026-09-22); reconsider only if a Theme is retired.
+
+### D4 — Atlas architecture proposal Phases 2 + 5
+**Source:** Sprint 01 proposal (`docs/proposals/sprint-01-atlas-architecture.md`).  
+Computed depth-for-reports and visitor-visible inspect whispers — not recommended to start now; require separate approval.
 
 ---
 
@@ -86,18 +94,35 @@ File naming, formats, responsive crops, territory-to-file mapping, motion requir
 **Blocked work:** ROADMAP M1 completion beyond dropping files.
 
 ### O3 — Cohesion Phase 3B identity pairs
-**Source:** Canon / `docs/atlas-2.0-phase-0.md`.  
-Two identity pairs await human decision; integrity tooling pending review.
+**Source:** Canon / Sprint 01 review `docs/reviews/sprint-01-content-decisions.md` (on `sprint01/content-integrity`).  
+Pairs awaiting decision:
+
+- **e66** ↔ Substack *The Missing Signal Isn't Metabolic* — same work (retitled) or distinct?
+- **e92** ↔ Substack *Chronic Illness Is a Paused Process* — same work or distinct? (dates differ by 16 days)
+
+Integrity tooling is repaired; human review of Cohesion 3B completeness still open.
 
 ### O4 — Medium-only republication backlog
-**Source:** Cohesion notes (74 Medium-only essays historically noted).  
-Editorial sequencing not decided here.
+**Source:** Cohesion notes + Sprint 01 review.  
+74 Medium-only Atlas essays historically listed; sequencing not decided. Date-only unmatched candidates: e7, e67, e71, e74, e96 (e66 overlaps O3).
 
 ### O5 — When to deepen Observatory creatively
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
 
-### O6 — Push / production promotion of `e7cc4dc`
-Not decided in-repo by this documentation task. Agents must not push or deploy without explicit ask.
+### O6 — Push / production promotion
+Not decided for `e7cc4dc` or Sprint 01 branches. Agents must not push or deploy without explicit ask.
+
+### O7 — Refresh stale corpus counts in canon prose
+**Source:** Sprint 01 Agent C.  
+Canon still cites 95 registry / 169 rendered; verified now 107 / 181. Approve mechanical docs update?
+
+### O8 — Approve Atlas architecture Phases 1 + 3 (guardrails / attachment protocol)
+**Source:** Sprint 01 proposal.  
+Non-visual. Also: approve doc-only correction that Territory interior ≠ `/chambers/[slug]`?
+
+### O9 — `before-collapse` Territory placement
+**Source:** Sprint 01 proposal.  
+Question is under r5 but starts at `relationship` (r3). Intentional whitelist, or flag under a future coherence guard?
 
 ---
 
