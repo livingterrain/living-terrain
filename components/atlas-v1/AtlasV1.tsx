@@ -32,6 +32,7 @@ import type { AtlasCanonicalView } from "@/lib/canonical/atlas-view";
 import { getQuestionPlacement } from "@/lib/atlas/architecture";
 import { appendThreadPoint } from "@/lib/atlas-v1/living-thread";
 import { LivingThread } from "@/components/atlas-v1/LivingThread";
+import { SanctuaryJourneyShell } from "@/components/sanctuary/SanctuaryJourneyShell";
 import type { AtlasBranchOffer } from "@/lib/atlas/branches";
 import {
   clearJourneyReturnSnapshot,
@@ -156,13 +157,20 @@ export function AtlasV1({
   canonical,
   bootstrapQuestionId,
   onRequestSanctuaryEntrance,
+  surfacePresentation = "legacy",
 }: {
   canonical: AtlasCanonicalView;
   /** Optional: open a living question journey immediately (Sanctuary prototype handoff). */
   bootstrapQuestionId?: AtlasV1QuestionId;
   /** Optional: return control to Sanctuary courtyard entrance. */
   onRequestSanctuaryEntrance?: () => void;
+  /**
+   * "legacy" (default): Phase 2.3 TheVoid landscape shell.
+   * "sanctuary": Sanctuary chrome/backdrop; TheVoid is never mounted. Journey logic identical.
+   */
+  surfacePresentation?: "legacy" | "sanctuary";
 }) {
+  const sanctuary = surfacePresentation === "sanctuary";
   const reduced = usePrefersReducedMotion();
   const [view, setView] = useState<View>("void");
   const [journey, setJourney] = useState<JourneyState | null>(null);
@@ -592,7 +600,7 @@ export function AtlasV1({
     [clearLinger, clearNoticeTimer, pushHistory, scrollTop],
   );
 
-  return (
+  const realm = (
     <div
       ref={shellRef}
       className="atlas-v1-realm min-h-[100dvh] text-ivory"
@@ -607,12 +615,14 @@ export function AtlasV1({
         aria-hidden
       />
 
-      {/* Climate + language live in TheVoid; not trapped in a fixed shell */}
-      <div aria-hidden={voidHidden ? true : undefined}>
-        <TheVoid onChoose={startQuestion} surface={showVoidSurface} />
-      </div>
+      {/* Climate + language live in TheVoid; Sanctuary supplies its own chooser. */}
+      {!sanctuary && (
+        <div aria-hidden={voidHidden ? true : undefined}>
+          <TheVoid onChoose={startQuestion} surface={showVoidSurface} />
+        </div>
+      )}
 
-      {onRequestSanctuaryEntrance && !showJourney ? (
+      {!sanctuary && onRequestSanctuaryEntrance && !showJourney ? (
         <div className="relative z-20 flex justify-center px-4 pb-6">
           <button
             type="button"
@@ -652,5 +662,17 @@ export function AtlasV1({
         />
       )}
     </div>
+  );
+
+  if (!sanctuary) return realm;
+
+  return (
+    <SanctuaryJourneyShell
+      showQuestions={!showJourney}
+      onChoose={startQuestion}
+      onRequestSanctuaryEntrance={onRequestSanctuaryEntrance}
+    >
+      {realm}
+    </SanctuaryJourneyShell>
   );
 }

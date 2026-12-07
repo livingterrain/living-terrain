@@ -49,6 +49,7 @@ export function SanctuaryAtlas({
         canonical={canonical}
         bootstrapQuestionId={mode.questionId}
         onRequestSanctuaryEntrance={backToEntrance}
+        surfacePresentation="sanctuary"
       />
     );
   }
