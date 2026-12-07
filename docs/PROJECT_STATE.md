@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Living Sanctuary Sprint 04 Completion)  
+**Last updated:** 2026-12-07 (Living Sanctuary Sprint 04.1 Continuity)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -184,7 +184,23 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 | Screenshots | `docs/references/sprint-04/screenshots/` |
 | Preview | `http://127.0.0.1:3001` (local; not pushed) |
 
-**Residual (Verified):** `/books`, `/visual-maps`, map/chamber/theme/question routes, some Observatory sub-routes still pre-Sanctuary; Pathway slug destinations unresolved (O13); territory plates need Chelsea approval (O14).
+**Residual (Sprint 04):** largely addressed in Sprint 04.1 for books/chambers/questions; Visual Maps retired; Pathway slug policy (O13) and plate approval (O14) remain.
+
+---
+
+## Verified — Living Sanctuary Sprint 04.1
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start | `ddb40b9` |
+| Report | `docs/references/sprint-04.1/SPRINT_041_REPORT.md` |
+| Surfaces | Books, `/atlas/[slug]`, chambers, questions, quotations, about/join + Sanctuary loading/error/not-found |
+| Essays | Registry **112** = live Substack; rendered corpus **186**; Dec 2026 posts present |
+| Visual Maps | Publicly retired; redirects to `/inquiry`; source archived |
+| DNA instrument | **Not found** in recoverable history (`dna-recovery.md`) |
+| QA | 40/40 click-through PASS; canonical + substack-sync OK |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
 
 ---
 
@@ -192,8 +208,9 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 
 - Push/deploy / primary-line merge of Sanctuary (O11).  
 - Four territory plates approval (O14).  
-- Residual room chrome (O12) and Pathway slug policy (O13).  
+- Pathway slug policy (O13).  
 - Two publication identity pairs (O3).  
+- Whether remembered DNA = Evolutionary Spiral (link from Living Systems?) or off-repo.  
 - Custom dimensional artwork not yet supplied.  
-- Atlas architecture Phases 1 + 3 approval; Territory vs chambers wording.  
+- Atlas architecture Phases 1 + 3; Territory vs chambers wording.  
 - Voice/tone inferred items I1–I6.  

@@ -2,10 +2,10 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 04 Sanctuary Completion)  
+**Last updated:** 2026-12-07 (Sprint 04.1 Continuity)  
 **Baseline:** Visual checkpoint `e7cc4dc` (recoverable). Living Sanctuary preferred-candidate line: `feature/living-sanctuary-sprint02`.  
-**Sprint 03 report:** `docs/references/sprint-03/SPRINT_03_REPORT.md`.  
-**Sprint 04 report:** `docs/references/sprint-04/SPRINT_04_REPORT.md`.
+**Sprint 04 report:** `docs/references/sprint-04/SPRINT_04_REPORT.md`.  
+**Sprint 04.1 report:** `docs/references/sprint-04.1/SPRINT_041_REPORT.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -123,6 +123,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 **Evidence:** `docs/references/sprint-04/SPRINT_04_REPORT.md`; click-through 36/36; circulation + threads tests.  
 **Includes:** Sanctuary chrome on Shelves/Writing/charts/Obs reading/Threads; `/threads` canonical; five territory media plates (4 exploratory).  
 **Not included:** production push; residual rooms (O12); Pathway slug restore (O13); plate acceptance (O14).
+
+---
+
+### M12 — Sprint 04.1 Feature Recovery / Continuity · **Done** (local)
+
+**Evidence:** `docs/references/sprint-04.1/SPRINT_041_REPORT.md`; click-through 40/40.  
+**Includes:** Sanctuary books/chambers/status states; Substack sync (112); Visual Maps public retirement; DNA search documented not found.  
+**Not included:** production push; O3 identity close; DNA invention / Spiral Living-Systems link pending human.
 
 ---
 

@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 04 Sanctuary Completion)  
+**Last updated:** 2026-12-07 (Sprint 04.1 Continuity)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -64,6 +64,13 @@ Journey integration via presentation adapter (not engine rewrite) is in-scope. A
 ### A14 — Essay Threads canonical at `/threads`
 **Source:** Sprint 04 Agent B + human Sprint 04 direction to consolidate duplicate Threads navigation.  
 `/observatory/threads` redirects to `/threads`. `/observatory/threads/[slug]` remains Pathway-era redirect to `/observatory` until Pathway destinations are restored or retired.
+
+### A15 — Sprint 04.1 Feature Recovery / Continuity authorized
+**Source:** Human instruction (2026-12-07): prioritize functionality over aesthetic experimentation; legacy Sanctuary cleanup; Substack sync; DNA recovery search; temporary Visual Maps retirement. No push/deploy.
+
+### A16 — Visual Maps temporarily retired from public visitor experience
+**Source:** Sprint 04.1 Agent D + human direction.  
+Public links removed; `/visual-maps` redirects to `/inquiry`; source/artwork preserved for restore (`docs/references/sprint-04.1/visual-maps-archive.md`). Does not retire Atlas charted maps or other instruments.
 
 ---
 
