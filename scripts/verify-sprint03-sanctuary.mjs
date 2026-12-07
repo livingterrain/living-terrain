@@ -240,7 +240,7 @@ async function clickThrough(engineName, browserType, contextOptions, shotPrefix)
   });
 
   await step("return to sanctuary Atlas", async () => {
-    const back = page.getByRole("button", { name: /Return to sanctuary Atlas/i }).first();
+    const back = page.getByRole("button", { name: /Return to (the|sanctuary) Atlas/i }).first();
     if (await back.count()) {
       await back.click();
       await settle(page, 1000);

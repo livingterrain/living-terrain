@@ -1,6 +1,16 @@
 "use client";
 
-import { useEffect, useState, useCallback, useMemo } from "react";
+import {
+  useEffect,
+  useState,
+  useCallback,
+  useMemo,
+  useRef,
+  useId,
+  type KeyboardEvent as ReactKeyboardEvent,
+} from "react";
+import { createPortal } from "react-dom";
+import { useRouter } from "next/navigation";
 import { useTerrainNavigation } from "@/components/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { buildSearchIndex } from "@/lib/content";
@@ -18,16 +28,63 @@ const typeLabels: Record<SearchResult["type"], string> = {
 };
 
 interface SearchDialogProps {
-  /** Map sky — dark glass and bond-language, not catalog UI */
-  variant?: "site" | "map";
+  /**
+   * "map" — Map sky: dark glass and bond-language, not catalog UI.
+   * "sanctuary" — Sanctuary chrome: trigger styled by `triggerClassName`,
+   *   results navigate with the app router (no threshold veil).
+   */
+  variant?: "site" | "map" | "sanctuary";
+  /** Overrides the default trigger styling (Sanctuary chrome supplies its own). */
+  triggerClassName?: string;
 }
 
-export function SearchDialog({ variant = "site" }: SearchDialogProps) {
+const FOCUSABLE = 'input, button, a[href], [tabindex]:not([tabindex="-1"])';
+
+export function SearchDialog({
+  variant = "site",
+  triggerClassName,
+}: SearchDialogProps) {
   const isMap = variant === "map";
   const [open, setOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const [query, setQuery] = useState("");
   const [index, setIndex] = useState<SearchResult[] | null>(null);
-  const { navigate } = useTerrainNavigation();
+  const { navigate: terrainNavigate } = useTerrainNavigation();
+  const router = useRouter();
+  const navigate = useCallback(
+    (href: string) => {
+      if (variant === "sanctuary") router.push(href);
+      else terrainNavigate(href);
+    },
+    [variant, router, terrainNavigate],
+  );
+  const triggerRef = useRef<HTMLButtonElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const wasOpen = useRef(false);
+  const dialogId = useId();
+
+  useEffect(() => setMounted(true), []);
+
+  // Return focus to the trigger when the dialog closes.
+  useEffect(() => {
+    if (wasOpen.current && !open) triggerRef.current?.focus();
+    wasOpen.current = open;
+  }, [open]);
+
+  const onPanelKeyDown = useCallback((e: ReactKeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== "Tab") return;
+    const nodes = panelRef.current?.querySelectorAll<HTMLElement>(FOCUSABLE);
+    if (!nodes || nodes.length === 0) return;
+    const first = nodes[0];
+    const last = nodes[nodes.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }, []);
 
   useEffect(() => {
     if (!open || index !== null) return;
@@ -72,11 +129,17 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
   return (
     <>
       <button
+        ref={triggerRef}
+        type="button"
         onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        aria-expanded={open}
+        aria-controls={open ? dialogId : undefined}
         className={
-          isMap
+          triggerClassName ??
+          (isMap
             ? "font-heading text-[0.75rem] tracking-[0.06em] text-ivory/42 transition-colors duration-700 hover:text-ivory/68 active:text-ivory/80"
-            : "type-meta text-charcoal-muted transition-colors duration-500 hover:text-forest active:text-forest/80"
+            : "type-meta text-charcoal-muted transition-colors duration-500 hover:text-forest active:text-forest/80")
         }
         aria-label={
           isMap ? "Trace a thread through the terrain" : "Search the terrain"
@@ -85,6 +148,8 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
         {isMap ? "Trace" : "Search"}
       </button>
 
+      {mounted &&
+        createPortal(
       <AnimatePresence>
         {open && (
           <>
@@ -101,6 +166,12 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
               onClick={() => setOpen(false)}
             />
             <motion.div
+              ref={panelRef}
+              id={dialogId}
+              role="dialog"
+              aria-modal="true"
+              aria-label="Search the terrain"
+              onKeyDown={onPanelKeyDown}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -127,8 +198,14 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
                   <input
                     autoFocus
                     type="text"
+                    inputMode="search"
+                    enterKeyHint="search"
+                    aria-label="Search the terrain"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" && results[0]) go(results[0].href);
+                    }}
                     placeholder={
                       isMap
                         ? "Name what you are looking for…"
@@ -157,6 +234,7 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
                   )}
                   {results.map((result) => (
                     <button
+                      type="button"
                       key={result.id}
                       onClick={() => go(result.href)}
                       className={cn(
@@ -196,7 +274,9 @@ export function SearchDialog({ variant = "site" }: SearchDialogProps) {
             </motion.div>
           </>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+          document.body,
+        )}
     </>
   );
 }

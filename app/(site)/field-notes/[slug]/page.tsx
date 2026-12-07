@@ -46,6 +46,7 @@ export default async function FieldNotePage({ params }: PageProps) {
       }
       nodeRef={nodeRef}
       returnHref="/inquiry"
+      returnLabel="Return to the Shelves"
       variant="notebook"
     >
       <div className="italic">{renderBody(note.body)}</div>

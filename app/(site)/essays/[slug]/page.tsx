@@ -133,6 +133,7 @@ export default async function EssayPage({ params }: PageProps) {
       }
       navBefore={<AtlasJourneyReturn evidenceRoute={`/essays/${essay.slug}`} />}
       returnHref="/essays"
+      returnLabel="Return to Writing"
       variant="library"
     >
       {hasBody ? (

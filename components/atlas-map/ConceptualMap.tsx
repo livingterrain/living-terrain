@@ -56,7 +56,7 @@ function Opening({ onBegin }: { onBegin: (inquiry: AtlasInquiry) => void }) {
           href="/atlas"
           className="mt-16 inline-block font-body text-[0.8125rem] text-[#1c1812]/4 underline decoration-[#1c1812]/15 underline-offset-4 transition-colors duration-500 hover:text-[#1c1812]/7"
         >
-          Return to the archive
+          Return to the Atlas
         </Link>
       </div>
     </div>
