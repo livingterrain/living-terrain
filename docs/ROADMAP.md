@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Reference Library gaps + Sprint 02 backlog)  
-**Baseline:** Visual checkpoint `e7cc4dc`. Docs framework `c3b0a4f` on `feature/atlas-dimensional-environment`. Sprint 01 parallel branches exist locally (not pushed).  
-**Next sprint plan:** `docs/references/SPRINT_02_BACKLOG.md`.
+**Last updated:** 2026-12-07 (Sprint 03 Sanctuary Continuity)  
+**Baseline:** Visual checkpoint `e7cc4dc`. Docs framework `c3b0a4f` on `feature/atlas-dimensional-environment`. Sprint 01 parallel branches exist locally (not pushed). Living Sanctuary experimental line: `feature/living-sanctuary-sprint02`.  
+**Sprint 03 report:** `docs/references/sprint-03/SPRINT_03_REPORT.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -106,8 +106,16 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 ### M9 — Living Sanctuary prototype review / adoption · **Blocked** (human review)
 
 **Branch:** `feature/living-sanctuary-sprint02`  
-**Goal:** Review sanctuary homepage, Observatory, Atlas courtyard, Living Systems; decide O11 (replace / experimental-only / coexist).  
+**Goal:** Review sanctuary homepage, Observatory, Atlas courtyard, territories, journeys; decide O11 (replace / experimental-only / coexist).  
 **Agent may do after decision:** merge, flag, or park; do not push/deploy without ask.
+
+---
+
+### M10 — Living Sanctuary Sprint 03 continuity · **Done** (local experimental branch)
+
+**Evidence:** `docs/references/sprint-03/SPRINT_03_REPORT.md`; click-through 56/56; route matrix; screenshots.  
+**Includes:** nav route fixes; sanctuary journey presentation adapter; five-territory SanctuaryTerritory; QA harness.  
+**Not included:** production adoption (O11); Sanctuary-skinning Shelves/Writing/charts (O12); `/observatory/threads` policy (O13); new territory art (O14).
 
 ---
 

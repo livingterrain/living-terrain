@@ -1,36 +1,41 @@
-# Sprint 03 — Route verification matrix (Agent A)
+# Sprint 03 — Route verification matrix
 
-Verified 2026-12-07 against `next dev` (port 3055) on `sprint03/nav-routes`; `npx tsc --noEmit` and eslint on touched files clean.
-Caveat: in dev, `notFound()` and `redirect()` on streamed pages can report HTTP 200, so those rows are marked from source reading, not status code alone.
+**Agent A** inventory verified 2026-12-07 on `sprint03/nav-routes` (`14f9bcf`).  
+**Agent D** click-through verified 2026-12-07 on integrated `feature/living-sanctuary-sprint02` @ `http://127.0.0.1:3001` (Chromium + WebKit, desktop + mobile) — see `qa-clickthrough-results.md`.
+
+Caveat: in Next.js dev, `notFound()` / `redirect()` on streamed pages can report HTTP 200; rows below combine status codes with source + click-through.
 
 | Route | Expected | Status | Notes |
 |---|---|---|---|
-| `/` | Sanctuary home | OK (200) | CTAs → `/observatory`, `/atlas`, `/essays` all OK |
-| `/observatory` | Sanctuary Observatory | OK | |
-| `/observatory/growing` | Index of growing ideas | **FIXED** (was soft-404 via `[slug]` RESERVED) | New page; lists `getGrowingIdeas()` |
-| `/observatory/growing/[slug]` | Idea detail | OK | `constraint-as-companion` 200 |
-| `/observatory/observations` | Index | **FIXED** | Redirects to `/observatory#obs-field` (no list API for an index; none invented) |
-| `/observatory/observations/[slug]` | Observation detail | OK (unchanged) | |
-| `/observatory/the-text` | The text | OK | |
-| `/observatory/threads` | — | **STILL BROKEN (soft 404)** | Only `[slug]`; RESERVED → notFound. Not linked from any sanctuary entry point |
-| `/observatory/q`, `/proto`, `/cinematic`, `/legacy` | Reserved legacy | Not audited | Not sanctuary entry points |
-| `/threads` | Thread index | **FIXED** (was 404) | New page from `THREADS` vocabulary (ten essay Threads) |
-| `/threads/[threadId]` | Thread page | OK | `boundary` 200 |
-| `/atlas` | Sanctuary Atlas | OK | |
-| `/atlas/charts` | Charted maps (Atlas footer link) | OK | |
-| `/inquiry` | Shelves | OK | Nav |
-| `/essays` | Writing | OK | Nav, home whisper, Atlas chrome |
-| `/evolutionary-spiral` | Spiral | OK | Linked from sanctuary components |
-| `SanctuaryNav` links (Home, Observatory, Atlas, The Shelves, Writing) | all valid | OK | No changes needed |
-| `SanctuaryLivingSystems` `work.href` | data-driven | Not audited | Component not in a routed page found under `app/` |
+| `/` | Sanctuary home | OK | CTAs → Observatory, Atlas, Writing; Currently Investigating hierarchy separated |
+| `/observatory` | Sanctuary Observatory | OK | Pathways repaired |
+| `/observatory/growing` | Growing ideas index | **FIXED** | Was soft-404 via `[slug]` RESERVED; lists `getGrowingIdeas()` |
+| `/observatory/growing/[slug]` | Idea detail | OK | Click-through PASS |
+| `/observatory/observations` | Redirect to hub | **FIXED** | `redirect("/observatory#obs-field")` → ObservatoryV1 Field observations |
+| `/observatory/observations/[slug]` | Observation detail | OK | Unchanged |
+| `/observatory/the-text` | The text | OK | Pathway linked |
+| `/observatory/threads` | — | **STILL soft-404** | Unlinked; Sanctuary pathway uses `/threads` instead |
+| `/threads` | Thread index | **FIXED** | From `THREADS` vocabulary |
+| `/threads/[threadId]` | Thread page | OK | Click-through PASS |
+| `/atlas` | Sanctuary courtyard | OK | No Phase 2.3 Void / living-field on entrance |
+| `/atlas` → territory | SanctuaryTerritory | OK | All five Root Territories |
+| `/atlas` → Enter living journeys | SanctuaryJourneyShell + AtlasV1 | OK | No Void; return restores courtyard |
+| `/atlas/charts` | Charted maps | OK | Reachable; legacy room chrome |
+| `/inquiry` | Shelves | OK | Reachable; legacy room chrome |
+| `/essays` | Writing | OK | Reachable; legacy room chrome |
+| `/evolutionary-spiral` | Spiral | OK | Linked from sanctuary surfaces (HTTP) |
+| SanctuaryNav (Home, Observatory, Atlas, Shelves, Writing) | Valid | OK | Mobile via Menu drawer |
 
-## Fixes
-1. Added `app/(site)/observatory/growing/page.tsx`.
-2. Added `app/(site)/observatory/observations/page.tsx` (redirect to hub section).
-3. Added `app/(site)/threads/page.tsx`.
-4. `SanctuaryObservatory` PATHWAYS: observations → `/observatory#obs-field`; growing and threads valid via new pages.
+## Fixes shipped
 
-## Remaining
-- `/observatory/threads` soft 404 (unlinked).
-- Pages reuse existing Observatory/Lantern shells, not SanctuaryShell/Nav (left to avoid conflicts with Agents B/C).
-- `/observatory#obs-field` anchor lives in the hub rendered on that same page.
+1. `app/(site)/observatory/growing/page.tsx`  
+2. `app/(site)/observatory/observations/page.tsx`  
+3. `app/(site)/threads/page.tsx`  
+4. Sanctuary Observatory PATHWAYS → growing / `#obs-field` / the-text / `/threads`  
+5. Territory courtyard buttons restored as real `<ul>/<li>/<button>` (a11y; Agent D)
+
+## Remaining (not blockers for entrance→journey continuity)
+
+- SanctuaryShell not yet applied to `/inquiry`, `/essays`, `/atlas/charts`, Observatory reading shells  
+- `/observatory/threads` soft-404 (unlinked)  
+- Per-territory artwork beyond Living Systems  

@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 01 close)  
+**Last updated:** 2026-12-07 (Sprint 03 continuity)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -52,6 +52,10 @@ Dimensional artwork remains exploratory, not a prerequisite.
 ### A11 — Living Sanctuary approved as experimental creative direction
 **Source:** Chelsea (2026-12-07) attached triptych + Atlas courtyard references; Sprint 02 initiated.  
 Authorized experimental prototype on `feature/living-sanctuary-sprint02`. Does **not** by itself retire Phase 2.3 on other branches.
+
+### A12 — Sprint 03 Sanctuary Continuity authorized
+**Source:** Human instruction (2026-12-07): start from `dab10b8` on `feature/living-sanctuary-sprint02`; parallel nav / journey / visual / QA agents; preserve art direction; no push/deploy/WebGL/invented canon.  
+Journey integration via presentation adapter (not engine rewrite) is in-scope. Adoption vs Phase 2.3 remains **O11**.
 
 ---
 
@@ -133,9 +137,21 @@ Question is under r5 but starts at `relationship` (r3). Intentional whitelist, o
 Approve, revise, or reject inferred items before agents treat them as normative.
 
 ### O11 — Living Sanctuary prototype adoption
-**Source:** Chelsea-approved reference images (2026-12-07) + Sprint 02 branch `feature/living-sanctuary-sprint02`.  
+**Source:** Chelsea-approved reference images (2026-12-07) + Sprint 02/03 branch `feature/living-sanctuary-sprint02`.  
 Does the Sanctuary direction **replace** Phase 2.3 / prior constellation as the accepted visitor presentation, remain experimental-only, or coexist (flag/route)?  
-**Blocked work:** Production adoption; merge into primary integration line.
+**Blocked work:** Production adoption; merge into primary integration line. Sprint 03 continuity does not close this.
+
+### O12 — Sanctuary chrome depth for Shelves / Writing / charts / Observatory shells
+**Source:** Sprint 03 Agent D residual.  
+Extend SanctuaryShell + SanctuaryNav to `/inquiry`, `/essays`, `/atlas/charts`, and Observatory reading shells, or keep distinct room atmospheres?
+
+### O13 — `/observatory/threads` index policy
+**Source:** Sprint 03 Agent A.  
+Soft-404 today; Sanctuary pathway uses `/threads`. Add Observatory threads index, redirect to `/threads`, or leave collapsed?
+
+### O14 — Per-territory Sanctuary artwork
+**Source:** Sprint 03 Agent C/D.  
+Only Living Systems has approved territory media; others share ornamental treatment. Approve additional territory artwork when available?
 
 ---
 

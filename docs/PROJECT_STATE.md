@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Living Sanctuary Sprint 02 prototype)  
+**Last updated:** 2026-12-07 (Living Sanctuary Sprint 03 continuity)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -150,13 +150,34 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 
 ---
 
+## Verified — Living Sanctuary Sprint 03 (continuity)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start checkpoint | `dab10b8` |
+| Report | `docs/references/sprint-03/SPRINT_03_REPORT.md` |
+| Route matrix | `docs/references/sprint-03/route-verification-matrix.md` |
+| Click-through | `docs/references/sprint-03/qa-clickthrough-results.md` (56/56 PASS; Chromium + WebKit × desktop/mobile) |
+| Screenshots | `docs/references/sprint-03/screenshots/` |
+| Journey presentation | `surfacePresentation="sanctuary"` + `SanctuaryJourneyShell` — Phase 2.3 Void not mounted on Sanctuary Atlas path |
+| Territories | All five Root Territories via `SanctuaryTerritory` (real matrix content; Living Systems has territory media) |
+| Route fixes | `/observatory/growing`, `/observatory/observations` → `#obs-field`, `/threads` index |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
+
+**Residual (Verified):** Shelves, Writing, charted maps, and some Observatory nested shells still use pre-Sanctuary room chrome; `/observatory/threads` remains soft-404 and unlinked.
+
+---
+
 ## Unresolved / watch
 
-- Push/deploy status of `e7cc4dc` / Sprint 01 branches (do not assume; do not push without ask).  
+- Push/deploy status of `e7cc4dc` / Sprint 01 / Sanctuary branches (do not assume; do not push without ask).  
 - Two publication identity pairs (O3) — see `docs/references/sprint-01/sprint-01-content-decisions.md`.  
 - Custom dimensional artwork not yet supplied.  
-- Whether/when landscape is superseded.  
+- Whether/when landscape is superseded (O11 includes Sanctuary adoption).  
 - Approval for Atlas architecture proposal Phases 1 + 3 (guardrails / attachment protocol).  
 - Canon wording: Territory interior vs `/chambers` (doc-only correction proposed).  
 - Voice/tone inferred items I1–I6 awaiting approval.  
-- Sprint 02 backlog execution (`docs/references/SPRINT_02_BACKLOG.md`).  
+- Whether to Sanctuary-skin Shelves / Writing / charts / Observatory reading shells.  
+- `/observatory/threads` index vs redirect vs leave collapsed.  
+- Per-territory artwork beyond Living Systems.  
