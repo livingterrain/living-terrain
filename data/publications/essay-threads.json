@@ -17,6 +17,13 @@
       ]
     },
     {
+      "slug": "ai-may-be-democratizing-more-than",
+      "threadIds": [
+        "intelligence",
+        "technology"
+      ]
+    },
+    {
       "slug": "becoming-the-template",
       "threadIds": [
         "logos",
@@ -246,6 +253,12 @@
       ]
     },
     {
+      "slug": "sometimes-my-world-has-to-get-smaller",
+      "threadIds": [
+        "boundary"
+      ]
+    },
+    {
       "slug": "structure-is-stabilized-rhythm-across-time",
       "threadIds": [
         "constraint",
@@ -288,10 +301,22 @@
       ]
     },
     {
+      "slug": "the-body-is-telling-a-story",
+      "threadIds": [
+        "feedback"
+      ]
+    },
+    {
       "slug": "the-body-keeps-rhythm-because-reality-is-rhythmic",
       "threadIds": [
         "constraint",
         "feedback"
+      ]
+    },
+    {
+      "slug": "the-capacity-to-become",
+      "threadIds": [
+        "constraint"
       ]
     },
     {
@@ -313,9 +338,28 @@
       ]
     },
     {
+      "slug": "the-conditions-of-capacity",
+      "threadIds": [
+        "constraint"
+      ]
+    },
+    {
+      "slug": "the-conditions-that-make-us-well",
+      "threadIds": [
+        "relationship",
+        "constraint"
+      ]
+    },
+    {
       "slug": "the-consciousness-crisis-why-our",
       "threadIds": [
         "consciousness"
+      ]
+    },
+    {
+      "slug": "the-consumption-of-reality",
+      "threadIds": [
+        "participation"
       ]
     },
     {
@@ -333,10 +377,23 @@
       ]
     },
     {
+      "slug": "the-distance-between-words",
+      "threadIds": [
+        "translation",
+        "technology"
+      ]
+    },
+    {
       "slug": "the-evolution-of-language",
       "threadIds": [
         "logos",
         "technology"
+      ]
+    },
+    {
+      "slug": "the-evolution-of-what-we-recognize",
+      "threadIds": [
+        "intelligence"
       ]
     },
     {
@@ -417,6 +474,13 @@
       ]
     },
     {
+      "slug": "the-languages-we-separated",
+      "threadIds": [
+        "translation",
+        "feedback"
+      ]
+    },
+    {
       "slug": "the-last-20-why-natural-healing-got",
       "threadIds": [
         "participation",
@@ -456,6 +520,20 @@
       ]
     },
     {
+      "slug": "the-resistance-of-reality",
+      "threadIds": [
+        "constraint",
+        "participation"
+      ]
+    },
+    {
+      "slug": "the-resistance-that-makes-us",
+      "threadIds": [
+        "constraint",
+        "technology"
+      ]
+    },
+    {
       "slug": "the-revolution-after-ai",
       "threadIds": [
         "participation",
@@ -463,10 +541,22 @@
       ]
     },
     {
+      "slug": "the-safety-to-become-yourself",
+      "threadIds": [
+        "relationship"
+      ]
+    },
+    {
       "slug": "the-second-printing-press",
       "threadIds": [
         "intelligence",
         "technology"
+      ]
+    },
+    {
+      "slug": "the-shape-a-relationship-makes-around",
+      "threadIds": [
+        "relationship"
       ]
     },
     {
@@ -485,6 +575,12 @@
       "slug": "the-smart-loop-why-awakening-isn-t-mystical",
       "threadIds": [
         "feedback"
+      ]
+    },
+    {
+      "slug": "the-spiritual-war-on-relationships",
+      "threadIds": [
+        "relationship"
       ]
     },
     {
@@ -582,6 +678,14 @@
       ]
     },
     {
+      "slug": "what-are-we-becoming-in-relationship",
+      "threadIds": [
+        "intelligence",
+        "relationship",
+        "technology"
+      ]
+    },
+    {
       "slug": "what-had-to-happen-for-this-to-exist",
       "threadIds": [
         "relationship"
@@ -595,6 +699,13 @@
       ]
     },
     {
+      "slug": "what-happens-when-understanding-gets",
+      "threadIds": [
+        "intelligence",
+        "technology"
+      ]
+    },
+    {
       "slug": "what-if-god-did-not-change",
       "threadIds": [
         "logos"
@@ -605,6 +716,12 @@
       "threadIds": [
         "logos",
         "translation"
+      ]
+    },
+    {
+      "slug": "what-if-we-are-studying-the-consequences",
+      "threadIds": [
+        "feedback"
       ]
     },
     {
@@ -652,6 +769,19 @@
       "threadIds": [
         "logos",
         "consciousness"
+      ]
+    },
+    {
+      "slug": "when-survival-becomes-the-threat",
+      "threadIds": [
+        "intelligence",
+        "technology"
+      ]
+    },
+    {
+      "slug": "when-the-body-loses-the-signal",
+      "threadIds": [
+        "feedback"
       ]
     },
     {
@@ -734,6 +864,13 @@
     {
       "slug": "your-body-is-not-a-machine-it-s-an-ecosystem",
       "threadIds": [
+        "relationship"
+      ]
+    },
+    {
+      "slug": "your-body-is-not-reacting-to-reality",
+      "threadIds": [
+        "feedback",
         "relationship"
       ]
     }
