@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
 import dynamic from "next/dynamic";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import { QuestionsConstellation } from "@/components/rooms";
 import { getAllQuestionHubs, getSiteTimeline } from "@/lib/content";
 
@@ -25,22 +24,24 @@ export default function QuestionsPage() {
   const timeline = getSiteTimeline();
 
   return (
-    <Room kind="pathways">
-      <RoomThreshold kind="pathways" />
+    <SanctuaryRoomShell
+      room="questions"
+      tone="atlas"
+      kicker="Questions"
+      title="Questions"
+      whisper="Questions branch ahead. Any direction is valid."
+      measure="wide"
+      returnLinks={[{ href: "/atlas", label: "The Atlas" }]}
+    >
+      <QuestionsConstellation hubs={hubs} />
 
-      <section className="pb-24 pt-8 sm:pb-32">
-        <Container>
-          <QuestionsConstellation hubs={hubs} />
-
-          <IdeaStrata
-            entries={timeline}
-            className="mx-auto mt-24 max-w-3xl border-t border-rule/40 pt-16"
-            title="How the terrain has grown"
-            subtitle="A cross-section of ideas as they accumulated — hover to see what connects."
-            compact
-          />
-        </Container>
-      </section>
-    </Room>
+      <IdeaStrata
+        entries={timeline}
+        className="mx-auto mt-24 max-w-3xl border-t border-rule/40 pt-16"
+        title="How the terrain has grown"
+        subtitle="A cross-section of ideas as they accumulated — hover to see what connects."
+        compact
+      />
+    </SanctuaryRoomShell>
   );
 }

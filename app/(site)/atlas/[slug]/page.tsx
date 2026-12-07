@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
 import { TerritoryThreshold } from "@/components/atlas";
-import { Room } from "@/components/environment";
+import { SanctuarySurface } from "@/components/sanctuary";
 import { getMapBySlug, getTerritoryForMap } from "@/lib/content";
 
 interface PageProps {
@@ -34,12 +33,10 @@ export default async function MapTerritoryPage({ params }: PageProps) {
   const territory = getTerritoryForMap(slug);
 
   return (
-    <Room kind="atlas">
-      <div className="border-b border-rule/25 px-6 py-20 sm:px-10 sm:py-28 lg:py-32">
-        <Container narrow>
-          <TerritoryThreshold map={map} territory={territory} />
-        </Container>
+    <SanctuarySurface tone="atlas" room="book">
+      <div className="sanctuary-reading__book">
+        <TerritoryThreshold map={map} territory={territory} />
       </div>
-    </Room>
+    </SanctuarySurface>
   );
 }

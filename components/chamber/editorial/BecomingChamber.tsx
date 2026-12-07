@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Room } from "@/components/environment";
+import { SanctuarySurface } from "@/components/sanctuary";
 import type { Project } from "@/lib/content/types";
 import { Reveal } from "./Reveal";
 
@@ -316,7 +316,7 @@ export function BecomingChamber({ project }: BecomingChamberProps) {
     "A guide to how the nervous system rewrites identity, behavior, perception, and reality — drawn from trauma physiology, somatic psychology, and the biology of adaptation.";
 
   return (
-    <Room kind="chamber">
+    <SanctuarySurface tone="atlas" room="chamber">
       <article>
         {/* ── Opened archival volume ── */}
         <header className="px-6 pb-24 pt-16 sm:px-10 sm:pb-32 sm:pt-24 lg:px-16">
@@ -561,6 +561,6 @@ export function BecomingChamber({ project }: BecomingChamberProps) {
           </div>
         </section>
       </article>
-    </Room>
+    </SanctuarySurface>
   );
 }

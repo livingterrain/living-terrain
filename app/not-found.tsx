@@ -1,11 +1,13 @@
-import SiteLayout from "./(site)/layout";
-import SiteNotFound from "./(site)/not-found";
+import { SanctuaryNotFound } from "@/components/sanctuary";
 
-/** Unmatched URLs fall outside the (site) group, so wrap them in its chrome. */
+/**
+ * Unmatched URLs fall outside the (site) group. The Sanctuary surface carries its
+ * own nav, so it renders without the legacy site header.
+ */
 export default function NotFound() {
   return (
-    <SiteLayout>
-      <SiteNotFound />
-    </SiteLayout>
+    <main>
+      <SanctuaryNotFound />
+    </main>
   );
 }

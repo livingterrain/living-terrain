@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import { TextLink } from "@/components/design-system";
-import { FadeIn } from "@/components/motion/FadeIn";
 import { siteConfig } from "@/lib/content/data";
 
 export const metadata: Metadata = withCanonical("/about", {
@@ -14,17 +12,14 @@ export const metadata: Metadata = withCanonical("/about", {
 
 export default function AboutPage() {
   return (
-    <Room kind="guide">
-      <RoomThreshold
-        kind="guide"
-        title={siteConfig.author}
-        whisper="The one who built this place — not the subject of it."
-      />
-
-      <section className="pb-24 pt-8 sm:pb-32">
-        <Container narrow>
-          <FadeIn>
-            <div className="space-y-8 type-body sm:text-lg">
+    <SanctuaryRoomShell
+      room="about"
+      kicker="About"
+      title={siteConfig.author}
+      whisper="The one who built this place — not the subject of it."
+      returnLinks={[{ href: "/", label: "Back to the threshold" }]}
+    >
+      <div className="sanctuary-reading__text">
               <p>
                 I am less interested in being an author than in being a careful
                 observer. Living Terrain is where I map what I notice — the
@@ -60,10 +55,7 @@ export default function AboutPage() {
                 something catches your attention. The terrain rewards slow
                 movement.
               </p>
-            </div>
-          </FadeIn>
-        </Container>
-      </section>
-    </Room>
+      </div>
+    </SanctuaryRoomShell>
   );
 }

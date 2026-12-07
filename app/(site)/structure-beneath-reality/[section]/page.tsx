@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
-import { Prose, renderBody } from "@/components/reading/Prose";
+import Link from "next/link";
+import { SanctuaryReadingShell } from "@/components/sanctuary";
+import { renderBody } from "@/components/reading/Prose";
 import { ReadingProgress } from "@/components/reading/ReadingProgress";
-import { Thread } from "@/components/thread";
-import { TextLink } from "@/components/design-system";
-import { FadeIn } from "@/components/motion/FadeIn";
 import {
   getFlagshipProject,
   getStructureSectionBySlug,
@@ -62,64 +59,50 @@ export default async function StructureSectionPage({ params }: PageProps) {
   ].filter(Boolean) as { href: string; title: string; subtitle?: string }[];
 
   return (
-    <Room kind="chamber">
-      <ReadingProgress />
-      <RoomThreshold
-        kind="chamber"
-        title={section.title}
-        whisper={`Section ${String(section.order).padStart(2, "0")}`}
-        description={section.excerpt}
-      />
-
-      <section className="pb-24 pt-8 sm:pb-32">
-        <Container narrow>
-          <FadeIn>
-            <Prose>{renderBody(section.body)}</Prose>
-          </FadeIn>
-
-          {continueItems.length > 0 && (
-            <nav
-              className="mt-16 border-t border-rule/40 pt-10"
-              aria-label="Continue through the chamber"
-            >
-              <p className="type-folio">Further in the chamber</p>
-              <ul className="mt-6 space-y-4">
-                {continueItems.map((item) => (
-                  <li key={item.href}>
-                    <TextLink href={item.href} className="group block">
-                      <span className="type-body text-charcoal transition-colors duration-700 group-hover:text-forest">
-                        {item.title}
-                      </span>
-                      {item.subtitle && (
-                        <span className="type-meta mt-1 block text-forest-faint">
-                          {item.subtitle}
-                        </span>
-                      )}
-                    </TextLink>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          )}
-
-          <Thread
-            nodeRef={refFromProject(project)}
-            returnHref={`/structure-beneath-reality/${section.slug}`}
-            className="mt-12"
-          />
-        </Container>
-      </section>
-
-      <nav className="border-t border-rule/50 py-12">
-        <Container narrow>
-          <TextLink
-            href="/chambers/the-structure-beneath-reality"
-            className="mt-8 inline-block type-body text-sm"
+    <SanctuaryReadingShell
+      room="structure-section"
+      tone="atlas"
+      collection="The Structure Beneath Reality"
+      title={section.title}
+      subtitle={section.excerpt}
+      meta={`Section ${String(section.order).padStart(2, "0")}`}
+      nodeRef={refFromProject(project)}
+      returnHref={`/structure-beneath-reality/${section.slug}`}
+      returnLinks={[
+        {
+          href: "/chambers/the-structure-beneath-reality",
+          label: "Back to the chamber",
+        },
+      ]}
+      afterContent={
+        continueItems.length > 0 ? (
+          <nav
+            className="sanctuary-reading__continue"
+            aria-label="Continue through the chamber"
           >
-            ← Back to the chamber
-          </TextLink>
-        </Container>
-      </nav>
-    </Room>
+            <p className="type-folio">Further in the chamber</p>
+            <ul>
+              {continueItems.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} className="sanctuary-reading__continue-link">
+                    <span className="sanctuary-reading__continue-title">
+                      {item.title}
+                    </span>
+                    {item.subtitle && (
+                      <span className="sanctuary-reading__continue-meta">
+                        {item.subtitle}
+                      </span>
+                    )}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ) : null
+      }
+    >
+      <ReadingProgress />
+      {renderBody(section.body)}
+    </SanctuaryReadingShell>
   );
 }

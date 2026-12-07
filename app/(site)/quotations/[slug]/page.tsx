@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { withCanonical } from "@/lib/seo";
-import { Container } from "@/components/layout/Container";
-import { Room, RoomThreshold } from "@/components/environment";
-import { Prose, renderBody } from "@/components/reading/Prose";
-import { Thread } from "@/components/thread";
-import { TextLink } from "@/components/design-system";
-import { FadeIn } from "@/components/motion/FadeIn";
+import { SanctuaryReadingShell } from "@/components/sanctuary";
+import { renderBody } from "@/components/reading/Prose";
 import { getAllQuotations, getQuotationBySlug } from "@/lib/content";
 import { refFromQuotation } from "@/lib/relationships";
 
@@ -35,35 +31,20 @@ export default async function QuotationPage({ params }: PageProps) {
   if (!quotation) notFound();
 
   return (
-    <Room kind="notebook">
-      <RoomThreshold kind="notebook" whisper="A voice in the margin">
-        {quotation.attribution && (
-          <p className="type-meta mt-2">{quotation.attribution}</p>
-        )}
-      </RoomThreshold>
-
-      <section className="pb-32 pt-10 sm:pb-40">
-        <Container narrow>
-          <FadeIn>
-            <Prose className="italic text-lg sm:text-xl">
-              {renderBody(quotation.text)}
-            </Prose>
-            {quotation.source && (
-              <p className="type-meta mt-6 text-forest-faint">{quotation.source}</p>
-            )}
-            <Thread
-              nodeRef={refFromQuotation(quotation)}
-              returnHref={`/quotations/${quotation.slug}`}
-            />
-          </FadeIn>
-
-          <div className="mt-16 border-t border-rule/50 pt-8">
-            <TextLink href="/" className="type-body text-sm">
-              ← Back to the threshold
-            </TextLink>
-          </div>
-        </Container>
-      </section>
-    </Room>
+    <SanctuaryReadingShell
+      room="quotation"
+      variant="notebook"
+      collection="Quotation"
+      title="A voice in the margin"
+      meta={quotation.attribution}
+      nodeRef={refFromQuotation(quotation)}
+      returnHref={`/quotations/${quotation.slug}`}
+      returnLinks={[{ href: "/", label: "Back to the threshold" }]}
+    >
+      {renderBody(quotation.text)}
+      {quotation.source && (
+        <p className="type-meta mt-6">{quotation.source}</p>
+      )}
+    </SanctuaryReadingShell>
   );
 }

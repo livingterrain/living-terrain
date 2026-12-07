@@ -1,4 +1,4 @@
-import { Room } from "@/components/environment";
+import { SanctuarySurface } from "@/components/sanctuary";
 import type { Project } from "@/lib/content/types";
 import { Reveal } from "./Reveal";
 import {
@@ -26,7 +26,7 @@ export function EditorialChamber({ project, spec }: Props) {
   const introduction = spec.introduction ?? project.introduction;
 
   return (
-    <Room kind="chamber">
+    <SanctuarySurface tone="atlas" room="chamber">
       <article>
         {/* Hero */}
         <header className="px-6 pb-24 pt-16 sm:px-10 sm:pb-32 sm:pt-24 lg:px-16">
@@ -254,6 +254,6 @@ export function EditorialChamber({ project, spec }: Props) {
           </div>
         </section>
       </article>
-    </Room>
+    </SanctuarySurface>
   );
 }

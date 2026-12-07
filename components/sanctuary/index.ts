@@ -11,3 +11,4 @@ export {
   SanctuarySurface,
   type SanctuaryReturnLink,
 } from "./SanctuaryReadingShell";
+export { SanctuaryLoading, SanctuaryNotFound } from "./SanctuaryStatus";
