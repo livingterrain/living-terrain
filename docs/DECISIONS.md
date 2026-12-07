@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 05.1 production deploy)  
+**Last updated:** 2026-12-07 (Sprint 07 editorial cohesion)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -78,6 +78,10 @@ Public links removed; `/visual-maps` redirects to `/inquiry`; source/artwork pre
 ### A18 — Sprint 05.1 release readiness + approved orientation copy
 **Source:** Human instruction (2026-12-07): execute Sprint 05.1 from `8f07086`; record supported O3 `same-work` without aliases; ship homepage byline and About introduction as supplied; finish The Text Sanctuary typography; keep Visual Maps retired; no push/deploy.  
 Approved visitor copy: homepage byline “An evolving body of work by Chelsea M. Thacker.” → `/about`; About opening paragraph as supplied in the Sprint 05.1 brief.
+
+### A22 — Sprint 07 Editorial and Intellectual Cohesion authorized
+**Source:** Human instruction (2026-12-07): checkpoint Living Body at `7e72948`; create branch from production main; four audits (Homepage/Observatory, editorial organization, publication reconciliation, The Text + Celestial Terrain brief); implement only unambiguous maintenance; substantive editorial changes for approval; no push/deploy.  
+Living Body remains a preserved local prototype — not merged by this sprint.
 
 ---
 

@@ -1,0 +1,746 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07",
+  "sources": {
+    "substack": "data/publications/substack-posts.json",
+    "mediumInventory": "docs/references/sprint-04.1/essay-inventory.md",
+    "essayThreads": "data/publications/essay-threads.json",
+    "identityDecisions": "data/publications/identity-decisions.json"
+  },
+  "counts": {
+    "substackPosts": 112,
+    "mediumInventoryRows": 74,
+    "likelySameWorkPreferSubstack": 2,
+    "mediumOnlyRepublicationQueue": 72,
+    "essayThreadSlugsNotInSubstack": 55
+  },
+  "policyProposal": {
+    "preferSubstackForReaderFacing": true,
+    "preserveMediumHistoryInMetadata": true,
+    "doNotApplyAliasesWithoutApproval": true,
+    "doNotDeleteRecords": true,
+    "duplicateResolution": "Record same-work in identity-decisions.json; keep both routes until Chelsea approves alias/redirect; visitor CTAs prefer Substack canonicalUrl when verified."
+  },
+  "matchedPreferSubstack": [
+    {
+      "atlasId": "e66",
+      "date": "2026-02-01",
+      "mediumTitle": "The Signal Everyone Is Trying to Replace",
+      "mediumUrl": "https://medium.com/illumination/the-signal-everyone-is-trying-to-replace-bfc37e778ace",
+      "substackSlug": "the-signal-everyone-is-trying-to",
+      "substackTitle": "The Missing Signal Isn\u2019t Metabolic",
+      "substackUrl": "https://livingterrain.substack.com/p/the-signal-everyone-is-trying-to",
+      "essaySlug": "the-signal-everyone-is-trying-to",
+      "method": "o3-verified",
+      "score": 1.0,
+      "threadIds": null
+    },
+    {
+      "atlasId": "e92",
+      "date": "2025-12-18",
+      "mediumTitle": "Chronic Illness Is a Paused Process\u200a\u2014\u200aAnd Modern Medicine Keeps Hitting \u201cFreeze.\u201d",
+      "mediumUrl": "https://medium.com/@livingterrain/chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-freeze-23a2d01740be",
+      "substackSlug": "chronic-illness-is-a-paused-process",
+      "substackTitle": "Chronic Illness Is a Paused Process",
+      "substackUrl": "https://livingterrain.substack.com/p/chronic-illness-is-a-paused-process",
+      "essaySlug": "chronic-illness-is-a-paused-process",
+      "method": "o3-verified",
+      "score": 1.0,
+      "threadIds": null
+    }
+  ],
+  "mediumOnlyQueue": [
+    {
+      "atlasId": "e18",
+      "date": "2026-08-01",
+      "title": "Medicine Is Learning a New Language",
+      "mediumUrl": "https://medium.com/health-science/medicine-is-learning-a-new-language-52af86af3ca9",
+      "guessSlug": "medicine-is-learning-a-new-language",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e20",
+      "date": "2026-07-28",
+      "title": "The Wrong Question About Transhumanism",
+      "mediumUrl": "https://medium.com/illumination/the-wrong-question-about-transhumanism-5c07197b8d47",
+      "guessSlug": "the-wrong-question-about-transhumanism",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e19",
+      "date": "2026-07-26",
+      "title": "Technology Was Never Separate From Nature",
+      "mediumUrl": "https://medium.com/illumination/technology-was-never-separate-from-nature-9d7aed30a3ab",
+      "guessSlug": "technology-was-never-separate-from-nature",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e21",
+      "date": "2026-07-25",
+      "title": "Talking Into the Void",
+      "mediumUrl": "https://medium.com/illumination/talking-into-the-void-e2c9e04737bc",
+      "guessSlug": "talking-into-the-void",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e22",
+      "date": "2026-07-24",
+      "title": "The Aquarius Full Moon Is Asking Us One Question",
+      "mediumUrl": "https://medium.com/illumination/the-aquarius-full-moon-is-asking-us-one-question-a5fca8111332",
+      "guessSlug": "the-aquarius-full-moon-is-asking-us-one-question",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e24",
+      "date": "2026-07-21",
+      "title": "The Revolution After AI",
+      "mediumUrl": "https://medium.com/readers-digests/the-revolution-after-ai-5c120e56d2a4",
+      "guessSlug": "the-revolution-after-ai",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e23",
+      "date": "2026-07-21",
+      "title": "The Systems We Mistake for Reality",
+      "mediumUrl": "https://medium.com/illumination/the-systems-we-mistake-for-reality-73f0c6ebe443",
+      "guessSlug": "the-systems-we-mistake-for-reality",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e25",
+      "date": "2026-07-19",
+      "title": "The Evolution of Language",
+      "mediumUrl": "https://medium.com/@livingterrain/the-evolution-of-language-0ce03ef47277",
+      "guessSlug": "the-evolution-of-language",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e26",
+      "date": "2026-07-09",
+      "title": "Optimization Without Nourishment",
+      "mediumUrl": "https://medium.com/illumination/optimisation-without-nourishment-a3770024b5ab",
+      "guessSlug": "optimization-without-nourishment",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e27",
+      "date": "2026-07-07",
+      "title": "The Kitchen We Quietly Lost",
+      "mediumUrl": "https://medium.com/illumination/the-kitchen-we-quietly-lost-d49c1b852638",
+      "guessSlug": "the-kitchen-we-quietly-lost",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e3",
+      "date": "2026-07-06",
+      "title": "Every Living System Pays a Maintenance Cost",
+      "mediumUrl": "https://medium.com/illumination/every-living-system-pays-a-maintenance-cost-7c5f6292dd6d",
+      "guessSlug": "every-living-system-pays-a-maintenance-cost",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e4",
+      "date": "2026-07-02",
+      "title": "The Ancient Purpose of Looking Up",
+      "mediumUrl": "https://medium.com/readers-digests/the-ancient-purpose-of-looking-up-3429017ac42e",
+      "guessSlug": "the-ancient-purpose-of-looking-up",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue",
+      "priority": "high",
+      "note": "Explicit Sprint 07 callout \u2014 no Substack edition found in registry (Verified against data/publications/substack-posts.json titles/slugs)."
+    },
+    {
+      "atlasId": "e1",
+      "date": "2026-06-24",
+      "title": "Constraint Is Not the Opposite of Freedom",
+      "mediumUrl": "https://medium.com/illumination/constraint-is-not-the-opposite-of-freedom-5e0d1b6eac28",
+      "guessSlug": "constraint-is-not-the-opposite-of-freedom",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e2",
+      "date": "2026-06-23",
+      "title": "You Have to Go Far Enough to Make a Loop",
+      "mediumUrl": "https://medium.com/illumination/you-have-to-go-far-enough-to-make-a-loop-f21aec4f8d4f",
+      "guessSlug": "you-have-to-go-far-enough-to-make-a-loop",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e5",
+      "date": "2026-06-23",
+      "title": "There Is a Cost to Becoming an Image",
+      "mediumUrl": "https://medium.com/readers-digests/there-is-a-cost-to-becoming-an-image-0e174fb767cb",
+      "guessSlug": "there-is-a-cost-to-becoming-an-image",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e6",
+      "date": "2026-06-15",
+      "title": "When Sacrifice Stops Leading Somewhere",
+      "mediumUrl": "https://medium.com/@livingterrain/when-sacrifice-stops-leading-somewhere-58142a5a7275",
+      "guessSlug": "when-sacrifice-stops-leading-somewhere",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e7",
+      "date": "2026-06-09",
+      "title": "What Happens Before the Tragedy?",
+      "mediumUrl": "https://medium.com/@livingterrain/what-happens-before-the-tragedy-b07e6c737cd6",
+      "guessSlug": "what-happens-before-the-tragedy",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e9",
+      "date": "2026-06-04",
+      "title": "The Most Important Thing You Never Learned About Reality",
+      "mediumUrl": "https://medium.com/@livingterrain/the-most-important-thing-you-never-learned-about-reality-28c1e5968940",
+      "guessSlug": "the-most-important-thing-you-never-learned-about-reality",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e31",
+      "date": "2026-05-26",
+      "title": "Everyone Thinks Allergy Season Is Getting Stronger. But What If Our Barriers Are Getting Weaker?",
+      "mediumUrl": "https://medium.com/@livingterrain/everyone-thinks-allergy-season-is-getting-stronger-but-what-if-our-barriers-are-getting-weaker-f1357e09358a",
+      "guessSlug": "everyone-thinks-allergy-season-is-getting-stronger-but-what-if-our-barriers-are-",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e32",
+      "date": "2026-05-26",
+      "title": "The Girl Who Watched TV Upside Down",
+      "mediumUrl": "https://medium.com/@livingterrain/the-girl-who-watched-tv-upside-down-1b8d19bc951f",
+      "guessSlug": "the-girl-who-watched-tv-upside-down",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e35",
+      "date": "2026-05-06",
+      "title": "Why Modern Life Feels So Unreal",
+      "mediumUrl": "https://medium.com/@livingterrain/why-modern-life-feels-so-unreal-2955bd3a0e1a",
+      "guessSlug": "why-modern-life-feels-so-unreal",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e36",
+      "date": "2026-05-04",
+      "title": "Regulation Is Not Calm",
+      "mediumUrl": "https://medium.com/@livingterrain/regulation-is-not-calm-250dc7bab3f6",
+      "guessSlug": "regulation-is-not-calm",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e40",
+      "date": "2026-05-04",
+      "title": "What Philosophers Understood About Suffering Before Biology Could Explain It",
+      "mediumUrl": "https://medium.com/@livingterrain/what-philosophers-understood-about-suffering-before-biology-could-explain-it-256dc834650a",
+      "guessSlug": "what-philosophers-understood-about-suffering-before-biology-could-explain-it",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e38",
+      "date": "2026-05-03",
+      "title": "The Most Addictive Thing in Your Life May Be Familiar Stress",
+      "mediumUrl": "https://medium.com/@livingterrain/the-most-addictive-thing-in-your-life-may-be-familiar-stress-05478ef68eee",
+      "guessSlug": "the-most-addictive-thing-in-your-life-may-be-familiar-stress",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e37",
+      "date": "2026-05-03",
+      "title": "You Cannot Heal in the Same State That Made You Sick",
+      "mediumUrl": "https://medium.com/@livingterrain/you-cannot-heal-in-the-same-state-that-made-you-sick-00164aedca4e",
+      "guessSlug": "you-cannot-heal-in-the-same-state-that-made-you-sick",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e39",
+      "date": "2026-04-28",
+      "title": "The Christ Story Moves Like the Cosmos",
+      "mediumUrl": "https://medium.com/@livingterrain/the-christ-story-moves-like-the-cosmos-8f4fe0f512bd",
+      "guessSlug": "the-christ-story-moves-like-the-cosmos",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e44",
+      "date": "2026-04-20",
+      "title": "Nothing Is Outside the Pattern \u2014 Only Out of Sync",
+      "mediumUrl": "https://medium.com/@livingterrain/nothing-is-outside-the-pattern-only-out-of-sync-0239cfb599b0",
+      "guessSlug": "nothing-is-outside-the-pattern-only-out-of-sync",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e46",
+      "date": "2026-04-07",
+      "title": "The Wall of Consciousness",
+      "mediumUrl": "https://medium.com/illuminations-mirror/the-wall-of-consciousness-c32e81bc954d",
+      "guessSlug": "the-wall-of-consciousness",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e45",
+      "date": "2026-04-07",
+      "title": "Why the Bible Still Feels Relevant",
+      "mediumUrl": "https://medium.com/illuminations-mirror/why-the-bible-still-feels-relevant-447a85d9ffb5",
+      "guessSlug": "why-the-bible-still-feels-relevant",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e47",
+      "date": "2026-03-17",
+      "title": "The Smart Loop: Why Awakening Isn\u2019t Mystical",
+      "mediumUrl": "https://medium.com/illumination/the-smart-loop-why-awakening-isnt-mystical-5ce22f64db1a",
+      "guessSlug": "the-smart-loop-why-awakening-isn-t-mystical",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e48",
+      "date": "2026-03-17",
+      "title": "When the Internet Gets Too Loud to Think",
+      "mediumUrl": "https://medium.com/illumination/when-the-internet-gets-too-loud-to-think-0fd581509981",
+      "guessSlug": "when-the-internet-gets-too-loud-to-think",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e49",
+      "date": "2026-03-02",
+      "title": "Preparation vs Performance: What Happens When Scarcity Returns",
+      "mediumUrl": "https://medium.com/@livingterrain/preparation-vs-performance-what-happens-when-scarcity-returns-f0e92d180c73",
+      "guessSlug": "preparation-vs-performance-what-happens-when-scarcity-returns",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e50",
+      "date": "2026-03-02",
+      "title": "The Illusion of Purity Is Cracking",
+      "mediumUrl": "https://medium.com/@livingterrain/the-illusion-of-purity-is-cracking-6d09bd7a2679",
+      "guessSlug": "the-illusion-of-purity-is-cracking",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e51",
+      "date": "2026-02-28",
+      "title": "I Am For the Kids",
+      "mediumUrl": "https://medium.com/@livingterrain/i-am-for-the-kids-c0f2adf63b04",
+      "guessSlug": "i-am-for-the-kids",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e11",
+      "date": "2026-02-25",
+      "title": "If You Feel It in Your Body, Start Here",
+      "mediumUrl": "https://medium.com/illumination/if-you-feel-it-in-your-body-start-here-7595993ec1fc",
+      "guessSlug": "if-you-feel-it-in-your-body-start-here",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e54",
+      "date": "2026-02-25",
+      "title": "Yes, I Am Sensitive.",
+      "mediumUrl": "https://medium.com/illumination/yes-i-am-sensitive-f740323aa8d0",
+      "guessSlug": "yes-i-am-sensitive",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e55",
+      "date": "2026-02-23",
+      "title": "I Have Nothing. And I Have Everything.",
+      "mediumUrl": "https://medium.com/illumination/i-have-nothing-and-i-have-everything-9c7ae4895162",
+      "guessSlug": "i-have-nothing-and-i-have-everything",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e56",
+      "date": "2026-02-23",
+      "title": "When the Spirit Drags the Body",
+      "mediumUrl": "https://medium.com/illumination/when-the-spirit-drags-the-body-d3f70c6b36cd",
+      "guessSlug": "when-the-spirit-drags-the-body",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e58",
+      "date": "2026-02-19",
+      "title": "I Thought I Was Going to Die Too",
+      "mediumUrl": "https://medium.com/illumination/i-thought-i-was-going-to-die-too-093f628928e4",
+      "guessSlug": "i-thought-i-was-going-to-die-too",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e57",
+      "date": "2026-02-19",
+      "title": "The Second Time I Thought I Was Going to Die",
+      "mediumUrl": "https://medium.com/illumination/the-second-time-i-thought-i-was-going-to-die-16013cd707d8",
+      "guessSlug": "the-second-time-i-thought-i-was-going-to-die",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e59",
+      "date": "2026-02-15",
+      "title": "The Second Printing Press",
+      "mediumUrl": "https://medium.com/illumination/the-second-printing-press-825f2ca6f990",
+      "guessSlug": "the-second-printing-press",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e64",
+      "date": "2026-02-04",
+      "title": "I\u2019ve Been Paying Attention",
+      "mediumUrl": "https://medium.com/illumination/ive-been-paying-attention-3620a98549c7",
+      "guessSlug": "i-ve-been-paying-attention",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e65",
+      "date": "2026-02-03",
+      "title": "I Tried Mushrooms and Started Taking Notes",
+      "mediumUrl": "https://medium.com/illumination/i-tried-mushrooms-and-started-taking-notes-2afc166eb1b2",
+      "guessSlug": "i-tried-mushrooms-and-started-taking-notes",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e67",
+      "date": "2026-02-01",
+      "title": "This Isn\u2019t Polarization. It\u2019s Sorting.",
+      "mediumUrl": "https://medium.com/illumination/this-isnt-polarization-it-s-sorting-6f8768fa6e3b",
+      "guessSlug": "this-isn-t-polarization-it-s-sorting",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e68",
+      "date": "2026-01-31",
+      "title": "Why People Give Up: Forgetting Why They Chose the Pain",
+      "mediumUrl": "https://medium.com/illumination/why-people-give-up-forgetting-why-they-chose-the-pain-08b913c00073",
+      "guessSlug": "why-people-give-up-forgetting-why-they-chose-the-pain",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e70",
+      "date": "2026-01-30",
+      "title": "When Optimization Replaced Wisdom",
+      "mediumUrl": "https://medium.com/illumination/when-optimization-replaced-wisdom-6b71d25f59f4",
+      "guessSlug": "when-optimization-replaced-wisdom",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e71",
+      "date": "2026-01-27",
+      "title": "I Didn\u2019t Write a Psychedelic Book. I Wrote an Orientation.",
+      "mediumUrl": "https://medium.com/illuminations-mirror/i-didnt-write-a-psychedelic-book-i-wrote-an-orientation-64cb2bfa6492",
+      "guessSlug": "i-didn-t-write-a-psychedelic-book-i-wrote-an-orientation",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e74",
+      "date": "2026-01-25",
+      "title": "Seeing Humanity as a System Changes Everything",
+      "mediumUrl": "https://medium.com/health-science/seeing-humanity-as-a-system-changes-everything-2d4422f895a4",
+      "guessSlug": "seeing-humanity-as-a-system-changes-everything",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e78",
+      "date": "2026-01-16",
+      "title": "When Structure Outpaces Awareness",
+      "mediumUrl": "https://medium.com/illumination/when-structure-outpaces-awareness-4f6351d2e0ef",
+      "guessSlug": "when-structure-outpaces-awareness",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e82",
+      "date": "2026-01-13",
+      "title": "Psilocybin Helped My Gut as Much as Diet\u200a\u2014\u200aand That Confused Me",
+      "mediumUrl": "https://medium.com/illumination/psilocybin-helped-my-gut-as-much-as-diet-and-that-confused-me-4fc1b1f7ca4e",
+      "guessSlug": "psilocybin-helped-my-gut-as-much-as-diet-and-that-confused-me",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e81",
+      "date": "2026-01-13",
+      "title": "The Difference Between Restraint and Regulation",
+      "mediumUrl": "https://medium.com/@livingterrain/the-difference-between-restraint-and-regulation-609186683f27",
+      "guessSlug": "the-difference-between-restraint-and-regulation",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e84",
+      "date": "2026-01-09",
+      "title": "The Work No One Sees When Love Is Finally Safe",
+      "mediumUrl": "https://medium.com/illumination/the-work-no-one-sees-when-love-is-finally-safe-d4e6af8fb6b3",
+      "guessSlug": "the-work-no-one-sees-when-love-is-finally-safe",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e86",
+      "date": "2026-01-07",
+      "title": "Why Healers Exist (and Why Information Isn\u2019t Enough)",
+      "mediumUrl": "https://medium.com/illumination/why-healers-exist-and-why-information-isnt-enough-55f3a1f1e434",
+      "guessSlug": "why-healers-exist-and-why-information-isn-t-enough",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e85",
+      "date": "2026-01-07",
+      "title": "Why Some People Want Instructions Instead of Healing",
+      "mediumUrl": "https://medium.com/illumination/why-some-people-want-instructions-instead-of-healing-f34b565b9cf8",
+      "guessSlug": "why-some-people-want-instructions-instead-of-healing",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e89",
+      "date": "2025-12-29",
+      "title": "\u2728 I Wasn\u2019t Trying to Write a Book. I Was Trying to Save My Life.",
+      "mediumUrl": "https://medium.com/illumination/i-wasnt-trying-to-write-a-book-i-was-trying-to-save-my-life-9c25731f53f3",
+      "guessSlug": "i-wasn-t-trying-to-write-a-book-i-was-trying-to-save-my-life",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e96",
+      "date": "2025-12-02",
+      "title": "Everything You Know About the Heart Is Backwards",
+      "mediumUrl": "https://medium.com/@livingterrain/everything-you-know-about-the-heart-is-backwards-ab383d36abd7",
+      "guessSlug": "everything-you-know-about-the-heart-is-backwards",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e105",
+      "date": "2025-09-21",
+      "title": "The Future of Healthcare: 5 Predictions",
+      "mediumUrl": "https://medium.com/health-science/the-future-of-healthcare-5-predictions-85a2c2a56f94",
+      "guessSlug": "the-future-of-healthcare-5-predictions",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e107",
+      "date": "2025-09-21",
+      "title": "The Valve Is Cracking: The Limits of Reductionist Medicine",
+      "mediumUrl": "https://medium.com/@livingterrain/the-valve-is-cracking-the-limits-of-reductionist-medicine-d10aab86fa71",
+      "guessSlug": "the-valve-is-cracking-the-limits-of-reductionist-medicine",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e106",
+      "date": "2025-09-21",
+      "title": "Your Body Is Not a Machine\u200a\u2014\u200aIt\u2019s an Ecosystem",
+      "mediumUrl": "https://medium.com/@livingterrain/your-body-is-not-a-machine-its-an-ecosystem-aaa1a2f3c590",
+      "guessSlug": "your-body-is-not-a-machine-it-s-an-ecosystem",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e108",
+      "date": "2025-09-18",
+      "title": "You Have Power: How Experience Rewrites Your Biology",
+      "mediumUrl": "https://medium.com/@livingterrain/you-have-power-how-experience-rewrites-your-biology-3acd1d5d732f",
+      "guessSlug": "you-have-power-how-experience-rewrites-your-biology",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e109",
+      "date": "2025-09-05",
+      "title": "If the Moon Can Move Oceans, What Do You Think It Does to You?",
+      "mediumUrl": "https://medium.com/@livingterrain/if-the-moon-can-move-oceans-what-do-you-think-it-does-to-you-950a422d85d7",
+      "guessSlug": "if-the-moon-can-move-oceans-what-do-you-think-it-does-to-you",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e111",
+      "date": "2025-07-29",
+      "title": "The Claustrophobia of Consciousness: When Awareness Becomes the Hardest Truth to Hold",
+      "mediumUrl": "https://medium.com/@livingterrain/the-claustrophobia-of-consciousness-when-awareness-becomes-the-hardest-truth-to-hold-3ef73abf2741",
+      "guessSlug": "the-claustrophobia-of-consciousness-when-awareness-becomes-the-hardest-truth-to-",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e110",
+      "date": "2025-07-29",
+      "title": "\u271d\ufe0f \u201cWho Buried the Truth?\u201d",
+      "mediumUrl": "https://medium.com/@livingterrain/%EF%B8%8F-who-buried-the-truth-da057afe7d30",
+      "guessSlug": "who-buried-the-truth",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e112",
+      "date": "2025-07-28",
+      "title": "AI, Loops, and the Physics of Awakening",
+      "mediumUrl": "https://medium.com/@livingterrain/ai-loops-and-the-physics-of-awakening-d095af74c98b",
+      "guessSlug": "ai-loops-and-the-physics-of-awakening",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e114",
+      "date": "2025-07-22",
+      "title": "\u2726 Becoming the Template",
+      "mediumUrl": "https://medium.com/@livingterrain/becoming-the-template-4fdfe272721d",
+      "guessSlug": "becoming-the-template",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e113",
+      "date": "2025-07-22",
+      "title": "\u26a1 Energy Systems 101: The Blueprint Behind Everything",
+      "mediumUrl": "https://medium.com/@livingterrain/energy-systems-101-the-blueprint-behind-everything-f8285b8b13da",
+      "guessSlug": "energy-systems-101-the-blueprint-behind-everything",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e115",
+      "date": "2025-07-21",
+      "title": "My Body Woke Up Before I Did",
+      "mediumUrl": "https://medium.com/@livingterrain/my-body-woke-up-before-i-did-507764c63241",
+      "guessSlug": "my-body-woke-up-before-i-did",
+      "hasEssayThreadAssignment": false,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e116",
+      "date": "2025-07-21",
+      "title": "\ud83d\udf03 The Algorithmic Hijack: How Programs and Patterns Replace Our Power",
+      "mediumUrl": "https://medium.com/@livingterrain/the-algorithmic-hijack-how-programs-and-patterns-replace-our-power-aa54c2be39c5",
+      "guessSlug": "the-algorithmic-hijack-how-programs-and-patterns-replace-our-power",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e117",
+      "date": "2025-07-19",
+      "title": "Healing Is the Gospel: And the Body Already Knows It",
+      "mediumUrl": "https://medium.com/illumination/healing-is-the-gospel-and-the-body-already-knows-it-9b94683390dd",
+      "guessSlug": "healing-is-the-gospel-and-the-body-already-knows-it",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e119",
+      "date": "2025-07-17",
+      "title": "Parasites, Programming, and the God Frequency",
+      "mediumUrl": "https://medium.com/@livingterrain/parasites-programming-and-the-god-frequency-99c4cf061cf0",
+      "guessSlug": "parasites-programming-and-the-god-frequency",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e118",
+      "date": "2025-07-17",
+      "title": "We Are Not Separate From the Earth\u200a\u2014\u200aWe Are the Earth",
+      "mediumUrl": "https://medium.com/@livingterrain/we-are-not-separate-from-the-earth-we-are-the-earth-2ab48bd25cc4",
+      "guessSlug": "we-are-not-separate-from-the-earth-we-are-the-earth",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    },
+    {
+      "atlasId": "e120",
+      "date": "2025-06-26",
+      "title": "\u2728 The God Code: Why AI Feels So Threatening (And Why It Shouldn\u2019t)",
+      "mediumUrl": "https://medium.com/@livingterrain/the-god-code-why-ai-feels-so-threatening-and-why-it-shouldnt-3ba839b0e584",
+      "guessSlug": "the-god-code-why-ai-feels-so-threatening-and-why-it-shouldn-t",
+      "hasEssayThreadAssignment": true,
+      "recommendedAction": "republication-queue"
+    }
+  ],
+  "essayThreadSlugsNotInSubstackSample": [
+    "ai-loops-and-the-physics-of-awakening",
+    "becoming-the-template",
+    "chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-fr",
+    "constraint-is-not-the-opposite-of-freedom",
+    "every-living-system-pays-a-maintenance-cost",
+    "everyone-thinks-allergy-season-is-getting-stronger-but-what-if-our-barri",
+    "everything-you-know-about-the-heart-is-backwards",
+    "healing-is-the-gospel-and-the-body-already-knows-it",
+    "i-didn-t-write-a-psychedelic-book-i-wrote-an-orientation",
+    "i-ve-been-paying-attention",
+    "if-you-feel-it-in-your-body-start-here",
+    "medicine-is-learning-a-new-language",
+    "nothing-is-outside-the-pattern-only-out-of-sync",
+    "optimization-without-nourishment",
+    "parasites-programming-and-the-god-frequency",
+    "preparation-vs-performance-what-happens-when-scarcity-returns",
+    "psilocybin-helped-my-gut-as-much-as-diet-and-that-confused-me",
+    "regulation-is-not-calm",
+    "seeing-humanity-as-a-system-changes-everything",
+    "technology-was-never-separate-from-nature",
+    "the-algorithmic-hijack-how-programs-and-patterns-replace-our-power",
+    "the-ancient-purpose-of-looking-up",
+    "the-christ-story-moves-like-the-cosmos",
+    "the-claustrophobia-of-consciousness-when-awareness-becomes-the-hardest-t",
+    "the-difference-between-restraint-and-regulation",
+    "the-evolution-of-language",
+    "the-god-code-why-ai-feels-so-threatening-and-why-it-shouldn-t",
+    "the-kitchen-we-quietly-lost",
+    "the-most-addictive-thing-in-your-life-may-be-familiar-stress",
+    "the-most-important-thing-you-never-learned-about-reality",
+    "the-revolution-after-ai",
+    "the-second-printing-press",
+    "the-signal-everyone-is-trying-to-replace",
+    "the-smart-loop-why-awakening-isn-t-mystical",
+    "the-systems-we-mistake-for-reality",
+    "the-valve-is-cracking-the-limits-of-reductionist-medicine",
+    "the-wall-of-consciousness",
+    "the-wrong-question-about-transhumanism",
+    "there-is-a-cost-to-becoming-an-image",
+    "this-isn-t-polarization-it-s-sorting"
+  ]
+}

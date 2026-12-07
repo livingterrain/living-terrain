@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-07",
+  "note": "Homepage “Currently Investigating” entries. Edit this file to refresh featured inquiries without rebuilding page components. Substantive question changes still require Chelsea’s editorial approval.",
+  "items": [
+    {
+      "threadId": "boundary",
+      "question": "What happens when a boundary stops regulating exchange?",
+      "context": "Skin · immunity · microbial ecology · relationship",
+      "status": "active"
+    },
+    {
+      "threadId": "intelligence",
+      "question": "If intelligence is no longer scarce, what actually becomes scarce?",
+      "context": "AI · coordination · judgment · meaning",
+      "status": "active"
+    },
+    {
+      "threadId": "relationship",
+      "question": "Does relationship precede the things being related?",
+      "context": "Physics · biology · Logos · consciousness",
+      "status": "active"
+    }
+  ]
+}

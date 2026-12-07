@@ -1,14 +1,24 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 05.1 production deploy)  
+**Last updated:** 2026-12-07 (Sprint 07 editorial cohesion — local)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 07 — Editorial and Intellectual Cohesion (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-terrain-editorial-sprint07` (from `main` @ `c7d9590`) |
+| Report | `docs/references/sprint-07/SPRINT_07_CONSOLIDATED.md` |
+| Living Body checkpoint | tag `checkpoint/living-body-sprint06.1-7e72948` → `7e72948` on `feature/living-body-sprint06.1` (not merged) |
+| Implemented | Featured-investigations JSON loader (same homepage copy); docs audits A–D |
+| Not done | Visitor copy changes, aliases, Celestial Terrain build, The Text copy ship, push/deploy |
 
 ### Production (Verified 2026-12-07)
 
 | Item | Value |
 |---|---|
 | Live URL | https://chelseathacker.com |
-| Deployed commit | `d40ce92` on `main` (Sprint 05.1) |
+| Deployed commit | `d40ce92` on `main` (Sprint 05.1); docs tip `c7d9590` |
 | Vercel deployment | `living-terrain-jjocj3p7q-living-terrain.vercel.app` (Ready; aliased to production) |
 | Rollback tag | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72` |
 | Prior rollback | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
