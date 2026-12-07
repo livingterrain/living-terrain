@@ -26,9 +26,17 @@ export function formatTerritoryLabel(label: string): string {
     .join(" ");
 }
 
-/** Only Living Systems has approved territory artwork. */
+/**
+ * Territory environmental plates. Living Systems is the approved original;
+ * the other four are exploratory (pending Chelsea review) — see
+ * docs/references/visual/accepted/living-sanctuary/territories/README.md.
+ */
 const TERRITORY_MEDIA: Partial<Record<RootTerritoryId, string>> = {
   "r1-living-systems": "/images/sanctuary/sanctuary-living-systems-garden.webp",
+  "r2-reality-structure": "/images/sanctuary/territories/sanctuary-territory-reality-structure.webp",
+  "r3-participation": "/images/sanctuary/territories/sanctuary-territory-participation.webp",
+  "r4-meaning-orientation": "/images/sanctuary/territories/sanctuary-territory-meaning-orientation.webp",
+  "r5-time-emergence": "/images/sanctuary/territories/sanctuary-territory-time-emergence.webp",
 };
 
 /**
