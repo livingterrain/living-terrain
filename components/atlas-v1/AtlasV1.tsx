@@ -152,7 +152,17 @@ function usePrefersReducedMotion() {
   return reduced;
 }
 
-export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
+export function AtlasV1({
+  canonical,
+  bootstrapQuestionId,
+  onRequestSanctuaryEntrance,
+}: {
+  canonical: AtlasCanonicalView;
+  /** Optional: open a living question journey immediately (Sanctuary prototype handoff). */
+  bootstrapQuestionId?: AtlasV1QuestionId;
+  /** Optional: return control to Sanctuary courtyard entrance. */
+  onRequestSanctuaryEntrance?: () => void;
+}) {
   const reduced = usePrefersReducedMotion();
   const [view, setView] = useState<View>("void");
   const [journey, setJourney] = useState<JourneyState | null>(null);
@@ -165,6 +175,7 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
   const lingerTimer = useRef<number | null>(null);
   const noticeTimer = useRef<number | null>(null);
   const bootstrapped = useRef(false);
+  const sanctuaryBootstrapped = useRef(false);
   const shellRef = useRef<HTMLDivElement>(null);
 
   const clearLinger = useCallback(() => {
@@ -402,6 +413,12 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
     [clearLinger, clearNoticeTimer, pushHistory, scrollTop],
   );
 
+  useEffect(() => {
+    if (!bootstrapQuestionId || sanctuaryBootstrapped.current) return;
+    sanctuaryBootstrapped.current = true;
+    startQuestion(bootstrapQuestionId);
+  }, [bootstrapQuestionId, startQuestion]);
+
   const beginLinger = useCallback(() => {
     if (view !== "journey" || relationsVisible || notice) return;
     clearLinger();
@@ -594,6 +611,18 @@ export function AtlasV1({ canonical }: { canonical: AtlasCanonicalView }) {
       <div aria-hidden={voidHidden ? true : undefined}>
         <TheVoid onChoose={startQuestion} surface={showVoidSurface} />
       </div>
+
+      {onRequestSanctuaryEntrance && !showJourney ? (
+        <div className="relative z-20 flex justify-center px-4 pb-6">
+          <button
+            type="button"
+            className="sanctuary-btn"
+            onClick={onRequestSanctuaryEntrance}
+          >
+            Return to sanctuary Atlas →
+          </button>
+        </div>
+      ) : null}
 
       <LivingThread canonical={canonical} />
 

@@ -49,6 +49,10 @@ Preparation only.
 **Source:** Human instruction (2026-12-07): commit docs checkpoint; run parallel Agents A/B/C; maximize independent progress; no push/deploy/deps/creative redesign; update state docs; return consolidated report.  
 Dimensional artwork remains exploratory, not a prerequisite.
 
+### A11 — Living Sanctuary approved as experimental creative direction
+**Source:** Chelsea (2026-12-07) attached triptych + Atlas courtyard references; Sprint 02 initiated.  
+Authorized experimental prototype on `feature/living-sanctuary-sprint02`. Does **not** by itself retire Phase 2.3 on other branches.
+
 ---
 
 ## Rejected (verified)
@@ -127,6 +131,11 @@ Question is under r5 but starts at `relationship` (r3). Intentional whitelist, o
 ### O10 — Voice and tone inferred principles (I1–I6)
 **Source:** `docs/references/writing/VOICE_AND_TONE.md` (2026-12-07).  
 Approve, revise, or reject inferred items before agents treat them as normative.
+
+### O11 — Living Sanctuary prototype adoption
+**Source:** Chelsea-approved reference images (2026-12-07) + Sprint 02 branch `feature/living-sanctuary-sprint02`.  
+Does the Sanctuary direction **replace** Phase 2.3 / prior constellation as the accepted visitor presentation, remain experimental-only, or coexist (flag/route)?  
+**Blocked work:** Production adoption; merge into primary integration line.
 
 ---
 

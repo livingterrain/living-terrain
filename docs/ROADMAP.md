@@ -103,6 +103,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
+### M9 — Living Sanctuary prototype review / adoption · **Blocked** (human review)
+
+**Branch:** `feature/living-sanctuary-sprint02`  
+**Goal:** Review sanctuary homepage, Observatory, Atlas courtyard, Living Systems; decide O11 (replace / experimental-only / coexist).  
+**Agent may do after decision:** merge, flag, or park; do not push/deploy without ask.
+
+---
+
 ## Recommended sequence
 
 1. Keep Phase 2.3 landscape as the live Atlas entrance.  

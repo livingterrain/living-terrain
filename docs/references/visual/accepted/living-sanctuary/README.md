@@ -11,3 +11,7 @@
 **Illustrative only in refs (do not replace canon content):** sample nav labels, placeholder living questions, placeholder related writing. Use real Living Terrain routes, Territories, questions, and essays.
 
 **Non-negotiables for implementation:** no WebGL/3D engines; no intrusive parallax/scroll-hijack/particles/cinematic loaders; optimized imagery; native HTML nav; a11y contrast, keyboard, reduced-motion.
+
+## Implementation (this branch)
+
+See `IMPLEMENTATION.md`. Text-free environmental plates live in `public/images/sanctuary/`. Review screenshots in `screenshots/`.

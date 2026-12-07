@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Creative Reference Library gaps filled)  
+**Last updated:** 2026-12-07 (Living Sanctuary Sprint 02 prototype)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -130,9 +130,23 @@ Registry-only essays render but do not imply Atlas membership.
 
 Path: `docs/references/`. Agents must consult before creative / architectural / editorial work (`AGENTS.md`).
 
-Includes: direction / foundations / experience catalogs; accepted screenshots; Substack essay index; voice/tone draft; Sprint 01 consolidation; Sprint 02 backlog.
+Includes: direction / foundations / experience catalogs; accepted screenshots; Substack essay index; voice/tone draft; Sprint 01 consolidation; Sprint 02 backlog; Living Sanctuary approved refs.
 
 Live Substack archive cross-check (2026-12-07): **112** public newsletter posts vs **107** in registry — 5 not yet registered (listed in essay index).
+
+---
+
+## Verified — Living Sanctuary Sprint 02 (experimental)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Refs | `docs/references/visual/accepted/living-sanctuary/` |
+| Artwork | `public/images/sanctuary/*.webp` |
+| Surfaces | `/`, `/observatory`, `/atlas` (+ Living Systems territory + AtlasV1 journey handoff) |
+| Accepted site | Preserved on `feature/atlas-dimensional-environment` / checkpoint `e7cc4dc` (Phase 2.3) |
+
+Adoption vs Phase 2.3 remains **Open (O11)**.
 
 ---
 
