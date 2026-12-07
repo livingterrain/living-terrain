@@ -87,7 +87,7 @@ export function SanctuaryAtlas({
             Living Terrain
           </Link>
           <p className="sanctuary-atlas__chrome-place">Atlas</p>
-          <Link href="/essays" className="sanctuary-atlas__chrome-link">
+          <Link href="/join" className="sanctuary-atlas__chrome-link">
             Follow on Substack
           </Link>
         </header>

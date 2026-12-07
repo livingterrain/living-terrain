@@ -43,6 +43,12 @@ export function SanctuaryHome() {
             <Link className="sanctuary-home__whisper" href="/essays">
               Read the latest writing →
             </Link>
+            {/* Sprint 05 orientation: quiet doors to the author and Substack follow page. */}
+            <p className="sanctuary-home__quiet">
+              <Link href="/about">About the author</Link>
+              <span aria-hidden> · </span>
+              <Link href="/join">Follow on Substack</Link>
+            </p>
           </div>
 
           <div className="sanctuary-home__lower">
