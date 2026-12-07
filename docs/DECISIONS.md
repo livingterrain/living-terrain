@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 03 continuity)  
+**Last updated:** 2026-12-07 (Sprint 04 Sanctuary Completion)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -56,6 +56,14 @@ Authorized experimental prototype on `feature/living-sanctuary-sprint02`. Does *
 ### A12 — Sprint 03 Sanctuary Continuity authorized
 **Source:** Human instruction (2026-12-07): start from `dab10b8` on `feature/living-sanctuary-sprint02`; parallel nav / journey / visual / QA agents; preserve art direction; no push/deploy/WebGL/invented canon.  
 Journey integration via presentation adapter (not engine rewrite) is in-scope. Adoption vs Phase 2.3 remains **O11**.
+
+### A13 — Sprint 04 Sanctuary Completion; Sanctuary as preferred candidate
+**Source:** Human instruction (2026-12-07): treat Sanctuary as preferred final visitor presentation while preserving Phase 2.3 as recoverable historical checkpoint; extend chrome; consolidate Threads; develop territory artwork; no push/deploy.  
+**Does not:** By itself promote production or delete Phase 2.3 assets/branches.
+
+### A14 — Essay Threads canonical at `/threads`
+**Source:** Sprint 04 Agent B + human Sprint 04 direction to consolidate duplicate Threads navigation.  
+`/observatory/threads` redirects to `/threads`. `/observatory/threads/[slug]` remains Pathway-era redirect to `/observatory` until Pathway destinations are restored or retired.
 
 ---
 
@@ -136,22 +144,22 @@ Question is under r5 but starts at `relationship` (r3). Intentional whitelist, o
 **Source:** `docs/references/writing/VOICE_AND_TONE.md` (2026-12-07).  
 Approve, revise, or reject inferred items before agents treat them as normative.
 
-### O11 — Living Sanctuary prototype adoption
-**Source:** Chelsea-approved reference images (2026-12-07) + Sprint 02/03 branch `feature/living-sanctuary-sprint02`.  
-Does the Sanctuary direction **replace** Phase 2.3 / prior constellation as the accepted visitor presentation, remain experimental-only, or coexist (flag/route)?  
-**Blocked work:** Production adoption; merge into primary integration line. Sprint 03 continuity does not close this.
+### O11 — Living Sanctuary production adoption
+**Source:** Chelsea-approved references + Sprint 02–04 on `feature/living-sanctuary-sprint02`.  
+**Updated (Sprint 04):** Sanctuary is the **preferred candidate** for visitor presentation (A13); Phase 2.3 remains recoverable.  
+Still open: promote to production / merge into primary integration line / retire other presentations?
 
-### O12 — Sanctuary chrome depth for Shelves / Writing / charts / Observatory shells
-**Source:** Sprint 03 Agent D residual.  
-Extend SanctuaryShell + SanctuaryNav to `/inquiry`, `/essays`, `/atlas/charts`, and Observatory reading shells, or keep distinct room atmospheres?
+### O12 — Further Sanctuary chrome (residual rooms)
+**Source:** Sprint 04 Surfaces residual.  
+Primary public rooms migrated. Still legacy: `/books`, `/visual-maps`, `/atlas/[slug]`, chambers, questions, themes, some Observatory sub-routes. Extend or leave room-specific?
 
-### O13 — `/observatory/threads` index policy
-**Source:** Sprint 03 Agent A.  
-Soft-404 today; Sanctuary pathway uses `/threads`. Add Observatory threads index, redirect to `/threads`, or leave collapsed?
+### O13 — Observatory Pathway `/observatory/threads/[slug]` destinations
+**Source:** Sprint 04 Threads audit.  
+Index redirects to `/threads` (A14). Slug routes still redirect to `/observatory`. Restore authored Pathway destinations or retire hub links?
 
-### O14 — Per-territory Sanctuary artwork
-**Source:** Sprint 03 Agent C/D.  
-Only Living Systems has approved territory media; others share ornamental treatment. Approve additional territory artwork when available?
+### O14 — Approve four exploratory Root Territory plates
+**Source:** Sprint 04 Territory art (`50ed745`).  
+Approve, revise (armillary / microscope / Participation distinctiveness), or regenerate before treating as accepted Sanctuary artwork?
 
 ---
 

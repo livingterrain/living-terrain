@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Living Sanctuary Sprint 03 continuity)  
+**Last updated:** 2026-12-07 (Living Sanctuary Sprint 04 Completion)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -165,19 +165,35 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 | Route fixes | `/observatory/growing`, `/observatory/observations` → `#obs-field`, `/threads` index |
 | Preview | `http://127.0.0.1:3001` (local; not pushed) |
 
-**Residual (Verified):** Shelves, Writing, charted maps, and some Observatory nested shells still use pre-Sanctuary room chrome; `/observatory/threads` remains soft-404 and unlinked.
+**Residual (Sprint 03; largely closed in Sprint 04):** see Sprint 04 below.
+
+---
+
+## Verified — Living Sanctuary Sprint 04 (Completion)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint02` |
+| Start | `41156d3` |
+| Report | `docs/references/sprint-04/SPRINT_04_REPORT.md` |
+| Status | Sanctuary **preferred candidate** (A13); Phase 2.3 recoverable |
+| Surfaces | Shelves, Writing (+ essay/field-note reading), charts, Obs growing/observations reading, Threads via `SanctuaryReadingShell` |
+| Threads | Canonical `/threads`; `/observatory/threads` → `/threads` (A14) |
+| Territories | All five have environmental media; four new plates **exploratory** (O14) |
+| QA | `docs/references/sprint-04/qa-clickthrough-results.md` — 36/36 PASS |
+| Screenshots | `docs/references/sprint-04/screenshots/` |
+| Preview | `http://127.0.0.1:3001` (local; not pushed) |
+
+**Residual (Verified):** `/books`, `/visual-maps`, map/chamber/theme/question routes, some Observatory sub-routes still pre-Sanctuary; Pathway slug destinations unresolved (O13); territory plates need Chelsea approval (O14).
 
 ---
 
 ## Unresolved / watch
 
-- Push/deploy status of `e7cc4dc` / Sprint 01 / Sanctuary branches (do not assume; do not push without ask).  
-- Two publication identity pairs (O3) — see `docs/references/sprint-01/sprint-01-content-decisions.md`.  
+- Push/deploy / primary-line merge of Sanctuary (O11).  
+- Four territory plates approval (O14).  
+- Residual room chrome (O12) and Pathway slug policy (O13).  
+- Two publication identity pairs (O3).  
 - Custom dimensional artwork not yet supplied.  
-- Whether/when landscape is superseded (O11 includes Sanctuary adoption).  
-- Approval for Atlas architecture proposal Phases 1 + 3 (guardrails / attachment protocol).  
-- Canon wording: Territory interior vs `/chambers` (doc-only correction proposed).  
-- Voice/tone inferred items I1–I6 awaiting approval.  
-- Whether to Sanctuary-skin Shelves / Writing / charts / Observatory reading shells.  
-- `/observatory/threads` index vs redirect vs leave collapsed.  
-- Per-territory artwork beyond Living Systems.  
+- Atlas architecture Phases 1 + 3 approval; Territory vs chambers wording.  
+- Voice/tone inferred items I1–I6.  
