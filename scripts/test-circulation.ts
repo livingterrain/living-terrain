@@ -154,7 +154,8 @@ check("essay record: generic Atlas CTA removed; strand stays full-body only", ()
 });
 
 check("essay record: publication CTA precedes Where this sits and journey return", () => {
-  const shell = read("components/world/LanternReadingShell.tsx");
+  const full = read("components/sanctuary/SanctuaryReadingShell.tsx");
+  const shell = full.slice(full.indexOf("export function SanctuaryReadingShell"));
   const order = ["{children}", "{afterContent}", "{afterThread}", "{navBefore}"].map((s) =>
     shell.indexOf(s),
   );

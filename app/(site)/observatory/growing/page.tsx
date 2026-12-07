@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withCanonical } from "@/lib/seo";
-import { ObservatoryReadingShell } from "@/components/observatory/ObservatoryReadingShell";
+import { SanctuaryRoomShell } from "@/components/sanctuary";
 import {
   getGrowingIdeas,
   growingMaturityLabel,
@@ -16,27 +16,33 @@ export default function GrowingIndexPage() {
   const ideas = getGrowingIdeas();
 
   return (
-    <ObservatoryReadingShell
-      collection="Growing Idea"
+    <SanctuaryRoomShell
+      room="observatory-growing"
+      kicker="Growing Idea"
       title="Investigations still forming"
-      subtitle="Ideas still becoming — not yet maps."
-      returnHref="/observatory/growing"
+      whisper="Ideas still becoming — not yet maps."
+      returnLinks={[
+        { href: "/observatory", label: "Return to the Observatory" },
+        { href: "/", label: "Back to the terrain" },
+      ]}
     >
-      <ul className="space-y-8">
+      <ul className="sanctuary-reading__index">
         {ideas.map((idea) => (
           <li key={idea.id}>
             <Link
               href={`/observatory/growing/${idea.slug}`}
-              className="font-heading text-xl text-[var(--obs-ivory)] transition-colors duration-700 hover:text-[var(--obs-amber)]"
+              className="sanctuary-reading__index-link"
             >
-              {idea.title}
+              <span className="sanctuary-reading__index-title">
+                {idea.title}
+              </span>
+              <span className="sanctuary-reading__index-meta">
+                {growingMaturityLabel(idea.maturity)}
+              </span>
             </Link>
-            <p className="mt-1 text-[0.8125rem] text-[var(--obs-faint)]">
-              {growingMaturityLabel(idea.maturity)}
-            </p>
           </li>
         ))}
       </ul>
-    </ObservatoryReadingShell>
+    </SanctuaryRoomShell>
   );
 }

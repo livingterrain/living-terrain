@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { absoluteUrl, withCanonical } from "@/lib/seo";
 import { siteConfig } from "@/lib/content/data";
 import type { EssayPublicationSource } from "@/lib/content/publication-cta";
-import { LanternReadingShell } from "@/components/world/LanternReadingShell";
+import { SanctuaryReadingShell } from "@/components/sanctuary";
 import { TextLink } from "@/components/design-system";
 import { EssayWhereThisSits } from "@/components/reading/EssayWhereThisSits";
 import { AtlasJourneyReturn } from "@/components/reading/AtlasJourneyReturn";
@@ -110,7 +110,8 @@ export default async function EssayPage({ params }: PageProps) {
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(essayJsonLd(essay)).replace(/</g, "\\u003c") }}
     />
-    <LanternReadingShell
+    <SanctuaryReadingShell
+      room="essay"
       collection="Essay"
       title={essay.title}
       subtitle={essay.subtitle}
@@ -160,7 +161,7 @@ export default async function EssayPage({ params }: PageProps) {
           )}
         </>
       )}
-    </LanternReadingShell>
+    </SanctuaryReadingShell>
     </>
   );
 }
