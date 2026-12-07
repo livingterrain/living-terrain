@@ -7,7 +7,7 @@ import { SanctuaryShell } from "@/components/sanctuary/SanctuaryShell";
 
 const PATHWAYS = [
   { href: "/observatory/growing", label: "Investigations still forming" },
-  { href: "/observatory/observations", label: "Observations" },
+  { href: "/observatory#obs-field", label: "Observations" },
   { href: "/observatory/the-text", label: "The text" },
   { href: "/threads", label: "Threads across the work" },
 ] as const;
