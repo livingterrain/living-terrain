@@ -55,7 +55,9 @@ async function run(engine, browserType, ctx, prefix) {
     await page.goto(`${BASE}/`, { waitUntil: "domcontentloaded", timeout: 60000 });
     await settle(page);
     assert.ok(await page.locator(".lt-sanctuary").count());
-    assert.ok(await page.getByRole("link", { name: /About the author/i }).count());
+    assert.ok(
+      await page.getByRole("link", { name: /An evolving body of work by Chelsea M\. Thacker/i }).count(),
+    );
     await shot(page, `${prefix}-01-home`);
   });
 

@@ -7,8 +7,10 @@
  *   2. re-binds legacy colour tokens (scoped to `.sanctuary-instrument`) so the
  *      instruments resolve to Sanctuary cream / gold / forest instead of the
  *      older cool-grey palette, and
- *   3. nudges the arrival heading to the Sanctuary display face.
+ *   3. re-voices instrument type in the Sanctuary families (display / reading /
+ *      label) — family and weight only.
  * It does NOT touch type scale, spacing, hit targets, or instrument geometry.
+ * Original-language faces (--font-hebrew / --font-greek) are never re-bound here.
  */
 
 .sanctuary-instrument {
@@ -75,6 +77,82 @@
 .sanctuary-instrument .obs-arrival h1,
 .sanctuary-instrument .obs-studio__file-title {
   font-family: var(--sanctuary-display);
+  font-weight: 500;
+}
+
+/*
+ * The Text — Sanctuary voices. Size, tracking, case and style stay the
+ * instrument's own.
+ *
+ * `.obs-text-original__line` (and its word buttons, via `font: inherit`) and
+ * `.obs-text-panel__surface` declare --font-hebrew / --font-greek explicitly, so
+ * the inherited reading default below never reaches them. Keep them off these lists.
+ */
+
+/* Reading default for prose that inherits (notes, interpretation, evidence lines). */
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-bench,
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-room-tone {
+  font-family: var(--sanctuary-reading);
+}
+
+/* Display — names and headings. */
+.sanctuary-instrument .obs-studio__case-title,
+.sanctuary-instrument .obs-text-entry__name,
+.sanctuary-instrument .obs-text-block__title,
+.sanctuary-instrument .obs-text-relations__label,
+.sanctuary-instrument .obs-text-terrain__label {
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+}
+
+/* Reading — English text, questions, interpretation, whisper and caption lines. */
+.sanctuary-instrument .obs-text-english__quote,
+.sanctuary-instrument .obs-text-english__cap,
+.sanctuary-instrument .obs-text-entry__question,
+.sanctuary-instrument .obs-text-entry__support,
+.sanctuary-instrument .obs-text__principle,
+.sanctuary-instrument .obs-studio__case-q,
+.sanctuary-instrument .obs-studio__file-desc,
+.sanctuary-instrument .obs-studio__whisper,
+.sanctuary-instrument .obs-text-reveal__whisper,
+.sanctuary-instrument .obs-text-original__hint,
+.sanctuary-instrument .obs-text-compare__select,
+.sanctuary-instrument .obs-text-compare__text,
+.sanctuary-instrument .obs-text-panel__fields dd,
+.sanctuary-instrument .obs-text-panel__caution,
+.sanctuary-instrument .obs-text-panel__follow-framing,
+.sanctuary-instrument .obs-text-terrain__framing,
+.sanctuary-instrument .obs-text-open__q,
+.sanctuary-instrument .obs-text-notes li,
+.sanctuary-instrument .obs-text-method p,
+.sanctuary-instrument .obs-room-tone__meta,
+.sanctuary-instrument .obs-room-tone__note {
+  font-family: var(--sanctuary-reading);
+}
+
+/* Label — uppercase folios, strata, status, controls. */
+.sanctuary-instrument .obs-studio__folio,
+.sanctuary-instrument .obs-studio__status,
+.sanctuary-instrument .obs-text-section__stratum,
+.sanctuary-instrument .obs-text-passages__themes,
+.sanctuary-instrument .obs-text-read,
+.sanctuary-instrument .obs-text-entry__cta,
+.sanctuary-instrument .obs-text-reveal__btn,
+.sanctuary-instrument .obs-text-original__meta,
+.sanctuary-instrument .obs-text-panel__folio,
+.sanctuary-instrument .obs-text-panel__close,
+.sanctuary-instrument .obs-text-panel__fields dt,
+.sanctuary-instrument .obs-text-relations__kind,
+.sanctuary-instrument .obs-text-compare__label,
+.sanctuary-instrument .obs-text-compare__label-name,
+.sanctuary-instrument .obs-text-method summary,
+.sanctuary-instrument .obs-text-evidence__mark,
+.sanctuary-instrument .obs-text-evidence__close,
+.sanctuary-instrument .obs-room-tone__btn,
+.sanctuary-instrument .obs-room-tone__folio,
+.sanctuary-instrument .obs-room-tone__action,
+.sanctuary-instrument .obs-room-tone__silence {
+  font-family: var(--sanctuary-label);
   font-weight: 500;
 }
 

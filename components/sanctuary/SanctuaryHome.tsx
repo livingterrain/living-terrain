@@ -32,6 +32,11 @@ export function SanctuaryHome() {
               A place to study the living world — its patterns, relations, and
               flourishing across terrain and time.
             </p>
+            <p className="sanctuary-home__byline">
+              <Link href="/about">
+                An evolving body of work by Chelsea M. Thacker.
+              </Link>
+            </p>
             <div className="sanctuary-home__actions">
               <Link className="sanctuary-btn" href="/observatory">
                 Observatory →
@@ -43,10 +48,7 @@ export function SanctuaryHome() {
             <Link className="sanctuary-home__whisper" href="/essays">
               Read the latest writing →
             </Link>
-            {/* Sprint 05 orientation: quiet doors to the author and Substack follow page. */}
             <p className="sanctuary-home__quiet">
-              <Link href="/about">About the author</Link>
-              <span aria-hidden> · </span>
               <Link href="/join">Follow on Substack</Link>
             </p>
           </div>

@@ -21,10 +21,11 @@ export default function AboutPage() {
     >
       <div className="sanctuary-reading__text">
               <p>
-                I am less interested in being an author than in being a careful
-                observer. Living Terrain is where I map what I notice — the
-                hidden architectures that shape perception, embodiment,
-                relationship, meaning, and reality.
+                I’m Chelsea M. Thacker. Living Terrain is an ongoing
+                investigation into the patterns, relationships, and conditions
+                that shape living systems. My work moves between biology,
+                philosophy, faith, technology, and the experiences of ordinary
+                life, following questions wherever they lead.
               </p>
               <p>
                 This is not a biography. It is an invitation. The work is

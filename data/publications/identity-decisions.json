@@ -1,30 +1,22 @@
 {
   "version": 1,
-  "pending": [
+  "pending": [],
+  "decisions": [
     {
       "atlasEssayId": "e66",
       "registryEssayId": "substack-186514312",
-      "evidenceFor": [
-        "Same publication date (2026-02-01)",
-        "Substack slug \"the-signal-everyone-is-trying-to\" is the leading prefix of the Atlas title and slug"
-      ],
-      "evidenceAgainst": [
-        "Titles differ: \"The Signal Everyone Is Trying to Replace\" vs \"The Missing Signal Isn’t Metabolic\"",
-        "No shared URL or post ID"
-      ]
+      "decision": "same-work",
+      "decidedBy": "chelsea-sprint-05.1-verify",
+      "decidedAt": "2026-12-07",
+      "note": "Body-to-body comparison (2026-12-07) found the same essay, nearly verbatim: same opening, section sequence, testosterone-as-permission-hormone argument, closing questions, and final sentence; the only difference is the Medium page lacking the 'You Can Ignore Polarity' heading. Medium edition: Atlas e66 'The Signal Everyone Is Trying to Replace', subtitle 'Why modern metabolic medicine keeps missing the difference between suppression and direction', 2026-02-01, https://medium.com/illumination/the-signal-everyone-is-trying-to-replace-bfc37e778ace (live Medium page now titled 'The Missing Signal Isn't Metabolic'), site route /essays/the-signal-everyone-is-trying-to-replace. Substack edition: 'The Missing Signal Isn't Metabolic', subtitle 'Why optimization keeps failing where direction is absent', 2026-02-01T16:31:50Z, https://livingterrain.substack.com/p/the-signal-everyone-is-trying-to (postId 186514312), site route /essays/the-signal-everyone-is-trying-to. Decision only: no alias, merge, or redirect. Evidence: docs/references/sprint-05.1/o3-verification.md."
     },
     {
       "atlasEssayId": "e92",
       "registryEssayId": "substack-180506588",
-      "evidenceFor": [
-        "Substack title \"Chronic Illness Is a Paused Process\" is the leading prefix of the Atlas title",
-        "Substack slug \"chronic-illness-is-a-paused-process\" is the leading prefix of the Atlas slug"
-      ],
-      "evidenceAgainst": [
-        "Dates differ by 16 days (Substack 2025-12-02, Atlas 2025-12-18)",
-        "No shared URL or post ID"
-      ]
+      "decision": "same-work",
+      "decidedBy": "chelsea-sprint-05.1-verify",
+      "decidedAt": "2026-12-07",
+      "note": "Body-to-body comparison (2026-12-07) found the same essay with light copy edits: same opening, eight numbered sections with identical headings, same lists, and same closing; differences are word-level only. Substack edition (earlier): 'Chronic Illness Is a Paused Process', subtitle 'And modern medicine keeps hitting \"freeze.\"', 2025-12-02T14:40:39Z, https://livingterrain.substack.com/p/chronic-illness-is-a-paused-process (postId 180506588), site route /essays/chronic-illness-is-a-paused-process. Medium edition (republication): Atlas e92 'Chronic Illness Is a Paused Process — And Modern Medicine Keeps Hitting \"Freeze.\"', 2025-12-18, published in Health and Science, https://medium.com/@livingterrain/chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-freeze-23a2d01740be, site route /essays/chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-fr. Decision only: no alias, merge, or redirect. Evidence: docs/references/sprint-05.1/o3-verification.md."
     }
-  ],
-  "decisions": []
+  ]
 }

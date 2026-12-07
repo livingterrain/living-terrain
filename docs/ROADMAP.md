@@ -2,9 +2,10 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 05 Discoverability)  
+**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness)  
 **Production:** `main` @ Sanctuary 04.1 (`f638d77` / docs `fe64e72`).  
-**Sprint 05 (local):** `feature/living-sanctuary-sprint05` — `docs/references/sprint-05/SPRINT_05_REPORT.md`.
+**Sprint 05 (local):** `feature/living-sanctuary-sprint05` @ `8f07086`.  
+**Sprint 05.1 (local):** `feature/living-sanctuary-sprint05.1` — `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -53,13 +54,13 @@ Status labels: **Done** · **Ready** (scoped enough to execute after approval) �
 
 ---
 
-### M3 — Cohesion Phase 3B review close-out · **Ready** (after human review)
+### M3 — Cohesion Phase 3B review close-out · **Ready** (alias step after approval)
 
-**Goal:** Human review of publication integrity work; decide two pending identity pairs (see DECISIONS O3 + `docs/reviews/sprint-01-content-decisions.md` on content branch).
+**Goal:** Close publication integrity identity work; act on recorded decisions.
 
-**Sprint 01 progress:** Archive pagination fixed; missing post IDs backfilled; integrity scripts green. Mechanical merge of `sprint01/content-integrity` still pending human/integration choice.
+**Sprint 05.1 progress:** e66 and e92 recorded as `same-work` (body-verified); no aliases yet. See DECISIONS O3 + `docs/references/sprint-05.1/o3-verification.md`.
 
-**Agent may do after decisions:** apply chosen identity resolutions; refresh drift/integrity reports; update PROJECT_STATE; optionally refresh stale corpus counts in canon prose if approved (O7).
+**Agent may do after alias approval:** add `substack-aliases.json` entries; remove `EXCLUDED_DUPLICATE_SLUGS`; choose redirect policy for retired duplicate routes; refresh drift reports; optionally refresh stale corpus counts if O7 approved.
 
 ---
 
@@ -136,6 +137,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 **Evidence:** `docs/references/sprint-05/SPRINT_05_REPORT.md`; build + 24/24 click-through.  
 **Includes:** Models & Instruments; Sanctuary search; question deep links; residual chrome; Thread connectivity; orientation proposals.  
 **Not included:** push/deploy; O3 close; author-intro approval.
+
+---
+
+### M14 — Sprint 05.1 Release readiness · **Done** (local feature branch)
+
+**Evidence:** `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`; build + 32/32 click-through.  
+**Includes:** O3 `same-work` decisions (no aliases); homepage byline + About intro; The Text Sanctuary typography; Visual Maps remains retired.  
+**Not included:** push/deploy; aliasing / duplicate-route migration.
 
 ---
 

@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 05 Discoverability)  
+**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -75,6 +75,10 @@ Public links removed; `/visual-maps` redirects to `/inquiry`; source/artwork pre
 ### A17 — Sprint 05 Discoverability and Living Connections authorized
 **Source:** Human instruction (2026-12-07): from production main; restore Spiral entrance + search; residual Sanctuary chrome; content connectivity without inventing claims; orientation proposals; no push/deploy without approval.
 
+### A18 — Sprint 05.1 release readiness + approved orientation copy
+**Source:** Human instruction (2026-12-07): execute Sprint 05.1 from `8f07086`; record supported O3 `same-work` without aliases; ship homepage byline and About introduction as supplied; finish The Text Sanctuary typography; keep Visual Maps retired; no push/deploy.  
+Approved visitor copy: homepage byline “An evolving body of work by Chelsea M. Thacker.” → `/about`; About opening paragraph as supplied in the Sprint 05.1 brief.
+
 ---
 
 ## Rejected (verified)
@@ -120,13 +124,14 @@ File naming, formats, responsive crops, territory-to-file mapping, motion requir
 **Blocked work:** ROADMAP M1 completion beyond dropping files.
 
 ### O3 — Cohesion Phase 3B identity pairs
-**Source:** Canon / Sprint 01 review `docs/reviews/sprint-01-content-decisions.md` (on `sprint01/content-integrity`).  
-Pairs awaiting decision:
+**Source:** Canon / Sprint 01 review; closed as identity *decisions* in Sprint 05.1.  
+**Recorded 2026-12-07** in `data/publications/identity-decisions.json` (`same-work` for both; `pending` empty):
 
-- **e66** ↔ Substack *The Missing Signal Isn't Metabolic* — same work (retitled) or distinct?
-- **e92** ↔ Substack *Chronic Illness Is a Paused Process* — same work or distinct? (dates differ by 16 days)
+- **e66** ↔ `substack-186514312` — `same-work` (body-to-body; Medium retitled to match Substack)
+- **e92** ↔ `substack-180506588` — `same-work` (Substack first; Medium republication with light edits)
 
-Integrity tooling is repaired; human review of Cohesion 3B completeness still open.
+Evidence: `docs/references/sprint-05.1/o3-verification.md`.  
+**Still open (separate approval):** aliases, `EXCLUDED_DUPLICATE_SLUGS` removal, duplicate-route redirect policy, whether Atlas e66 title should follow the live published title. Recording a decision does not merge or re-route.
 
 ### O4 — Medium-only republication backlog
 **Source:** Cohesion notes + Sprint 01 review.  

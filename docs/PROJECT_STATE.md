@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 05 Discoverability — local feature branch)  
+**Last updated:** 2026-12-07 (Sprint 05.1 release-readiness — local feature branch)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Production (Verified 2026-12-07)
@@ -12,7 +12,18 @@
 | Vercel deployment | `living-terrain-qs22g2ic1-living-terrain.vercel.app` (Ready, aliased to production) |
 | Rollback tag | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
 
-### Sprint 05 (local, not pushed)
+### Sprint 05.1 (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-sanctuary-sprint05.1` |
+| Base | Sprint 05 tip `8f07086` |
+| Report | `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md` |
+| Highlights | O3 `same-work` recorded (no aliases); homepage byline + About intro; The Text Sanctuary typography |
+| QA | 32/32 click-through; production build pass |
+| Preview | `http://127.0.0.1:3001` |
+
+### Sprint 05 (local predecessor)
 
 | Item | Value |
 |---|---|
@@ -21,7 +32,6 @@
 | Report | `docs/references/sprint-05/SPRINT_05_REPORT.md` |
 | Highlights | Models & Instruments; Sanctuary search; question deep links; residual chrome; 21 Thread assignments; O3 recommendations |
 | QA | 24/24 click-through; production build pass |
-| Preview | `http://127.0.0.1:3001` |
 
 ---
 
@@ -226,10 +236,10 @@ Adoption vs Phase 2.3 remains **Open (O11)**.
 
 ## Unresolved / watch
 
-- Push/deploy / primary-line merge of Sanctuary (O11).  
+- Push/deploy / primary-line merge of Sanctuary (O11); Sprint 05.1 still local.  
 - Four territory plates approval (O14).  
 - Pathway slug policy (O13).  
-- Two publication identity pairs (O3).  
+- O3 alias / route policy after recorded `same-work` (decisions recorded; aliases not implemented).  
 - Whether remembered DNA = Evolutionary Spiral (link from Living Systems?) or off-repo.  
 - Custom dimensional artwork not yet supplied.  
 - Atlas architecture Phases 1 + 3; Territory vs chambers wording.  
