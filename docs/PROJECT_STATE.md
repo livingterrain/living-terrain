@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 01 close)  
+**Last updated:** 2026-12-07 (Creative Reference Library gaps filled)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ---
@@ -126,11 +126,23 @@ Registry-only essays render but do not imply Atlas membership.
 
 ---
 
+## Verified — Creative Reference Library
+
+Path: `docs/references/`. Agents must consult before creative / architectural / editorial work (`AGENTS.md`).
+
+Includes: direction / foundations / experience catalogs; accepted screenshots; Substack essay index; voice/tone draft; Sprint 01 consolidation; Sprint 02 backlog.
+
+Live Substack archive cross-check (2026-12-07): **112** public newsletter posts vs **107** in registry — 5 not yet registered (listed in essay index).
+
+---
+
 ## Unresolved / watch
 
 - Push/deploy status of `e7cc4dc` / Sprint 01 branches (do not assume; do not push without ask).  
-- Two publication identity pairs (O3) — see `docs/reviews/sprint-01-content-decisions.md`.  
+- Two publication identity pairs (O3) — see `docs/references/sprint-01/sprint-01-content-decisions.md`.  
 - Custom dimensional artwork not yet supplied.  
 - Whether/when landscape is superseded.  
 - Approval for Atlas architecture proposal Phases 1 + 3 (guardrails / attachment protocol).  
 - Canon wording: Territory interior vs `/chambers` (doc-only correction proposed).  
+- Voice/tone inferred items I1–I6 awaiting approval.  
+- Sprint 02 backlog execution (`docs/references/SPRINT_02_BACKLOG.md`).  

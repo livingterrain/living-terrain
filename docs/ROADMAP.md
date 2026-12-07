@@ -2,8 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 01 close)  
-**Baseline:** Visual checkpoint `e7cc4dc`. Docs framework `c3b0a4f` on `feature/atlas-dimensional-environment`. Sprint 01 parallel branches exist locally (not pushed).
+**Last updated:** 2026-12-07 (Reference Library gaps + Sprint 02 backlog)  
+**Baseline:** Visual checkpoint `e7cc4dc`. Docs framework `c3b0a4f` on `feature/atlas-dimensional-environment`. Sprint 01 parallel branches exist locally (not pushed).  
+**Next sprint plan:** `docs/references/SPRINT_02_BACKLOG.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 

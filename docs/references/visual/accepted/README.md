@@ -16,3 +16,7 @@
 | Observatory depth layers | `public/observatory/layers/{desktop,mobile}/` | Layered chamber (back / mid-nave / foreground) | Parallax grammar already in production |
 
 **Human verification:** Phase 2.3 landscape accepted as working checkpoint after surgical recovery (DECISIONS A7). Not declared forever-final.
+
+### Screenshot captures (2026-12-07)
+
+See `SCREENSHOTS.md` and files under `screenshots/` (homepage, Observatory, Atlas entrance, Territory inspect / Living Systems, chamber *Structure Beneath Reality* — desktop + mobile).

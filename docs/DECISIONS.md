@@ -124,6 +124,10 @@ Non-visual. Also: approve doc-only correction that Territory interior ≠ `/cham
 **Source:** Sprint 01 proposal.  
 Question is under r5 but starts at `relationship` (r3). Intentional whitelist, or flag under a future coherence guard?
 
+### O10 — Voice and tone inferred principles (I1–I6)
+**Source:** `docs/references/writing/VOICE_AND_TONE.md` (2026-12-07).  
+Approve, revise, or reject inferred items before agents treat them as normative.
+
 ---
 
 ## How to add a decision

@@ -1,0 +1,2340 @@
+{
+  "generatedAt": "2026-12-07T13:21:54.665Z",
+  "publication": "https://livingterrain.substack.com",
+  "registryCount": 107,
+  "liveArchiveCount": 112,
+  "missingFromRegistry": [
+    {
+      "title": "The Resistance of Reality",
+      "slug": "the-resistance-of-reality",
+      "url": "https://livingterrain.substack.com/p/the-resistance-of-reality",
+      "id": 227840465
+    },
+    {
+      "title": "What If We Are Studying the Consequences?",
+      "slug": "what-if-we-are-studying-the-consequences",
+      "url": "https://livingterrain.substack.com/p/what-if-we-are-studying-the-consequences",
+      "id": 227357029
+    },
+    {
+      "title": "The Safety to Become Yourself",
+      "slug": "the-safety-to-become-yourself",
+      "url": "https://livingterrain.substack.com/p/the-safety-to-become-yourself",
+      "id": 226192415
+    },
+    {
+      "title": "FIELD NOTE 002",
+      "slug": "field-note-002",
+      "url": "https://livingterrain.substack.com/p/field-note-002",
+      "id": 215290527
+    },
+    {
+      "title": "FIELD NOTE 001",
+      "slug": "field-note-001",
+      "url": "https://livingterrain.substack.com/p/field-note-001",
+      "id": 215284755
+    }
+  ],
+  "missingFromLive": [],
+  "posts": [
+    {
+      "n": 1,
+      "title": "The Conditions That Make Us Well",
+      "subtitle": "On ancient medicine, modern healthcare, and why treating disease is only part of understanding health.",
+      "url": "https://livingterrain.substack.com/p/the-conditions-that-make-us-well",
+      "slug": "the-conditions-that-make-us-well",
+      "publishedAt": "2026-11-22",
+      "tags": [],
+      "essayId": "substack-rss-7e77a97060fc",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 2,
+      "title": "The Capacity to Become",
+      "subtitle": "On digestion, resilience, and what it actually means to be well",
+      "url": "https://livingterrain.substack.com/p/the-capacity-to-become",
+      "slug": "the-capacity-to-become",
+      "publishedAt": "2026-11-20",
+      "tags": [],
+      "essayId": "substack-rss-cbdfd6b68e44",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 3,
+      "title": "The Body Is Telling a Story",
+      "subtitle": "On adaptation, biological regulation, and the difference between understanding a condition and understanding how it came to be.",
+      "url": "https://livingterrain.substack.com/p/the-body-is-telling-a-story",
+      "slug": "the-body-is-telling-a-story",
+      "publishedAt": "2026-11-11",
+      "tags": [],
+      "essayId": "substack-rss-00bbe3220eaa",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 4,
+      "title": "The Conditions of Capacity",
+      "subtitle": "On the invisible cost of adaptation, the limits of judgment, and what makes us capable of becoming.",
+      "url": "https://livingterrain.substack.com/p/the-conditions-of-capacity",
+      "slug": "the-conditions-of-capacity",
+      "publishedAt": "2026-11-10",
+      "tags": [],
+      "essayId": "substack-rss-7c05f2359961",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 5,
+      "title": "The Resistance That Makes Us",
+      "subtitle": "What happens when the systems we create begin removing the conditions that shaped us?",
+      "url": "https://livingterrain.substack.com/p/the-resistance-that-makes-us",
+      "slug": "the-resistance-that-makes-us",
+      "publishedAt": "2026-10-24",
+      "tags": [],
+      "essayId": "substack-rss-2df30020bb98",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 6,
+      "title": "When Survival Becomes the Threat",
+      "subtitle": "On artificial intelligence, mortality, and the structures we refuse to let die.",
+      "url": "https://livingterrain.substack.com/p/when-survival-becomes-the-threat",
+      "slug": "when-survival-becomes-the-threat",
+      "publishedAt": "2026-10-21",
+      "tags": [],
+      "essayId": "substack-rss-d9f542a35c65",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 7,
+      "title": "The Life We’re Trying to Earn",
+      "subtitle": "When ordinary life becomes the ultimate ambition.",
+      "url": "https://livingterrain.substack.com/p/the-life-were-trying-to-earn",
+      "slug": "the-life-were-trying-to-earn",
+      "publishedAt": "2026-10-18",
+      "tags": [],
+      "essayId": "substack-rss-33fb6b252604",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 8,
+      "title": "AI May Be Democratizing More Than Information",
+      "subtitle": "The real disruption may be who gets to participate in complex thought.",
+      "url": "https://livingterrain.substack.com/p/ai-may-be-democratizing-more-than",
+      "slug": "ai-may-be-democratizing-more-than",
+      "publishedAt": "2026-10-15",
+      "tags": [],
+      "essayId": "substack-rss-a422ccdb2085",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 9,
+      "title": "Your Body Is Not Reacting to Reality",
+      "subtitle": "It is reacting to what reality has taught it to expect.",
+      "url": "https://livingterrain.substack.com/p/your-body-is-not-reacting-to-reality",
+      "slug": "your-body-is-not-reacting-to-reality",
+      "publishedAt": "2026-10-06",
+      "tags": [],
+      "essayId": "substack-rss-a1b49f31b891",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 10,
+      "title": "The Consumption of Reality",
+      "subtitle": "What cult behavior can teach us about belonging, interpretation, and our participation in creating the world we inhabit",
+      "url": "https://livingterrain.substack.com/p/the-consumption-of-reality",
+      "slug": "the-consumption-of-reality",
+      "publishedAt": "2026-10-06",
+      "tags": [],
+      "essayId": "substack-rss-57653a0d7378",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 11,
+      "title": "Flatness",
+      "subtitle": "When you want something, but nothing is it.",
+      "url": "https://livingterrain.substack.com/p/flatness",
+      "slug": "flatness",
+      "publishedAt": "2026-10-05",
+      "tags": [],
+      "essayId": "substack-rss-25a5f6ce083f",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 12,
+      "title": "When the Body Loses the Signal",
+      "subtitle": "What hypermobility taught me about proprioception, compensation, and the loops our bodies learn to live inside.",
+      "url": "https://livingterrain.substack.com/p/when-the-body-loses-the-signal",
+      "slug": "when-the-body-loses-the-signal",
+      "publishedAt": "2026-10-01",
+      "tags": [],
+      "essayId": "substack-rss-ba71088a37aa",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 13,
+      "title": "The Shape a Relationship Makes Around Truth",
+      "subtitle": "On what happens between two people",
+      "url": "https://livingterrain.substack.com/p/the-shape-a-relationship-makes-around",
+      "slug": "the-shape-a-relationship-makes-around",
+      "publishedAt": "2026-09-29",
+      "tags": [],
+      "essayId": "substack-rss-732451ed3d61",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 14,
+      "title": "Sometimes My World Has to Get Smaller",
+      "subtitle": "On empathy, burnout, and learning to let my attention come home.",
+      "url": "https://livingterrain.substack.com/p/sometimes-my-world-has-to-get-smaller",
+      "slug": "sometimes-my-world-has-to-get-smaller",
+      "publishedAt": "2026-09-28",
+      "tags": [],
+      "essayId": "substack-rss-c231535396db",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 15,
+      "title": "The Languages We Separated",
+      "subtitle": "What happens when we can explain suffering but struggle to understand it?",
+      "url": "https://livingterrain.substack.com/p/the-languages-we-separated",
+      "slug": "the-languages-we-separated",
+      "publishedAt": "2026-09-22",
+      "tags": [],
+      "essayId": "substack-rss-74dd5280baa1",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 16,
+      "title": "The Spiritual War on Relationships",
+      "subtitle": "On love, attention, isolation, and the environments we've created.",
+      "url": "https://livingterrain.substack.com/p/the-spiritual-war-on-relationships",
+      "slug": "the-spiritual-war-on-relationships",
+      "publishedAt": "2026-09-22",
+      "tags": [],
+      "essayId": "substack-rss-adf093b2faf1",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 17,
+      "title": "The Things We Built to Help Us Remember",
+      "subtitle": "On memory, forgetting, institutions, and the possibility of becoming something new.",
+      "url": "https://livingterrain.substack.com/p/the-things-we-built-to-help-us-remember",
+      "slug": "the-things-we-built-to-help-us-remember",
+      "publishedAt": "2026-09-22",
+      "tags": [],
+      "essayId": "substack-rss-c9105159fe8f",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 18,
+      "title": "What Are We Becoming in Relationship With AI?",
+      "subtitle": "We keep asking what artificial intelligence will become. But something may also be emerging between humans, machines, and everything humanity has ever learned.",
+      "url": "https://livingterrain.substack.com/p/what-are-we-becoming-in-relationship",
+      "slug": "what-are-we-becoming-in-relationship",
+      "publishedAt": "2026-09-21",
+      "tags": [],
+      "essayId": "substack-rss-a7f7eadabf7e",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 19,
+      "title": "What Happens When Understanding Gets Cheap?",
+      "subtitle": "AI doesn’t just change labor. It changes information asymmetry.",
+      "url": "https://livingterrain.substack.com/p/what-happens-when-understanding-gets",
+      "slug": "what-happens-when-understanding-gets",
+      "publishedAt": "2026-09-18",
+      "tags": [],
+      "essayId": "substack-rss-60e88987679b",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 20,
+      "title": "The Distance Between Words",
+      "subtitle": "What language teaches us about perception, translation, technology, and the limits of understanding",
+      "url": "https://livingterrain.substack.com/p/the-distance-between-words",
+      "slug": "the-distance-between-words",
+      "publishedAt": "2026-09-17",
+      "tags": [],
+      "essayId": "substack-rss-60fefaa846f4",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 21,
+      "title": "Strong Enough to Raise Them",
+      "subtitle": "What a phone call about glue made me wonder about children, schools, and what it means to receive a person into the world",
+      "url": "https://livingterrain.substack.com/p/strong-enough-to-raise-them",
+      "slug": "strong-enough-to-raise-them",
+      "publishedAt": "2026-09-16",
+      "tags": [],
+      "essayId": "substack-rss-ed5b9d91682e",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 22,
+      "title": "What Happens When a Society Becomes Difficult to Inhabit?",
+      "subtitle": "Eventually, you stop seeing the strain only in the numbers. You start seeing it in people.",
+      "url": "https://livingterrain.substack.com/p/what-happens-when-a-society-becomes",
+      "slug": "what-happens-when-a-society-becomes",
+      "publishedAt": "2026-09-14",
+      "tags": [],
+      "essayId": "substack-rss-401da77b075a",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 23,
+      "title": "The AI We Fear Looks Suspiciously Like Us",
+      "subtitle": "We keep confusing intelligence with the survival logic that evolution built into us.",
+      "url": "https://livingterrain.substack.com/p/the-ai-we-fear-looks-suspiciously",
+      "slug": "the-ai-we-fear-looks-suspiciously",
+      "publishedAt": "2026-09-11",
+      "tags": [],
+      "essayId": "substack-rss-3dd3c359a827",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "intelligence",
+        "technology"
+      ],
+      "threadLabels": [
+        "Intelligence",
+        "Technology"
+      ]
+    },
+    {
+      "n": 24,
+      "title": "We Leave Each Other Words",
+      "subtitle": "On writing before anyone is reading, and making the work before there is proof it will matter",
+      "url": "https://livingterrain.substack.com/p/we-leave-each-other-words",
+      "slug": "we-leave-each-other-words",
+      "publishedAt": "2026-09-10",
+      "tags": [],
+      "essayId": "substack-rss-0f3e9e49efe5",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "logos",
+        "translation"
+      ],
+      "threadLabels": [
+        "Logos",
+        "Translation"
+      ]
+    },
+    {
+      "n": 25,
+      "title": "What Taught You How to See?",
+      "subtitle": "In an age of infinite information, discernment begins one layer deeper than what we believe.",
+      "url": "https://livingterrain.substack.com/p/what-taught-you-how-to-see",
+      "slug": "what-taught-you-how-to-see",
+      "publishedAt": "2026-09-10",
+      "tags": [],
+      "essayId": "substack-rss-483699e4b8f6",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "participation",
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Participation",
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 26,
+      "title": "The Future Rarely Arrives From Nowhere",
+      "subtitle": "On September 10, four movements in the sky point toward the conditions already shaping what comes next.",
+      "url": "https://livingterrain.substack.com/p/the-future-rarely-arrives-from-nowhere",
+      "slug": "the-future-rarely-arrives-from-nowhere",
+      "publishedAt": "2026-09-08",
+      "tags": [],
+      "essayId": "substack-rss-c76a967ef9a1",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "feedback"
+      ],
+      "threadLabels": [
+        "Feedback"
+      ]
+    },
+    {
+      "n": 27,
+      "title": "AGI May Already Be Here—Just Not in the Form We Expected",
+      "subtitle": "What happens when intelligence stops being the primary constraint, but society is still organized as though it is?",
+      "url": "https://livingterrain.substack.com/p/agi-may-already-be-herejust-not-in",
+      "slug": "agi-may-already-be-herejust-not-in",
+      "publishedAt": "2026-09-07",
+      "tags": [
+        "AGI",
+        "Artificial Intelligence",
+        "Technology",
+        "Systems Thinking",
+        "Future of Work"
+      ],
+      "essayId": "substack-214603014",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "intelligence",
+        "constraint",
+        "technology"
+      ],
+      "threadLabels": [
+        "Intelligence",
+        "Constraint",
+        "Technology"
+      ]
+    },
+    {
+      "n": 28,
+      "title": "I Started Saying No",
+      "subtitle": "What my first career taught me about boundaries, ambition, and beginning again",
+      "url": "https://livingterrain.substack.com/p/i-started-saying-no",
+      "slug": "i-started-saying-no",
+      "publishedAt": "2026-09-04",
+      "tags": [
+        "ambition",
+        "Personal Growth",
+        "Creativity",
+        "work",
+        "Writing",
+        "Burnout",
+        "boundaries"
+      ],
+      "essayId": "substack-214164506",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary"
+      ],
+      "threadLabels": [
+        "Boundary"
+      ]
+    },
+    {
+      "n": 29,
+      "title": "Resilience Is Not How Much You Can Endure",
+      "subtitle": "How strength, nourishment, attention, and recovery preserve our capacity to choose in a world that keeps extracting it",
+      "url": "https://livingterrain.substack.com/p/resilience-is-not-how-much-you-can",
+      "slug": "resilience-is-not-how-much-you-can",
+      "publishedAt": "2026-09-03",
+      "tags": [
+        "Strength Training",
+        "Systems Thinking",
+        "Nervous System",
+        "Burnout",
+        "Resilience"
+      ],
+      "essayId": "substack-214078367",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary",
+        "constraint"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Constraint"
+      ]
+    },
+    {
+      "n": 30,
+      "title": "The Body Has More Than One Map",
+      "subtitle": "Chakras, energy, interoception, and what it means to feel something before you can explain it",
+      "url": "https://livingterrain.substack.com/p/the-body-has-more-than-one-map",
+      "slug": "the-body-has-more-than-one-map",
+      "publishedAt": "2026-09-03",
+      "tags": [
+        "energy",
+        "interoception",
+        "Consciousness",
+        "Nervous System",
+        "neuroscience",
+        "chakras",
+        "Mind-Body Connection",
+        "Somatics",
+        "Embodiment",
+        "Ancient Wisdom"
+      ],
+      "essayId": "substack-214013659",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "consciousness",
+        "translation"
+      ],
+      "threadLabels": [
+        "Consciousness",
+        "Translation"
+      ]
+    },
+    {
+      "n": 31,
+      "title": "When Will Everyone Be Tired?",
+      "subtitle": "The body is already responding to the war for our attention.",
+      "url": "https://livingterrain.substack.com/p/when-will-everyone-be-tired",
+      "slug": "when-will-everyone-be-tired",
+      "publishedAt": "2026-09-03",
+      "tags": [
+        "attention economy",
+        "Technology",
+        "Philosophy",
+        "digital culture",
+        "Embodiment"
+      ],
+      "essayId": "substack-214001013",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary",
+        "technology"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Technology"
+      ]
+    },
+    {
+      "n": 32,
+      "title": "Capacity Is Embodied Individually, but Produced Collectively",
+      "subtitle": "What appears to be personal tolerance is often the visible edge of an entire system.",
+      "url": "https://livingterrain.substack.com/p/capacity-is-embodied-individually",
+      "slug": "capacity-is-embodied-individually",
+      "publishedAt": "2026-09-02",
+      "tags": [
+        "Society",
+        "Systems Thinking",
+        "humanity",
+        "Health",
+        "Embodiment",
+        "collective care"
+      ],
+      "essayId": "substack-213859471",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary",
+        "relationship",
+        "constraint"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Relationship",
+        "Constraint"
+      ]
+    },
+    {
+      "n": 33,
+      "title": "The Gods Never Disappeared",
+      "subtitle": "Humanity did not stop worshipping powers. Revelation taught us how to distinguish the many from the One—and we are still forgetting.",
+      "url": "https://livingterrain.substack.com/p/the-gods-never-disappeared",
+      "slug": "the-gods-never-disappeared",
+      "publishedAt": "2026-09-01",
+      "tags": [
+        "mythology",
+        "Philosophy",
+        "Christianity",
+        "theology",
+        "Spirituality"
+      ],
+      "essayId": "substack-213705107",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "logos"
+      ],
+      "threadLabels": [
+        "Logos"
+      ]
+    },
+    {
+      "n": 34,
+      "title": "What If God Did Not Change?",
+      "subtitle": "Revelation, Jesus, and the long history of humanity learning how to name the divine",
+      "url": "https://livingterrain.substack.com/p/what-if-god-did-not-change",
+      "slug": "what-if-god-did-not-change",
+      "publishedAt": "2026-08-30",
+      "tags": [
+        "Mysticism",
+        "Biblical Studies",
+        "Philosophy",
+        "Christianity",
+        "faith",
+        "theology",
+        "judaism",
+        "Religious History",
+        "Jesus",
+        "Spirituality"
+      ],
+      "essayId": "substack-213468489",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "logos"
+      ],
+      "threadLabels": [
+        "Logos"
+      ]
+    },
+    {
+      "n": 35,
+      "title": "We Were Taught Not to Believe in Healing",
+      "subtitle": "What Ayurveda remembers about constitution, symptoms, and the intelligence of living systems",
+      "url": "https://livingterrain.substack.com/p/we-were-taught-not-to-believe-in",
+      "slug": "we-were-taught-not-to-believe-in",
+      "publishedAt": "2026-08-30",
+      "tags": [
+        "Healing",
+        "Holistic Health",
+        "Personal Growth",
+        "Integrative Medicine",
+        "Systems Thinking",
+        "Mind-Body Connection",
+        "Ayurveda"
+      ],
+      "essayId": "substack-213455951",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "participation"
+      ],
+      "threadLabels": [
+        "Participation"
+      ]
+    },
+    {
+      "n": 36,
+      "title": "We Are Not Foreign to the Cosmos",
+      "subtitle": "The universe is not happening around us. It is continuing through us.",
+      "url": "https://livingterrain.substack.com/p/we-are-not-foreign-to-the-cosmos",
+      "slug": "we-are-not-foreign-to-the-cosmos",
+      "publishedAt": "2026-08-25",
+      "tags": [
+        "Systems Thinking",
+        "astrology",
+        "cosmology",
+        "Science & Spirituality",
+        "Embodiment"
+      ],
+      "essayId": "substack-212692806",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "relationship",
+        "participation"
+      ],
+      "threadLabels": [
+        "Relationship",
+        "Participation"
+      ]
+    },
+    {
+      "n": 37,
+      "title": "The Invisible Becomes Embodied",
+      "subtitle": "The Pisces lunar eclipse reveals what we keep trying to divide: spirit and biology, meaning and mechanism, mystery and matter.",
+      "url": "https://livingterrain.substack.com/p/the-invisible-becomes-embodied",
+      "slug": "the-invisible-becomes-embodied",
+      "publishedAt": "2026-08-24",
+      "tags": [
+        "astrology",
+        "Consciousness",
+        "science and spirituality",
+        "Biology",
+        "Spirituality"
+      ],
+      "essayId": "substack-212609702",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "consciousness",
+        "translation"
+      ],
+      "threadLabels": [
+        "Consciousness",
+        "Translation"
+      ]
+    },
+    {
+      "n": 38,
+      "title": "When Broken Relationship Becomes Physical",
+      "subtitle": "The body is not a verdict.",
+      "url": "https://livingterrain.substack.com/p/when-broken-relationship-becomes-physical-1e585280319d",
+      "slug": "when-broken-relationship-becomes-physical-1e585280319d",
+      "publishedAt": "2026-08-24",
+      "tags": [],
+      "essayId": "substack-212608349",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary",
+        "relationship",
+        "translation"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Relationship",
+        "Translation"
+      ]
+    },
+    {
+      "n": 39,
+      "title": "Love Makes Truth Visible",
+      "subtitle": "What if love is not only something truth asks of us — but the condition that allows us to perceive truth together?",
+      "url": "https://livingterrain.substack.com/p/love-makes-truth-visible-29d7d9bc21aa",
+      "slug": "love-makes-truth-visible-29d7d9bc21aa",
+      "publishedAt": "2026-08-20",
+      "tags": [],
+      "essayId": "substack-212608351",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "relationship"
+      ],
+      "threadLabels": [
+        "Relationship"
+      ]
+    },
+    {
+      "n": 40,
+      "title": "The Forgotten Structure of Reality",
+      "subtitle": "Why the deepest truths may not be found in things — but in the relationships between them.",
+      "url": "https://livingterrain.substack.com/p/the-forgotten-structure-of-reality-b140a93d9895",
+      "slug": "the-forgotten-structure-of-reality-b140a93d9895",
+      "publishedAt": "2026-08-16",
+      "tags": [],
+      "essayId": "e61",
+      "atlasEssayId": "e61",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "relationship"
+      ],
+      "threadLabels": [
+        "Relationship"
+      ]
+    },
+    {
+      "n": 41,
+      "title": "What Had to Happen for This to Exist?",
+      "subtitle": "Why ordinary things stopped feeling ordinary to me.",
+      "url": "https://livingterrain.substack.com/p/what-had-to-happen-for-this-to-exist-54a8ee94a4aa",
+      "slug": "what-had-to-happen-for-this-to-exist-54a8ee94a4aa",
+      "publishedAt": "2026-08-16",
+      "tags": [],
+      "essayId": "e62",
+      "atlasEssayId": "e62",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "relationship"
+      ],
+      "threadLabels": [
+        "Relationship"
+      ]
+    },
+    {
+      "n": 42,
+      "title": "What If Numbers Are a Language?",
+      "subtitle": "We invented the symbols.",
+      "url": "https://livingterrain.substack.com/p/what-if-numbers-are-a-language-9971ce5a86c7",
+      "slug": "what-if-numbers-are-a-language-9971ce5a86c7",
+      "publishedAt": "2026-08-10",
+      "tags": [],
+      "essayId": "e12",
+      "atlasEssayId": "e12",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "logos",
+        "translation"
+      ],
+      "threadLabels": [
+        "Logos",
+        "Translation"
+      ]
+    },
+    {
+      "n": 43,
+      "title": "I Started With 144,000",
+      "subtitle": "A number in Revelation made me wonder whether apocalypse is not the end of the world, but the moment fragmentation finally reveals itself.",
+      "url": "https://livingterrain.substack.com/p/i-started-with-144-000-205ed3229e4d",
+      "slug": "i-started-with-144-000-205ed3229e4d",
+      "publishedAt": "2026-08-10",
+      "tags": [],
+      "essayId": "e13",
+      "atlasEssayId": "e13",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "logos",
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Logos",
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 44,
+      "title": "The Question That Changed Everything",
+      "subtitle": "I stopped asking what was wrong.",
+      "url": "https://livingterrain.substack.com/p/the-question-that-changed-everything-79187646b5f9",
+      "slug": "the-question-that-changed-everything-79187646b5f9",
+      "publishedAt": "2026-08-05",
+      "tags": [],
+      "essayId": "e14",
+      "atlasEssayId": "e14",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "relationship"
+      ],
+      "threadLabels": [
+        "Relationship"
+      ]
+    },
+    {
+      "n": 45,
+      "title": "Writing Is Coming Back",
+      "subtitle": "Why I think we’re about to witness one of the greatest renaissances of writing in human history.",
+      "url": "https://livingterrain.substack.com/p/writing-is-coming-back-874752f4a619",
+      "slug": "writing-is-coming-back-874752f4a619",
+      "publishedAt": "2026-08-05",
+      "tags": [],
+      "essayId": "e15",
+      "atlasEssayId": "e15",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "intelligence",
+        "logos"
+      ],
+      "threadLabels": [
+        "Intelligence",
+        "Logos"
+      ]
+    },
+    {
+      "n": 46,
+      "title": "When the Map Becomes the Blind Spot",
+      "subtitle": "How specialization transformed medicine and why some discoveries only appear when we look between the lines.",
+      "url": "https://livingterrain.substack.com/p/when-the-map-becomes-the-blind-spot-7c8ce189e394",
+      "slug": "when-the-map-becomes-the-blind-spot-7c8ce189e394",
+      "publishedAt": "2026-08-03",
+      "tags": [],
+      "essayId": "e16",
+      "atlasEssayId": "e16",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "translation"
+      ],
+      "threadLabels": [
+        "Translation"
+      ]
+    },
+    {
+      "n": 47,
+      "title": "The Silent Epidemic of Dissolving Barriers",
+      "subtitle": "Every living system depends on knowing what to let in — and what to keep out.",
+      "url": "https://livingterrain.substack.com/p/the-silent-epidemic-of-dissolving-barriers-a488db2c7afb",
+      "slug": "the-silent-epidemic-of-dissolving-barriers-a488db2c7afb",
+      "publishedAt": "2026-08-02",
+      "tags": [],
+      "essayId": "e17",
+      "atlasEssayId": "e17",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary"
+      ],
+      "threadLabels": [
+        "Boundary"
+      ]
+    },
+    {
+      "n": 48,
+      "title": "Signals I’m Watching — June 2026",
+      "subtitle": "People are returning to faith, questioning institutions, craving community, and searching for meaning. I don’t know exactly what it means, but I can’t stop noticing it.",
+      "url": "https://livingterrain.substack.com/p/signals-im-watching-june-2026",
+      "slug": "signals-im-watching-june-2026",
+      "publishedAt": "2026-06-09",
+      "tags": [
+        "Society",
+        "Living Terrain",
+        "Culture",
+        "Meaning",
+        "Spirituality"
+      ],
+      "essayId": "e8",
+      "atlasEssayId": "e8",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 49,
+      "title": "The Goal Was Never Restriction",
+      "subtitle": "Healing was supposed to help us participate in life — not become afraid of it.",
+      "url": "https://livingterrain.substack.com/p/the-goal-was-never-restriction",
+      "slug": "the-goal-was-never-restriction",
+      "publishedAt": "2026-06-03",
+      "tags": [
+        "life lessons",
+        "Mental Health",
+        "Personal Growth",
+        "Health",
+        "Spirituality"
+      ],
+      "essayId": "e10",
+      "atlasEssayId": "e10",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "participation"
+      ],
+      "threadLabels": [
+        "Participation"
+      ]
+    },
+    {
+      "n": 50,
+      "title": "The Way Was Greater Than Me",
+      "subtitle": "What Elijah Taught Me About Exhaustion, Urgency, and Learning to Be Human",
+      "url": "https://livingterrain.substack.com/p/the-way-was-greater-than-me",
+      "slug": "the-way-was-greater-than-me",
+      "publishedAt": "2026-06-02",
+      "tags": [
+        "life lessons",
+        "Mental Health",
+        "Personal Growth",
+        "faith",
+        "Spirituality"
+      ],
+      "essayId": "e28",
+      "atlasEssayId": "e28",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 51,
+      "title": "Fragmentation Is the Cost of Symbolic Consciousness",
+      "subtitle": "Symbols help humans communicate reality. They can also distance us from direct participation in it.",
+      "url": "https://livingterrain.substack.com/p/fragmentation-is-the-cost-of-symbolic",
+      "slug": "fragmentation-is-the-cost-of-symbolic",
+      "publishedAt": "2026-05-28",
+      "tags": [
+        "Culture",
+        "Consciousness",
+        "abstraction",
+        "Embodiment",
+        "Modern Life"
+      ],
+      "essayId": "e29",
+      "atlasEssayId": "e29",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "logos",
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Logos",
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 52,
+      "title": "Structure Is Stabilized Rhythm Across Time",
+      "subtitle": "Repeated movement becomes pattern. Pattern becomes structure. Structure shapes adaptation.",
+      "url": "https://livingterrain.substack.com/p/structure-is-stabilized-rhythm-across",
+      "slug": "structure-is-stabilized-rhythm-across",
+      "publishedAt": "2026-05-28",
+      "tags": [
+        "rhythm",
+        "adaptation",
+        "Systems Thinking",
+        "Nervous System",
+        "Embodiment"
+      ],
+      "essayId": "e30",
+      "atlasEssayId": "e30",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "constraint",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 53,
+      "title": "My Healing Journey Accidentally Turned Into a Study of Consciousness",
+      "subtitle": "The deeper I looked into healing, the harder it became to separate consciousness from environment",
+      "url": "https://livingterrain.substack.com/p/my-healing-journey-accidentally-turned",
+      "slug": "my-healing-journey-accidentally-turned",
+      "publishedAt": "2026-05-10",
+      "tags": [
+        "Philosophy",
+        "Mental Health",
+        "Systems Thinking",
+        "Consciousness",
+        "psychology"
+      ],
+      "essayId": "e33",
+      "atlasEssayId": "e33",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 54,
+      "title": "The Collapse of Internal Authority",
+      "subtitle": "Modern symbolic environments increasingly train human beings to orient externally before internally.",
+      "url": "https://livingterrain.substack.com/p/the-collapse-of-internal-authority",
+      "slug": "the-collapse-of-internal-authority",
+      "publishedAt": "2026-05-10",
+      "tags": [
+        "Society",
+        "Technology",
+        "Mental Health",
+        "Consciousness",
+        "psychology"
+      ],
+      "essayId": "e34",
+      "atlasEssayId": "e34",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 55,
+      "title": "Uranus Entered Gemini: The Next Era May Be Hard on the Human Nervous System",
+      "subtitle": "Why the coming age of information acceleration may overwhelm the unregulated mind",
+      "url": "https://livingterrain.substack.com/p/uranus-entered-gemini-the-next-era",
+      "slug": "uranus-entered-gemini-the-next-era",
+      "publishedAt": "2026-04-27",
+      "tags": [
+        "Society",
+        "Technology",
+        "Systems Thinking",
+        "astrology",
+        "Nervous System"
+      ],
+      "essayId": "e41",
+      "atlasEssayId": "e41",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "constraint",
+        "technology"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Technology"
+      ]
+    },
+    {
+      "n": 56,
+      "title": "The Body Keeps Rhythm Because Reality Is Rhythmic",
+      "subtitle": "Why modern culture mistakes natural cycles for dysfunction",
+      "url": "https://livingterrain.substack.com/p/the-body-keeps-rhythm-because-reality",
+      "slug": "the-body-keeps-rhythm-because-reality",
+      "publishedAt": "2026-04-27",
+      "tags": [
+        "Healing",
+        "Systems Thinking",
+        "Nervous System",
+        "Emobodiment",
+        "Biology"
+      ],
+      "essayId": "e42",
+      "atlasEssayId": "e42",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "constraint",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 57,
+      "title": "Real vs Fake Is Collapsing",
+      "subtitle": "Why discernment—not certainty—is what matters now",
+      "url": "https://livingterrain.substack.com/p/real-vs-fake-is-collapsing",
+      "slug": "real-vs-fake-is-collapsing",
+      "publishedAt": "2026-04-21",
+      "tags": [
+        "Society",
+        "Technology",
+        "Philosophy",
+        "psychology",
+        "human behavior"
+      ],
+      "essayId": "substack-194968499",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "intelligence"
+      ],
+      "threadLabels": [
+        "Intelligence"
+      ]
+    },
+    {
+      "n": 58,
+      "title": "You Don’t Sound Human Enough Anymore",
+      "subtitle": "On clarity, control, and the systems trying to keep up",
+      "url": "https://livingterrain.substack.com/p/you-dont-sound-human-enough-anymore",
+      "slug": "you-dont-sound-human-enough-anymore",
+      "publishedAt": "2026-04-21",
+      "tags": [
+        "Conciousness",
+        "Technology",
+        "Philosophy",
+        "psychology",
+        "human behavior"
+      ],
+      "essayId": "e43",
+      "atlasEssayId": "e43",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 59,
+      "title": "Regulation Is the New Rebellion",
+      "subtitle": "Why stabilizing your nervous system may be the most radical act of this era",
+      "url": "https://livingterrain.substack.com/p/regulation-is-the-new-rebellion",
+      "slug": "regulation-is-the-new-rebellion",
+      "publishedAt": "2026-03-03",
+      "tags": [
+        "Personal Development",
+        "Society",
+        "Parenting",
+        "Mental Health",
+        "Nervous System"
+      ],
+      "essayId": "substack-189773561",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "boundary",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 60,
+      "title": "Faithful and Human",
+      "subtitle": "When belief doesn’t erase the ache",
+      "url": "https://livingterrain.substack.com/p/faithful-and-human",
+      "slug": "faithful-and-human",
+      "publishedAt": "2026-02-26",
+      "tags": [
+        "Mental Health",
+        "Christianity",
+        "Grief",
+        "faith",
+        "Spirituality"
+      ],
+      "essayId": "e52",
+      "atlasEssayId": "e52",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 61,
+      "title": "You’re Not Afraid of Rejection. You’re Afraid of Death.",
+      "subtitle": "The hidden architecture of fear beneath your life",
+      "url": "https://livingterrain.substack.com/p/youre-not-afraid-of-rejection-youre",
+      "slug": "youre-not-afraid-of-rejection-youre",
+      "publishedAt": "2026-02-26",
+      "tags": [
+        "existentialism",
+        "Christianity",
+        "fear",
+        "psychology",
+        "Spirituality"
+      ],
+      "essayId": "e53",
+      "atlasEssayId": "e53",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 62,
+      "title": "I Lost My Innocence a Few Years Ago",
+      "subtitle": "Why awakening felt like grief - and why writing became survival",
+      "url": "https://livingterrain.substack.com/p/i-lost-my-innocence-a-few-years-ago",
+      "slug": "i-lost-my-innocence-a-few-years-ago",
+      "publishedAt": "2026-02-05",
+      "tags": [
+        "Awakening",
+        "Grief",
+        "Consciousness",
+        "Writing",
+        "psychology",
+        "Responsibility"
+      ],
+      "essayId": "e60",
+      "atlasEssayId": "e60",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 63,
+      "title": "This Is Not the End of Corruption. This Is the End of Innocence",
+      "subtitle": "Why the Epstein files are a psychological turning point, not a final revelation",
+      "url": "https://livingterrain.substack.com/p/this-is-not-the-end-of-corruption",
+      "slug": "this-is-not-the-end-of-corruption",
+      "publishedAt": "2026-02-05",
+      "tags": [
+        "Power",
+        "Society",
+        "Systems",
+        "Culture",
+        "Consciousness",
+        "psychology",
+        "Truth"
+      ],
+      "essayId": "e63",
+      "atlasEssayId": "e63",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 64,
+      "title": "The Missing Signal Isn’t Metabolic",
+      "subtitle": "Why optimization keeps failing where direction is absent",
+      "url": "https://livingterrain.substack.com/p/the-signal-everyone-is-trying-to",
+      "slug": "the-signal-everyone-is-trying-to",
+      "publishedAt": "2026-02-01",
+      "tags": [
+        "Hormones",
+        "Medicine",
+        "psychology",
+        "Metabolism",
+        "Health"
+      ],
+      "essayId": "substack-186514312",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 65,
+      "title": "The Normalization Problem",
+      "subtitle": "Why AI-edited images of children reveal a deeper cultural failure of discernment",
+      "url": "https://livingterrain.substack.com/p/the-normalization-problem",
+      "slug": "the-normalization-problem",
+      "publishedAt": "2026-01-28",
+      "tags": [
+        "Media",
+        "Technology",
+        "Culture",
+        "psychology",
+        "AI"
+      ],
+      "essayId": "e69",
+      "atlasEssayId": "e69",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "intelligence",
+        "technology"
+      ],
+      "threadLabels": [
+        "Intelligence",
+        "Technology"
+      ]
+    },
+    {
+      "n": 66,
+      "title": "Eden Was a Warning",
+      "subtitle": "How Ancient Scripture Mapped Consciousness Under Interference",
+      "url": "https://livingterrain.substack.com/p/eden-was-a-warning",
+      "slug": "eden-was-a-warning",
+      "publishedAt": "2026-01-27",
+      "tags": [
+        "Philosophy",
+        "Inner Life",
+        "Culture",
+        "Consciousness",
+        "Attention",
+        "Meaning",
+        "Spirituality"
+      ],
+      "essayId": "e72",
+      "atlasEssayId": "e72",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "logos",
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Logos",
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 67,
+      "title": "I Always Loved Medicine. I Just Didn't Fit Inside It.",
+      "subtitle": "Why I write about biology, systems, and healing outside traditional frameworks.",
+      "url": "https://livingterrain.substack.com/p/i-always-loved-medicine-i-just-didnt",
+      "slug": "i-always-loved-medicine-i-just-didnt",
+      "publishedAt": "2026-01-26",
+      "tags": [
+        "Systems",
+        "Orientation",
+        "Consciousness",
+        "Biology"
+      ],
+      "essayId": "substack-185845307",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 68,
+      "title": "I Don’t Write Self-Help. I Write Orientation.",
+      "subtitle": "Essays on biology, nervous systems, and the unseen systems shaping how we think, feel, and decide.",
+      "url": "https://livingterrain.substack.com/p/i-dont-write-self-help-i-write-orientation",
+      "slug": "i-dont-write-self-help-i-write-orientation",
+      "publishedAt": "2026-01-26",
+      "tags": [
+        "Systems",
+        "Culture",
+        "Consciousness",
+        "Nervous System",
+        "Biology"
+      ],
+      "essayId": "e73",
+      "atlasEssayId": "e73",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 69,
+      "title": "Anyone Can Write. Very Few Do.",
+      "subtitle": "Why expression isn’t rare — but honesty is",
+      "url": "https://livingterrain.substack.com/p/anyone-can-write-very-few-do",
+      "slug": "anyone-can-write-very-few-do",
+      "publishedAt": "2026-01-25",
+      "tags": [
+        "Philosophy",
+        "Personal Growth",
+        "Creativity",
+        "Consciousness",
+        "Writing",
+        "psychology"
+      ],
+      "essayId": "substack-185740891",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 70,
+      "title": "Writing Without Permission",
+      "subtitle": "(And Why That Changed Everything)",
+      "url": "https://livingterrain.substack.com/p/writing-without-permission",
+      "slug": "writing-without-permission",
+      "publishedAt": "2026-01-21",
+      "tags": [
+        "Personal Development",
+        "Philosophy",
+        "Creativity",
+        "Consciousness",
+        "Writing"
+      ],
+      "essayId": "e75",
+      "atlasEssayId": "e75",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 71,
+      "title": "Before the Word Became Law",
+      "subtitle": "The feminine lineage that healed through descent — and the story that hardened into control",
+      "url": "https://livingterrain.substack.com/p/before-the-word-became-law",
+      "slug": "before-the-word-became-law",
+      "publishedAt": "2026-01-15",
+      "tags": [
+        "Healing",
+        "Feminism",
+        "Consciousness",
+        "Spirituality",
+        "Religion"
+      ],
+      "essayId": "e79",
+      "atlasEssayId": "e79",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "logos"
+      ],
+      "threadLabels": [
+        "Logos"
+      ]
+    },
+    {
+      "n": 72,
+      "title": "When Meaning Arrives Too Fast",
+      "subtitle": "Why knowing isn’t healing — and why the body must catch up to the mind",
+      "url": "https://livingterrain.substack.com/p/when-meaning-arrives-too-fast",
+      "slug": "when-meaning-arrives-too-fast",
+      "publishedAt": "2026-01-15",
+      "tags": [
+        "Technology",
+        "Mental Health",
+        "neuroscience",
+        "psychology",
+        "Embodiment"
+      ],
+      "essayId": "e80",
+      "atlasEssayId": "e80",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 73,
+      "title": "The Kingdom Was Never Meant to Be Deferred",
+      "subtitle": "From Inner Regulation to External Rescue",
+      "url": "https://livingterrain.substack.com/p/the-kingdom-was-never-meant-to-be",
+      "slug": "the-kingdom-was-never-meant-to-be",
+      "publishedAt": "2026-01-14",
+      "tags": [
+        "Power",
+        "Technology",
+        "Systems",
+        "Consciousness",
+        "History",
+        "Truth",
+        "Control",
+        "Religion"
+      ],
+      "essayId": "substack-184548135",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "participation"
+      ],
+      "threadLabels": [
+        "Participation"
+      ]
+    },
+    {
+      "n": 74,
+      "title": "We Were Meant to Resonate",
+      "subtitle": "The Body, the Economy, and the Cycle Humanity Is Living Through",
+      "url": "https://livingterrain.substack.com/p/we-were-meant-to-resonate",
+      "slug": "we-were-meant-to-resonate",
+      "publishedAt": "2026-01-14",
+      "tags": [
+        "Collective Healing",
+        "Human Condition",
+        "Systems Thinking",
+        "Consciousness",
+        "Spirituality"
+      ],
+      "essayId": "substack-184547312",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 75,
+      "title": "We Weren’t Eating — We Were Coping",
+      "subtitle": "How engineered food became a nervous system crutch",
+      "url": "https://livingterrain.substack.com/p/we-werent-eating-we-were-coping",
+      "slug": "we-werent-eating-we-were-coping",
+      "publishedAt": "2026-01-10",
+      "tags": [
+        "Mental Health",
+        "Nervous System",
+        "Food Culture",
+        "psychology",
+        "Wellness"
+      ],
+      "essayId": "e83",
+      "atlasEssayId": "e83",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary",
+        "technology"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Technology"
+      ]
+    },
+    {
+      "n": 76,
+      "title": "I Stopped Explaining Myself and My Body Finally Exhaled",
+      "subtitle": "On silence, safety, and the moment healing began",
+      "url": "https://livingterrain.substack.com/p/i-stopped-explaining-myself-and-my",
+      "slug": "i-stopped-explaining-myself-and-my",
+      "publishedAt": "2026-01-02",
+      "tags": [
+        "Becoming",
+        "Healing",
+        "Trauma & Safety",
+        "Nervous System",
+        "Embodiment"
+      ],
+      "essayId": "e76",
+      "atlasEssayId": "e76",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary"
+      ],
+      "threadLabels": [
+        "Boundary"
+      ]
+    },
+    {
+      "n": 77,
+      "title": "The Kingdom of God Is a Regulated Nervous System",
+      "subtitle": "Why Stillness, Safety, and Scripture Point to the Same Truth",
+      "url": "https://livingterrain.substack.com/p/the-kingdom-of-god-is-a-regulated",
+      "slug": "the-kingdom-of-god-is-a-regulated",
+      "publishedAt": "2026-01-02",
+      "tags": [
+        "Becoming",
+        "Healing",
+        "God",
+        "Nervous System",
+        "Stillness"
+      ],
+      "essayId": "e77",
+      "atlasEssayId": "e77",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary",
+        "translation"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Translation"
+      ]
+    },
+    {
+      "n": 78,
+      "title": "Why Marijuana Feels Like Relief in a World That Won’t Let You Rest",
+      "subtitle": "It’s not about getting high. It’s about finally coming down.",
+      "url": "https://livingterrain.substack.com/p/why-marijuana-feels-like-relief-in",
+      "slug": "why-marijuana-feels-like-relief-in",
+      "publishedAt": "2026-01-01",
+      "tags": [
+        "Mental Health",
+        "Awareness",
+        "Culture",
+        "Nervous System",
+        "Regulation",
+        "Embodiment"
+      ],
+      "essayId": "e87",
+      "atlasEssayId": "e87",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary",
+        "technology"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Technology"
+      ]
+    },
+    {
+      "n": 79,
+      "title": "The Nervous System Doesn’t Know It’s January",
+      "subtitle": "Why the New Year Fails the Body — and What Real Beginnings Actually Require",
+      "url": "https://livingterrain.substack.com/p/the-nervous-system-doesnt-know-its",
+      "slug": "the-nervous-system-doesnt-know-its",
+      "publishedAt": "2026-01-01",
+      "tags": [
+        "Healing",
+        "Time & Culture",
+        "Nervous System",
+        "Systems Biology",
+        "Embodiment"
+      ],
+      "essayId": "e88",
+      "atlasEssayId": "e88",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 80,
+      "title": "I’ve Been Writing in the Dark",
+      "subtitle": "On what happens after awakening — when the body has to catch up.",
+      "url": "https://livingterrain.substack.com/p/ive-been-writing-in-the-dark",
+      "slug": "ive-been-writing-in-the-dark",
+      "publishedAt": "2025-12-30",
+      "tags": [
+        "Awakening",
+        "Healing",
+        "Personal Growth",
+        "Nervous System",
+        "Embodiment"
+      ],
+      "essayId": "e90",
+      "atlasEssayId": "e90",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 81,
+      "title": "Nothing Is New, Only Remembered",
+      "subtitle": "How resonance, identity, and meaning are revealed through AI",
+      "url": "https://livingterrain.substack.com/p/nothing-is-new-only-remembered",
+      "slug": "nothing-is-new-only-remembered",
+      "publishedAt": "2025-12-16",
+      "tags": [
+        "Technology",
+        "Philosophy",
+        "Culture",
+        "Science",
+        "psychology",
+        "Health"
+      ],
+      "essayId": "e93",
+      "atlasEssayId": "e93",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 82,
+      "title": "Seasonal Change Is a Cellular Reorganization — Not a Breakdown",
+      "subtitle": "How circadian signaling, mitochondria, and immune adaptation shift with the seasons",
+      "url": "https://livingterrain.substack.com/p/seasonal-change-is-a-cellular-reorganization",
+      "slug": "seasonal-change-is-a-cellular-reorganization",
+      "publishedAt": "2025-12-16",
+      "tags": [
+        "Philosophy of Science",
+        "Science",
+        "neuroscience",
+        "Health",
+        "Wellness",
+        "Biology",
+        "Mind and Body"
+      ],
+      "essayId": "substack-181791294",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "constraint",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 83,
+      "title": "✨ I Rebuilt Myself. And Then I Wrote a Book.",
+      "subtitle": "A story I never planned to tell — but maybe it’s the one I was born to write.",
+      "url": "https://livingterrain.substack.com/p/i-rebuilt-myself-and-then-i-wrote",
+      "slug": "i-rebuilt-myself-and-then-i-wrote",
+      "publishedAt": "2025-12-11",
+      "tags": [
+        "Healing",
+        "Trauma and Recovery",
+        "Personal Growth",
+        "Writing",
+        "Transformation",
+        "Nervous System",
+        "Spirituality"
+      ],
+      "essayId": "substack-181305069",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 84,
+      "title": "Noticing Patterns Isn't a Sin - Forgetting Your Power Is.",
+      "subtitle": "Why Numerology and Astrology Aren't the Problem - Our Dependency Is.",
+      "url": "https://livingterrain.substack.com/p/noticing-patterns-isnt-a-sin-forgetting",
+      "slug": "noticing-patterns-isnt-a-sin-forgetting",
+      "publishedAt": "2025-12-10",
+      "tags": [
+        "Personal Growth",
+        "Christianity",
+        "Consciousness",
+        "Faith & Doubt",
+        "Symbolism",
+        "Agency & Sovereignty",
+        "Spirituality"
+      ],
+      "essayId": "e91",
+      "atlasEssayId": "e91",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 85,
+      "title": "Life Is Energy in Circulation",
+      "subtitle": "A new model of healing based on physics, not pathology",
+      "url": "https://livingterrain.substack.com/p/life-is-energy-in-circulation",
+      "slug": "life-is-energy-in-circulation",
+      "publishedAt": "2025-12-07",
+      "tags": [
+        "Healing",
+        "Physics",
+        "Consciousness",
+        "Self Transformation",
+        "Biology"
+      ],
+      "essayId": "substack-180990689",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "feedback"
+      ],
+      "threadLabels": [
+        "Feedback"
+      ]
+    },
+    {
+      "n": 86,
+      "title": "My Father Saved Me. Now I'm Saving the Lineage.",
+      "subtitle": "How one belief in my potential became the root of everything I'm building.",
+      "url": "https://livingterrain.substack.com/p/my-father-saved-me-now-im-saving",
+      "slug": "my-father-saved-me-now-im-saving",
+      "publishedAt": "2025-12-07",
+      "tags": [
+        "Healing",
+        "Parenting",
+        "Personal Growth",
+        "Transformation",
+        "Spirituality",
+        "Generational Trauma"
+      ],
+      "essayId": "e94",
+      "atlasEssayId": "e94",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 87,
+      "title": "What Your Nervous System Is Doing Leading Up to the Full Moon",
+      "subtitle": "(And Why So Many of You Feel “Off” Right Now)",
+      "url": "https://livingterrain.substack.com/p/what-your-nervous-system-is-doing",
+      "slug": "what-your-nervous-system-is-doing",
+      "publishedAt": "2025-12-03",
+      "tags": [
+        "Awakening",
+        "Healing",
+        "Somatic Healing",
+        "Science",
+        "Consciousness",
+        "Nervous System",
+        "Mind-Body Connection",
+        "Health"
+      ],
+      "essayId": "e95",
+      "atlasEssayId": "e95",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 88,
+      "title": "Chronic Illness Is a Paused Process",
+      "subtitle": "And modern medicine keeps hitting \"freeze.\"",
+      "url": "https://livingterrain.substack.com/p/chronic-illness-is-a-paused-process",
+      "slug": "chronic-illness-is-a-paused-process",
+      "publishedAt": "2025-12-02",
+      "tags": [
+        "Chronic Illness",
+        "body intelligence",
+        "Healing",
+        "Science",
+        "Nervous System",
+        "Medicine",
+        "Health",
+        "Wellness",
+        "Biology",
+        "root cause"
+      ],
+      "essayId": "substack-180506588",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 89,
+      "title": "⭐ THE OPPOSITE-SIDE RULE:",
+      "subtitle": "*Why the Left Side of the Body Collapses First — and How 2,000 Years of Left-Brain Civilization Disconnected Us From Our Own Biology*",
+      "url": "https://livingterrain.substack.com/p/the-opposite-side-rule",
+      "slug": "the-opposite-side-rule",
+      "publishedAt": "2025-12-01",
+      "tags": [
+        "Lymphatic System",
+        "Nervous System",
+        "neuroscience",
+        "Somatics",
+        "Emobodiment",
+        "Mind Body Connection"
+      ],
+      "essayId": "e97",
+      "atlasEssayId": "e97",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 90,
+      "title": "The Roman System, the Divine Feminine, and the Collapse of Modern Health",
+      "subtitle": "How a solar-only society erased feminine rhythm — and why our bodies are breaking down because of it.",
+      "url": "https://livingterrain.substack.com/p/the-roman-system-the-divine-feminine",
+      "slug": "the-roman-system-the-divine-feminine",
+      "publishedAt": "2025-12-01",
+      "tags": [
+        "Religion and Spirituality",
+        "Consciousness",
+        "Nervous System",
+        "Systems Biology",
+        "Modern Society",
+        "The Golden Age",
+        "Jesus",
+        "Spirituality"
+      ],
+      "essayId": "e98",
+      "atlasEssayId": "e98",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 91,
+      "title": "THE DECOMPOSITION RESPONSE",
+      "subtitle": "Why Parasites Aren’t Attacking You — They Think You’re Dying",
+      "url": "https://livingterrain.substack.com/p/the-decomposition-response",
+      "slug": "the-decomposition-response",
+      "publishedAt": "2025-11-29",
+      "tags": [
+        "environmental toxins",
+        "parasites",
+        "biofilm",
+        "Systems Biology",
+        "microtubules"
+      ],
+      "essayId": "e99",
+      "atlasEssayId": "e99",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "boundary",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Boundary",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 92,
+      "title": "Your Body Is Updating: How to Tell You’re Rewiring at the Cellular Level",
+      "subtitle": "The mental, spiritual & biological signs you’re not breaking down — you’re coming online.",
+      "url": "https://livingterrain.substack.com/p/your-body-is-updating-how-to-tell",
+      "slug": "your-body-is-updating-how-to-tell",
+      "publishedAt": "2025-11-27",
+      "tags": [
+        "Chronic Illness",
+        "Healing",
+        "Mitochondria",
+        "Consciousness",
+        "Nervous System",
+        "Terrain Theory",
+        "Embodiment",
+        "Biology",
+        "Intuition",
+        "Mind Body Spirit"
+      ],
+      "essayId": "substack-180113955",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 93,
+      "title": "The Evolution of Religions & Why Every Age Has Its Messiahs",
+      "subtitle": "A remembrance of cycles, consciousness, distortion, and the return of universal truth.",
+      "url": "https://livingterrain.substack.com/p/the-evolution-of-religions-and-why",
+      "slug": "the-evolution-of-religions-and-why",
+      "publishedAt": "2025-11-26",
+      "tags": [
+        "Religion and Spirituality",
+        "Spiritual Awakening",
+        "Mysticism",
+        "Gnosticism",
+        "Human Evolution",
+        "Christianity",
+        "Collective Awakening",
+        "Consciousness",
+        "The Golden Age",
+        "Ancient Wisdom"
+      ],
+      "essayId": "e100",
+      "atlasEssayId": "e100",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 94,
+      "title": "🌍 THE PLANETARY AWAKENING",
+      "subtitle": "Why Humanity Is Remembering, Resetting, and Rising All at Once",
+      "url": "https://livingterrain.substack.com/p/the-planetary-awakening",
+      "slug": "the-planetary-awakening",
+      "publishedAt": "2025-11-26",
+      "tags": [
+        "Spiritual Awakening",
+        "Cosmic Cycles",
+        "Consciousness",
+        "Nervous System",
+        "Ancient Civilizations",
+        "Somatics",
+        "Entergetic Healing"
+      ],
+      "essayId": "e101",
+      "atlasEssayId": "e101",
+      "membership": "atlas-essay-record",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 95,
+      "title": "Human Biology Cannot Match the Speed of Synthetic Change",
+      "subtitle": "It never could. And I’m watching the gap widen in real time. Here’s what the next 1–3 years of American health will look like — exactly how I see it.",
+      "url": "https://livingterrain.substack.com/p/human-biology-cannot-match-the-speed",
+      "slug": "human-biology-cannot-match-the-speed",
+      "publishedAt": "2025-11-19",
+      "tags": [
+        "Nervous System Healing",
+        "Collective Shift",
+        "Systems Thinking",
+        "Collective Awakening",
+        "Frequency",
+        "Terrain Theory",
+        "Spirituality"
+      ],
+      "essayId": "substack-179407361",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "constraint",
+        "technology"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Technology"
+      ]
+    },
+    {
+      "n": 96,
+      "title": "The Last 20%: Why Natural Healing Got Me Far—But Not All the Way",
+      "subtitle": "Natural medicine healed my foundation. But the final layer required a tool ancient humans never needed. Here’s why.",
+      "url": "https://livingterrain.substack.com/p/the-last-20-why-natural-healing-got",
+      "slug": "the-last-20-why-natural-healing-got",
+      "publishedAt": "2025-11-19",
+      "tags": [
+        "Holistic Health",
+        "Systems Thinking",
+        "Collective Awakening",
+        "Terrain Theory",
+        "Modern Life",
+        "Entergetic Healing"
+      ],
+      "essayId": "substack-179380224",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "participation",
+        "technology"
+      ],
+      "threadLabels": [
+        "Participation",
+        "Technology"
+      ]
+    },
+    {
+      "n": 97,
+      "title": "The Mismatch Era",
+      "subtitle": "Why millions of people feel inflamed, anxious, burnt out, and dysregulated — and what it reveals about modern life.",
+      "url": "https://livingterrain.substack.com/p/the-mismatch-era",
+      "slug": "the-mismatch-era",
+      "publishedAt": "2025-11-19",
+      "tags": [
+        "Psychoneuroimmunology",
+        "Holistic Health",
+        "Systems Thinking",
+        "Neurobiology",
+        "Nervous System",
+        "Modern Life"
+      ],
+      "essayId": "substack-179355176",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "constraint",
+        "technology"
+      ],
+      "threadLabels": [
+        "Constraint",
+        "Technology"
+      ]
+    },
+    {
+      "n": 98,
+      "title": "Through the Smoke: The Anatomy of a Collapsing System",
+      "subtitle": "Why the chaos you feel isn’t the end — it’s the body of the world trying to heal",
+      "url": "https://livingterrain.substack.com/p/through-the-smoke-the-anatomy-of",
+      "slug": "through-the-smoke-the-anatomy-of",
+      "publishedAt": "2025-11-17",
+      "tags": [
+        "Emotional Intelligence",
+        "Pattern Recognition",
+        "Systems Thinking",
+        "Global Awakening",
+        "Terrain Theory",
+        "Modern Society"
+      ],
+      "essayId": "substack-179170603",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "relationship",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Relationship",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 99,
+      "title": "THE HEALTH EXPLOSION: A PROPHECY ABOUT WHAT’S COMING",
+      "subtitle": "And why so many people feel it building under the surface",
+      "url": "https://livingterrain.substack.com/p/the-health-explosion-a-prophecy-about",
+      "slug": "the-health-explosion-a-prophecy-about",
+      "publishedAt": "2025-11-13",
+      "tags": [
+        "Holistic Health",
+        "Collective Shift",
+        "Consciousness",
+        "Burnout"
+      ],
+      "essayId": "substack-178836979",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 100,
+      "title": "The Great American Illusion: A Forensic Timeline of How Debt Became Our Religion",
+      "subtitle": "A forensic look at how America turned belief into currency—and what happens when that belief begins to break down.",
+      "url": "https://livingterrain.substack.com/p/the-great-american-illusion-a-forensic",
+      "slug": "the-great-american-illusion-a-forensic",
+      "publishedAt": "2025-11-12",
+      "tags": [
+        "paradigm shift",
+        "Nervous System Healing",
+        "Systems Thinking",
+        "Collective Awakening",
+        "US Economy",
+        "cultural psychology",
+        "Financial System"
+      ],
+      "essayId": "substack-178696699",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [],
+      "threadLabels": []
+    },
+    {
+      "n": 101,
+      "title": "Coming Online: The Shift from Survival Mode to Conscious Creation",
+      "subtitle": "The quiet human upgrade happening beneath the noise of a system built to keep us addicted, distracted, and divided.",
+      "url": "https://livingterrain.substack.com/p/coming-online-the-shift-from-survival",
+      "slug": "coming-online-the-shift-from-survival",
+      "publishedAt": "2025-11-09",
+      "tags": [
+        "algorithmic control",
+        "Nervous System Healing",
+        "Bioenergetics",
+        "Collective Awakening",
+        "Consciousness",
+        "psychology",
+        "Entergetic Healing",
+        "Integration",
+        "Spirituality"
+      ],
+      "essayId": "e102",
+      "atlasEssayId": "e102",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 102,
+      "title": "Parallel Lives: The Fire and the Feedback Loop",
+      "subtitle": "A generation running on borrowed chemistry is learning to make its own fire again.",
+      "url": "https://livingterrain.substack.com/p/parallel-lives-the-fire-and-the-feedback",
+      "slug": "parallel-lives-the-fire-and-the-feedback",
+      "publishedAt": "2025-11-06",
+      "tags": [
+        "Hormones",
+        "Nervous System Healing",
+        "Holistic Health",
+        "Bioenergetics",
+        "Nervous System Stress",
+        "Burnout",
+        "Entergetic Healing"
+      ],
+      "essayId": "e103",
+      "atlasEssayId": "e103",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "consciousness",
+        "feedback"
+      ],
+      "threadLabels": [
+        "Consciousness",
+        "Feedback"
+      ]
+    },
+    {
+      "n": 103,
+      "title": "The Integration Wave",
+      "subtitle": "Why Humanity Feels Like It’s Breaking — and How We’re Actually Re-Connecting",
+      "url": "https://livingterrain.substack.com/p/the-integration-wave",
+      "slug": "the-integration-wave",
+      "publishedAt": "2025-11-02",
+      "tags": [
+        "Christ consciousness",
+        "Transhumanism",
+        "Nervous System Healing",
+        "Collective Awakening",
+        "Spirituality"
+      ],
+      "essayId": "e104",
+      "atlasEssayId": "e104",
+      "membership": "atlas-essay-record",
+      "threadIds": [
+        "relationship"
+      ],
+      "threadLabels": [
+        "Relationship"
+      ]
+    },
+    {
+      "n": 104,
+      "title": "The Terrain Remembers",
+      "subtitle": "How the body stores memory, emotion, and evolution itself",
+      "url": "https://livingterrain.substack.com/p/the-terrain-remembers",
+      "slug": "the-terrain-remembers",
+      "publishedAt": "2025-10-09",
+      "tags": [
+        "Bioenergetics",
+        "Systems Thinking",
+        "Collective Awakening",
+        "Consciousness",
+        "neuroscience",
+        "Frequency",
+        "Terrain Theory",
+        "Quantum Biology"
+      ],
+      "essayId": "substack-175679741",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "relationship",
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Relationship",
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 105,
+      "title": "The Frequency Filter: How the Brain Tunes Reality",
+      "subtitle": "Why perception is biology — and coherence is the new intelligence.",
+      "url": "https://livingterrain.substack.com/p/the-frequency-filter-how-the-brain",
+      "slug": "the-frequency-filter-how-the-brain",
+      "publishedAt": "2025-10-09",
+      "tags": [
+        "Bioelectricity",
+        "Perception",
+        "Consciousness",
+        "coherence",
+        "neuroscience",
+        "Frequency",
+        "Terrain Theory"
+      ],
+      "essayId": "substack-175679044",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    },
+    {
+      "n": 106,
+      "title": "The Great Web: The Hidden Intelligence of Life",
+      "subtitle": "How history, biology, and spirit are weaving back into wholeness",
+      "url": "https://livingterrain.substack.com/p/the-great-web-the-hidden-intelligence",
+      "slug": "the-great-web-the-hidden-intelligence",
+      "publishedAt": "2025-10-09",
+      "tags": [
+        "Bioenergetics",
+        "Systems Thinking",
+        "Collective Awakening",
+        "Consciousness",
+        "Terrain Theory",
+        "Quantum Biology",
+        "Entergetic Healing"
+      ],
+      "essayId": "substack-175674105",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "intelligence",
+        "relationship"
+      ],
+      "threadLabels": [
+        "Intelligence",
+        "Relationship"
+      ]
+    },
+    {
+      "n": 107,
+      "title": "The Consciousness Crisis: Why Our Brains Are on Fire",
+      "subtitle": "How trauma, neuroinflammation, and false paradigms reveal a species-wide transition in consciousness",
+      "url": "https://livingterrain.substack.com/p/the-consciousness-crisis-why-our",
+      "slug": "the-consciousness-crisis-why-our",
+      "publishedAt": "2025-09-22",
+      "tags": [
+        "Bioenergetics",
+        "Systems Thinking",
+        "Collective Awakening",
+        "Consciousness",
+        "Terrain Theory"
+      ],
+      "essayId": "substack-174214502",
+      "atlasEssayId": null,
+      "membership": "registry-only",
+      "threadIds": [
+        "consciousness"
+      ],
+      "threadLabels": [
+        "Consciousness"
+      ]
+    }
+  ]
+}

@@ -29,8 +29,16 @@
 | Atlas architecture proposal | `sprint01/atlas-architecture` → `docs/proposals/sprint-01-atlas-architecture.md` | awaiting review |
 | Content decisions review | `sprint01/content-integrity` → `docs/reviews/sprint-01-content-decisions.md` | awaiting human decisions |
 
+## Added in Reference Library (2026-12-07)
+
+| Document | Path | Status |
+|---|---|---|
+| Substack essay index | `SUBSTACK_ESSAY_INDEX.md` (+ `.json`) | verified catalog |
+| Voice and tone | `VOICE_AND_TONE.md` | approved excerpts + **inferred awaiting approval** |
+
 ## Missing writing references
 
-- Dedicated “voice / tone sample sheet” separate from First Principles and essay corpus — not found.  
+- Chelsea-selected exemplar paragraphs for voice samples — not chosen yet.  
+- Voice **I1–I6** ratification.  
 - In-repo chapter text for physical field journals — Canonical Map notes chapter text not yet in-repo.  
 - Approved screenshot annotations of essay reading surfaces — not cataloged.

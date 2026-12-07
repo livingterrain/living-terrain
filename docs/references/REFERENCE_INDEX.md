@@ -2,8 +2,8 @@
 
 **Purpose:** Single inventory of creative, visual, philosophical, and experiential references.  
 **Policy:** Catalog existing assets in place; do not unnecessarily duplicate binaries into `docs/references/`.  
-**Last updated:** 2026-12-07  
-**Checkpoint context:** Visual `e7cc4dc` · Docs framework `c3b0a4f`+ · Sprint 01 state close `997bfeb`
+**Last updated:** 2026-12-07 (library gaps filled)  
+**Checkpoint context:** Visual `e7cc4dc` · Docs framework `c3b0a4f`+ · Sprint 01 state close `997bfeb` · Reference library `a54d7d5`+
 
 ## How agents use this library
 
@@ -30,6 +30,11 @@ Each folder’s `README.md` lists pointers; `.gitkeep` keeps empty dirs tracked.
 | `INTELLECTUAL_FOUNDATIONS.md` | approved catalog | First Principles, rooms, types, epistemic modes, editorial maps |
 | `EXPERIENCE_PRINCIPLES.md` | approved catalog | Design laws, modes, protected journeys, recognition grammar |
 | `REFERENCE_INDEX.md` | this file | Master inventory + missing materials |
+| `SPRINT_02_BACKLOG.md` | planning | Prioritized next autonomous sprint |
+| `sprint-01/SPRINT_01_CONSOLIDATED.md` | verified catalog | Sprint 01 outcomes + open decisions |
+| `writing/SUBSTACK_ESSAY_INDEX.md` | verified catalog | Published Substack titles/links/Threads |
+| `writing/VOICE_AND_TONE.md` | approved + inferred (awaiting approval) | Voice/tone for agents |
+| `visual/accepted/SCREENSHOTS.md` | approved captures | Desktop/mobile room screenshots |
 
 ---
 
@@ -113,15 +118,18 @@ See also: `writing/README.md`.
 
 Documented gaps — **do not invent** fillers:
 
-1. **Curated human-approved screenshots** of Phase 2.3 Atlas (desktop + mobile) checked into `visual/accepted/` — not present; live app + `living-field` artwork stand in.  
+1. ~~Curated screenshots of accepted rooms~~ — **filled** `visual/accepted/screenshots/` + `SCREENSHOTS.md` (2026-12-07).  
 2. **Custom dimensional Atlas artwork** — folders empty; blocks ROADMAP M1/M2.  
 3. **Published cross-room type scale / spacing bible** beyond CSS — noted Unresolved in DESIGN_SYSTEM.  
 4. **Long-term Cinzel role decision** — Unresolved.  
 5. **In-repo archive of rejected Phase 2.4 visuals** — only off-repo backup; optional to import excerpts into `visual/rejected/` if Chelsea wants them tracked.  
-6. **Homepage Constellation design-reference pack** separate from nocturnal prototype — not found as a dedicated reference set.  
-7. **Merged copies** of Sprint 01 proposal/review docs on this branch — still on workstream branches until merge (M8).  
+6. **Homepage nocturnal vs production Constellation** — nocturnal remains exploratory; production homepage screenshots now cataloged.  
+7. ~~Sprint 01 proposal/review on this branch~~ — **filled** under `sprint-01/` (copies + consolidation). Mechanical code merges still pending M8.  
 8. **External moodboards / Figma / design-reference links** — none cataloged in-repo.  
-9. **Stale corpus counts in older canon prose** — known drift; mechanical refresh awaits O7.
+9. **Stale corpus counts in older canon prose** — known drift; mechanical refresh awaits O7.  
+10. **Voice I1–I6 ratification** — draft present; awaiting Chelsea.  
+11. **Chelsea-selected exemplar essay paragraphs** for voice samples — not yet chosen.  
+12. **Registry sync for 5 live archive posts** not in `substack-posts.json` (see essay index Cross-check) — operational gap for Sprint 02 P0.
 
 ---
 
