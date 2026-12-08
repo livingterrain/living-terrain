@@ -13,8 +13,8 @@
 | Slice rollback | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` (pushed) |
 | 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth. Rollback for 08.2 |
 | 08.2 | Body studies for the Sun, Moon, Jupiter, and Saturn; redrawn earthly plates; research leads visible before Evidence and reasoning. Other bodies stay selectable without a study. Report `docs/references/sprint-08/SPRINT_08_2.md` |
-| Preview | https://living-terrain-813dmzbt9-living-terrain.vercel.app/observatory/celestial-terrain |
-| Vercel | `dpl_5uae4XoBRMxxysdr4cBPa5nE1yZs` · Preview · Ready. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Previous preview `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6`. Not aliased to production. |
+| Preview | https://living-terrain-emurv168z-living-terrain.vercel.app/observatory/celestial-terrain |
+| Vercel | `dpl_7RBRxXiyURFEP2WsoBk3bJdZbsjb` · Preview · Ready · commit `ffc2d42`, tag `checkpoint/sprint-08.2-celestial-studies`. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Not aliased to production. |
 | Not shown | Observed Life. Visual Maps stay retired. |
 | Not done | Creative review, merge to `main`, production |
 | Report | `docs/references/sprint-08/SPRINT_08_2.md` |

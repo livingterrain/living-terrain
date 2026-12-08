@@ -4,8 +4,8 @@
 **Continues from:** `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument`  
 **Earlier rollback:** `5131f96` · tag `checkpoint/sprint-08-celestial-terrain`  
 **Date:** 2026-12-08  
-**Preview:** https://living-terrain-813dmzbt9-living-terrain.vercel.app/observatory/celestial-terrain  
-**Deployment:** `dpl_5uae4XoBRMxxysdr4cBPa5nE1yZs` · Preview · Ready  
+**Preview:** https://living-terrain-emurv168z-living-terrain.vercel.app/observatory/celestial-terrain  
+**Deployment:** `dpl_7RBRxXiyURFEP2WsoBk3bJdZbsjb` · Preview · Ready · commit `ffc2d42`  
 **Branch alias:** https://living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app/observatory/celestial-terrain  
 **Pushed on the feature branch. Not merged. Not on chelseathacker.com.**
 
