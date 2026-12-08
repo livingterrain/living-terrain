@@ -111,6 +111,10 @@ The Observatory entrance artwork and introductory sentence stay. The room presen
 **Source:** Human instruction (2026-12-08), Sprint 07.3.  
 The Text’s study image is an atmospheric illustration with a blank page, shared as a crop on the Observatory instrument plate. Field-note provenance strings stay internal; visitors see a verified date and “Chelsea M. Thacker” when the record supports them. Forming investigations were reviewed and left unchanged. “Evidence and reasoning” replaces the visitor label “Why this?” without removing the underlying claims. A future cross-passage word study must distinguish lexical roots, semantic similarity, historical association, interpretive relationship, and exploratory Atlas connection. That graph is not built. Celestial Terrain and Living Body stay separate.
 
+### A31 — Sprint 08 Celestial Terrain vertical slice
+**Source:** Human instruction (2026-12-08), Sprint 08.  
+Instrument 02 lives in the Observatory at `/observatory/celestial-terrain`. The opening copy is the supplied entrance. Calculations use Astronomy Engine at local noon for an explicitly labeled example location (Greenwich or Sydney), never an inferred visitor position. One phenomenon, light and darkness, carries classified evidence. The Observed Life layer has a record type and is not shown. Visual Maps stay retired. The Atlas is not redesigned. The slice is local and awaits creative review.
+
 ### A30 — Sprint 07 release: withhold unsubstantiated forming investigations
 **Source:** Human instruction (2026-12-08), creative review of Sprint 07.3 approved.  
 The four forming investigations stay in `GROWING_IDEAS` with their maturity, wording, and slugs. `discovery: "internal"` withholds them from the Observatory, the growing pages, search, the sitemap, and crawler focus. They are not marked dissolved. The “Investigations still forming” section is omitted while none are public. The approved Under Study questions, Text folio, Field Journal, Threads, and archived investigations stay.
@@ -143,8 +147,8 @@ Requires approval; publication ≠ canonical Atlas relation. Sprint 01 count: 61
 Computed depth-for-reports and visitor-visible inspect whispers — not recommended to start now; require separate approval.
 
 ### D5 — Build The Celestial Terrain
-**Source:** A27 (2026-12-07).  
-Next creative priority. Do not build until a later approved sprint. Connections, when built, are to Time / emergence and Meaning / orientation — not new Territories.
+**Source:** A27 (2026-12-07). Updated 2026-12-08, Sprint 08.  
+A vertical slice is built locally on `feature/celestial-terrain-sprint08` and is waiting on creative review before it is extended. Connections stay with Time / emergence and Meaning / orientation. No new territory. Not pushed.
 
 ---
 

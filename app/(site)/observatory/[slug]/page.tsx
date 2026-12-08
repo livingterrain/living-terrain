@@ -22,6 +22,7 @@ const RESERVED = new Set([
   "threads",
   "q",
   "the-text",
+  "celestial-terrain",
 ]);
 
 export function generateStaticParams() {

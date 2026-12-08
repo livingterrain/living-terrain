@@ -1,0 +1,162 @@
+import type { EvidenceClaim, EvidenceKind } from "./evidence";
+import { formatHours, tropicalSector, type SkyMoment } from "./sky";
+
+export const LIGHT_AND_DARKNESS = {
+  id: "light-and-darkness",
+  title: "Light and darkness",
+  question: "What follows when the length of the day changes, and what does not?",
+} as const;
+
+const STATIC_CLAIMS: EvidenceClaim[] = [
+  {
+    id: "photoperiod",
+    kind: "established-mechanism",
+    title: "Photoperiod in plants",
+    statement:
+      "Many plants use the relative length of day and night as a cue for flowering. Garner and Allard showed this experimentally in particular species, including Maryland Mammoth tobacco. The mechanism belongs to those organisms. A selected date does not describe a person’s body.",
+    sources: [
+      {
+        id: "garner-allard-1920",
+        label: "Garner and Allard, 1920",
+        detail:
+          "W. W. Garner and H. A. Allard, “Effect of the relative length of day and night and other factors of the environment on growth and reproduction in plants,” Journal of Agricultural Research 18 (1920): 553–606.",
+      },
+    ],
+  },
+  {
+    id: "circadian",
+    kind: "established-mechanism",
+    title: "Circadian timekeeping",
+    statement:
+      "A molecular clock in many organisms, including humans, keeps roughly twenty-four-hour time and is shifted by light. That mechanism was identified in fruit flies and later recognized in other animals. Its existence does not report anyone’s mood, hormones, or health on a chosen date.",
+    sources: [
+      {
+        id: "nobel-2017",
+        label: "Nobel Prize, 2017",
+        detail:
+          "The 2017 Nobel Prize in Physiology or Medicine was awarded to Jeffrey C. Hall, Michael Rosbash, and Michael W. Young for discoveries of molecular mechanisms controlling the circadian rhythm.",
+        href: "https://www.nobelprize.org/prizes/medicine/2017/summary/",
+      },
+    ],
+  },
+  {
+    id: "seasonal-mammals",
+    kind: "established-mechanism",
+    title: "Seasonal timing in some mammals",
+    statement:
+      "In a number of temperate mammals, day length times seasonal reproduction through the photoperiodic system. The evidence is about those species. It is not a reading of an individual human life from the sky.",
+    sources: [
+      {
+        id: "goldman-2001",
+        label: "Goldman, 2001",
+        detail:
+          "B. D. Goldman, “Mammalian photoperiodic system: formal properties and neuroendocrine mechanisms of photoperiodic time measurement,” Journal of Biological Rhythms 16, no. 4 (2001): 283–301.",
+      },
+    ],
+  },
+  {
+    id: "dormancy",
+    kind: "established-mechanism",
+    title: "Dormancy and return",
+    statement:
+      "Perennial plants in seasonal climates use environmental cues, including day length and temperature, in dormancy and its release. An astronomical season and the weather at a place are different conditions. This instrument calculates the first and does not report the second.",
+    sources: [
+      {
+        id: "rohde-2007",
+        label: "Rohde and Bhalerao, 2007",
+        detail:
+          "A. Rohde and R. P. Bhalerao, “Plant dormancy in the perennial context,” Trends in Plant Science 12, no. 5 (2007): 217–223.",
+      },
+    ],
+  },
+  {
+    id: "genesis-light",
+    kind: "historical",
+    title: "Light and darkness in Genesis 1",
+    statement:
+      "Genesis 1:1–5, in the passage already studied in The Text, speaks of light divided from darkness. That is an attributed reading of a text. It is not a measurement of the Sun, and it is not a biological mechanism.",
+    sources: [
+      {
+        id: "the-text-genesis",
+        label: "The Text · Genesis 1:1–5",
+        detail: "Hebrew Westminster Leningrad Codex, with the instrument’s existing citations.",
+        href: "/observatory/the-text/genesis-1-1-5",
+      },
+    ],
+  },
+  {
+    id: "tropical-convention",
+    kind: "symbolic",
+    title: "A tropical coordinate convention",
+    statement:
+      "Counting twelve sectors of 30° from the March equinox is the tropical zodiac: a coordinate convention used by a long interpretive tradition. Ptolemy’s Tetrabiblos is one historical work in that tradition. The sector named for the Sun on this date is that convention applied to the calculated longitude. It is not a demonstrated cause of character, health, or events.",
+    sources: [
+      {
+        id: "ptolemy",
+        label: "Ptolemy, Tetrabiblos",
+        detail:
+          "Claudius Ptolemy, Tetrabiblos, 2nd century. Attributed historical cosmology and interpretation, distinct from the measured ecliptic longitude.",
+      },
+    ],
+  },
+  {
+    id: "return-question",
+    kind: "exploratory-question",
+    title: "What returns, and what does not",
+    statement:
+      "What in a living system changes when a similar day length comes again next year, and what does not return? The question is open here. No answer is supplied.",
+    sources: [],
+  },
+];
+
+export function daylightClaim(sky: SkyMoment, locationName: string): EvidenceClaim {
+  const duration =
+    sky.daylight.hours === null
+      ? sky.daylight.note
+      : `At ${locationName}, the calculated daylight on ${sky.civilDate} is ${formatHours(sky.daylight.hours)}. ${sky.daylight.note}`;
+  return {
+    id: "daylight",
+    kind: "calculated",
+    title: "Daylight at the example location",
+    statement: duration,
+    sources: [
+      {
+        id: "astronomy-engine",
+        label: "Astronomy Engine 2.1",
+        detail:
+          "Don Cross, Astronomy Engine (MIT). Rise and set from SearchRiseSet for the Sun. Positions use the library’s documented ephemeris. UT1 is approximated as UTC.",
+        href: "https://github.com/cosinekitty/astronomy",
+      },
+    ],
+  };
+}
+
+export function tropicalClaim(sky: SkyMoment): EvidenceClaim {
+  const sector = tropicalSector(sky.sunLongitude);
+  return {
+    id: "sun-sector",
+    kind: "symbolic",
+    title: "Tropical sector of the Sun",
+    statement: `The Sun’s calculated ecliptic longitude on this date falls in the tropical sector called ${sector}. The name is a coordinate label counted from the March equinox. It is not the boundary of a star constellation, and it is not a personal prediction.`,
+    sources: STATIC_CLAIMS.find((claim) => claim.id === "tropical-convention")!.sources,
+  };
+}
+
+export function lightClaims(sky: SkyMoment, locationName: string): EvidenceClaim[] {
+  return [daylightClaim(sky, locationName), ...STATIC_CLAIMS, tropicalClaim(sky)];
+}
+
+export function claimsForLayer(
+  layer: "measured" | "living" | "interpreted",
+  sky: SkyMoment,
+  locationName: string,
+): EvidenceClaim[] {
+  const claims = lightClaims(sky, locationName);
+  const kinds: Record<typeof layer, EvidenceKind[]> = {
+    measured: ["calculated"],
+    living: ["established-mechanism", "emerging-research", "exploratory-question"],
+    interpreted: ["historical", "symbolic"],
+  };
+  return claims.filter((claim) => kinds[layer].includes(claim.kind));
+}
+

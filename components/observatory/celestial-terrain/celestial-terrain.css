@@ -1,0 +1,269 @@
+.sanctuary-instrument[data-room="observatory-celestial"] .obs-bench {
+  background:
+    linear-gradient(180deg, #15261e 0%, #15261e 12%, #152033 48%, #10182b 100%);
+  color: var(--sanctuary-cream);
+  font-family: var(--sanctuary-reading);
+}
+
+.celestial-entrance {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.celestial-entrance__copy .obs-instrument__back,
+.celestial-entrance__copy .obs-instrument__kicker,
+.celestial-entrance__copy .obs-instrument__title,
+.celestial-entrance__copy .obs-instrument__question,
+.celestial-entrance__copy .obs-instrument__intro,
+.celestial-entrance__copy .obs-instrument__closing {
+  color: var(--sanctuary-cream);
+}
+
+.celestial-entrance__copy .obs-instrument__title {
+  font-family: var(--sanctuary-display);
+}
+
+.celestial-entrance__copy .obs-instrument__kicker,
+.celestial-kicker {
+  font-family: var(--sanctuary-label);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  color: var(--sanctuary-gold-soft);
+}
+
+.celestial-entrance__copy .obs-instrument__question,
+.celestial-entrance__copy .obs-instrument__closing {
+  font-style: italic;
+}
+
+.celestial-entrance__plate {
+  position: relative;
+  min-height: 16rem;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 70%, var(--sanctuary-cream));
+}
+
+.celestial-entrance__plate img {
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.celestial-moment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: end;
+  margin: 0 0 1rem;
+}
+
+.celestial-moment label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: var(--sanctuary-label);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.celestial-moment input,
+.celestial-moment select {
+  min-height: 2.75rem;
+  padding: 0.35rem 0.6rem;
+  font-family: var(--sanctuary-reading);
+  font-size: 1rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #1c241e;
+  background: var(--sanctuary-parchment);
+  border: 1px solid var(--sanctuary-gold);
+}
+
+.celestial-moment button,
+.celestial-tabs button,
+.celestial-evidence summary,
+.celestial-plate__mark,
+.celestial-list button {
+  min-height: 2.75rem;
+  font-family: var(--sanctuary-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.celestial-moment button {
+  padding: 0.4rem 0.8rem;
+  color: var(--sanctuary-cream);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 75%, var(--sanctuary-cream));
+}
+
+.celestial-moment button:focus-visible,
+.celestial-tabs button:focus-visible,
+.celestial-plate__mark:focus-visible,
+.celestial-list button:focus-visible,
+.celestial-evidence summary:focus-visible {
+  outline: 2px solid var(--sanctuary-gold);
+  outline-offset: 2px;
+}
+
+.celestial-conventions {
+  margin: 0 0 1.25rem;
+  color: color-mix(in srgb, var(--sanctuary-cream) 88%, white);
+}
+
+.celestial-conventions p {
+  margin: 0.25rem 0;
+}
+
+.celestial-study {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.celestial-plate {
+  position: relative;
+  width: min(100%, 28rem);
+  margin: 0 auto;
+  aspect-ratio: 1;
+}
+
+.celestial-plate svg {
+  width: 100%;
+  height: 100%;
+}
+
+.celestial-plate__mark {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  color: #1c241e;
+  background: var(--sanctuary-parchment);
+  border: 1px solid var(--sanctuary-gold);
+  border-radius: 999px;
+}
+
+.celestial-plate__mark[aria-pressed="true"] {
+  background: var(--sanctuary-gold);
+}
+
+.celestial-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.celestial-list button {
+  padding: 0.35rem 0.7rem;
+  color: var(--sanctuary-cream);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 65%, transparent);
+}
+
+.celestial-list button[aria-pressed="true"] {
+  color: #1c241e;
+  background: var(--sanctuary-parchment);
+}
+
+.celestial-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.celestial-tabs button {
+  padding: 0.4rem 0.7rem;
+  color: var(--sanctuary-cream);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 55%, transparent);
+}
+
+.celestial-tabs button[aria-selected="true"] {
+  color: #1c241e;
+  background: var(--sanctuary-parchment);
+}
+
+.celestial-reading h2,
+.celestial-reading h3 {
+  font-family: var(--sanctuary-display);
+  font-weight: 500;
+}
+
+.celestial-reading p,
+.celestial-object p {
+  line-height: 1.55;
+}
+
+.celestial-object {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid color-mix(in srgb, var(--sanctuary-gold) 45%, transparent);
+}
+
+.celestial-evidence {
+  margin: 0.75rem 0 1rem;
+}
+
+.celestial-evidence summary {
+  display: list-item;
+  color: var(--sanctuary-cream);
+  border-bottom: 1px solid var(--sanctuary-gold);
+  cursor: pointer;
+}
+
+.celestial-evidence summary::-webkit-details-marker {
+  color: var(--sanctuary-gold);
+}
+
+.celestial-evidence__body {
+  margin-top: 0.5rem;
+  color: color-mix(in srgb, var(--sanctuary-cream) 92%, white);
+}
+
+.celestial-relations {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+.celestial-relations a,
+.celestial-evidence a {
+  color: var(--sanctuary-cream);
+}
+
+.celestial-method {
+  margin-top: 1.5rem;
+}
+
+.celestial-method summary {
+  font-family: var(--sanctuary-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+  cursor: pointer;
+}
+
+@media (min-width: 900px) {
+  .celestial-entrance {
+    grid-template-columns: minmax(0, 1.1fr) minmax(16rem, 0.9fr);
+    align-items: stretch;
+  }
+
+  .celestial-entrance__plate {
+    min-height: 100%;
+  }
+
+  .celestial-study {
+    grid-template-columns: minmax(16rem, 28rem) minmax(0, 1fr);
+    align-items: start;
+  }
+}

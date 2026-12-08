@@ -76,11 +76,12 @@ async function run(engine, browserType, ctx, prefix) {
     assert.doesNotMatch(text, /The Architecture of Trust|What Systems Preserve|The Grammar of Silence|Constraint as Companion/);
     assert.match(text, /Under study/i);
     assert.match(text, /Field journal/i);
-    assert.equal(await page.locator(".obs-instrument-plate img").count(), 1);
+    assert.equal(await page.locator(".obs-instrument-plate img").count(), 2);
+    assert.equal(await page.getByRole("link", { name: /The Celestial Terrain/i }).count(), 1);
     assert.equal(await page.locator("details.obs-archive").getAttribute("open"), null);
     await noOverflow(page);
     await shot(page, `${prefix}-obs`);
-    await page.locator(".obs-instrument-plate").scrollIntoViewIfNeeded();
+    await page.locator("a.obs-instrument-plate[href='/observatory/the-text']").scrollIntoViewIfNeeded();
     await page.locator("#obs-field").scrollIntoViewIfNeeded();
     await shot(page, `${prefix}-journal`);
     const sitemap = await (await page.request.get(`${BASE}/sitemap.xml`)).text();

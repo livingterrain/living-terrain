@@ -1,7 +1,19 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 07 production deploy)  
+**Last updated:** 2026-12-08 (Sprint 08 Celestial Terrain slice — local, not pushed)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 08 — The Celestial Terrain (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/celestial-terrain-sprint08` from `b8d6f7b` |
+| Route | `/observatory/celestial-terrain` · Instrument 02 |
+| Slice | Twilight entrance, date and example-location navigation, Astronomy Engine sky, ecliptic plate, light-and-darkness investigation |
+| Not shown | Observed Life (no approved notes). Visual Maps stay retired. |
+| QA | Local production build and browser pass recorded in the sprint report |
+| Not done | Creative review, further phenomena, push, deploy, Sprint extension |
+| Report | `docs/references/sprint-08/SPRINT_08_REPORT.md` |
 
 ### Sprint 07 release (shipped 2026-12-08)
 

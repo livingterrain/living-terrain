@@ -15,6 +15,7 @@ import {
   getPublicGrowingIdeas,
   growingMaturityLabel,
 } from "@/lib/observatory/growing-ideas-data";
+import { INSTRUMENT_02 } from "@/lib/observatory/celestial-terrain";
 import { INSTRUMENT_01, getPassageSummaries } from "@/lib/observatory/the-text";
 import { getThreadDefinition, threadHref } from "@/lib/threads";
 
@@ -77,6 +78,24 @@ export function ObservatoryStudio() {
                 <p className="obs-instrument-plate__enter">
                   Enter the manuscript room
                 </p>
+              </span>
+            </Link>
+          </li>
+          <li>
+            <Link href={INSTRUMENT_02.route} className="obs-instrument-plate">
+              <span className="obs-instrument-plate__figure">
+                <Image
+                  src="/images/sanctuary/sanctuary-celestial-twilight.jpg"
+                  alt=""
+                  fill
+                  sizes="(min-width: 720px) 14rem, 100vw"
+                />
+              </span>
+              <span className="obs-instrument-plate__copy">
+                <p className="obs-instrument-plate__meta">Instrument {INSTRUMENT_02.number}</p>
+                <h3>{INSTRUMENT_02.name}</h3>
+                <p className="obs-instrument-plate__question">{INSTRUMENT_02.question}</p>
+                <p className="obs-instrument-plate__enter">{INSTRUMENT_02.enter}</p>
               </span>
             </Link>
           </li>

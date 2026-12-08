@@ -171,6 +171,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
+### M18 — Sprint 08 Celestial Terrain vertical slice · **Ready for review** (local, not pushed)
+
+**Evidence:** `docs/references/sprint-08/SPRINT_08_REPORT.md` on `feature/celestial-terrain-sprint08`.  
+**Includes:** Instrument 02, calculated sky, light-and-darkness investigation, Observatory folio.  
+**Not included:** Push, deploy, further phenomena, Observed Life entries, Visual Maps restore, Atlas redesign.
+
+---
+
 ## Recommended sequence
 
 1. Keep Phase 2.3 landscape as the live Atlas entrance.  

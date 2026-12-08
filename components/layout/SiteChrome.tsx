@@ -25,6 +25,7 @@ const SANCTUARY_READING_PREFIXES = [
   "/observatory/growing",
   "/observatory/observations",
   "/observatory/the-text",
+  "/observatory/celestial-terrain",
   "/evolutionary-spiral",
   "/search",
   "/themes",

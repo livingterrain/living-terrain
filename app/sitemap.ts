@@ -42,6 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/evolutionary-spiral", { changeFrequency: "monthly", priority: 0.7 }),
     entry("/observatory", { changeFrequency: "weekly", priority: 0.9 }),
     entry("/observatory/the-text", { changeFrequency: "weekly", priority: 0.85 }),
+    entry("/observatory/celestial-terrain", { changeFrequency: "weekly", priority: 0.85 }),
     entry("/inquiry", { changeFrequency: "weekly", priority: 0.85 }),
     entry("/books", { changeFrequency: "weekly", priority: 0.8 }),
     entry("/essays", { changeFrequency: "weekly", priority: 0.85 }),
