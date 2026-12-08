@@ -155,6 +155,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
+### M16 — Sprint 07.2 Living Observatory · **Done** (local feature branch, not pushed)
+
+**Evidence:** `docs/references/sprint-07/SPRINT_07_2.md`. Continues from checkpoint `e9468e9`.  
+**Includes:** Compact Observatory studio; Text passage library; layered manuscript study.  
+**Not included:** Atlas, homepage, Shelves, or Writing redesign; Celestial Terrain; push/deploy.
+
+---
+
 ## Recommended sequence
 
 1. Keep Phase 2.3 landscape as the live Atlas entrance.  

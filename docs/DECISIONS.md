@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 07.1 editorial implementation)  
+**Last updated:** 2026-12-08 (Sprint 07.2 living Observatory)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -102,6 +102,10 @@ Question: “What lies beneath the words we inherit?” Introductory paragraphs 
 ### A27 — The Celestial Terrain is the next creative priority, not built
 **Source:** Human instruction (2026-12-07), Sprint 07.1.  
 Record only. House it in the Observatory when it is built, with meaningful connections to the existing root territories Time / emergence (`r5-time-emergence`) and Meaning / orientation (`r4-meaning-orientation`). Proposed central question: “How do we inhabit the cycles of the world around us?” Visual Maps stay retired. Living Body stays checkpointed at `7e72948`. No route, plate, or journey was added in this sprint.
+
+### A28 — Sprint 07.2 Observatory studio and Text study room
+**Source:** Human instruction (2026-12-08), Sprint 07.2.  
+The Observatory entrance artwork and introductory sentence stay. The room presents current inquiries, instruments, forming investigations, field notes, and threads without a second navigation list. The Text keeps its question, introduction, passages, original-language data, citations, and method, and presents them as a parchment manuscript beside study layers. An author-inquiry layer is reserved in the study type and is not rendered. Celestial Terrain is not built. Atlas, homepage, Shelves, and Writing are not redesigned.
 
 ---
 

@@ -49,8 +49,8 @@ export default async function PassagePage({ params }: Props) {
             englishLabel: passage.englishPrimary.label,
           }}
         />
-        <section className="obs-bench pb-28 pt-10 sm:pb-36 sm:pt-14">
-          <Container className="max-w-[46rem]">
+        <section className="obs-bench obs-bench--instrument">
+          <Container className="max-w-[76rem]">
             <PassageExperience passage={passage} />
           </Container>
         </section>

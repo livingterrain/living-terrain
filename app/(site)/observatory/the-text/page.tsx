@@ -17,8 +17,8 @@ export default function TheTextPage() {
   return (
     <Room kind="observatory">
       <InstrumentListen />
-      <section className="obs-bench pb-28 pt-10 sm:pb-36 sm:pt-14">
-        <Container className="max-w-[46rem]">
+      <section className="obs-bench obs-bench--instrument">
+        <Container className="max-w-[72rem]">
           <TheTextLanding />
         </Container>
       </section>

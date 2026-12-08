@@ -1,7 +1,19 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 07.1 editorial implementation — local)  
+**Last updated:** 2026-12-08 (Sprint 07.2 living Observatory — local)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 07.2 — The Living Observatory (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-terrain-editorial-sprint07` |
+| Checkpoint before this work | `e9468e9` · tag `checkpoint/sprint-07.1-editorial` |
+| Report | `docs/references/sprint-07/SPRINT_07_2.md` |
+| Observatory | Shorter entrance. Studio shows current inquiries, The Text, forming investigations, a field journal, threads, and a collapsed archive. |
+| The Text | Passage library plus a layered manuscript study. Research engine, passages, and approved copy kept. Author-inquiry layer reserved, not shown. |
+| Not done | Celestial Terrain, Living Body, Visual Maps restore, push, deploy |
+| Verification | `tsc`, lint, production build pass. Click-through 8/8 (Chromium 1280×800, WebKit 390×664). Preview http://127.0.0.1:3001 |
 
 ### Sprint 07 — Editorial and Intellectual Cohesion (local, not pushed)
 
