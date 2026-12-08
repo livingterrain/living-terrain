@@ -1,10 +1,12 @@
 # Sprint 08.1 — The Living Celestial Instrument
 
 **Branch:** `feature/celestial-terrain-sprint08`  
-**Checkpoint:** `5131f96` · tag `checkpoint/sprint-08-celestial-terrain`  
+**Checkpoint:** `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument`  
+**Rollback:** `5131f96` · tag `checkpoint/sprint-08-celestial-terrain`  
 **Date:** 2026-12-08  
-**Preview:** http://127.0.0.1:3001/observatory/celestial-terrain  
-**Not pushed. Not merged. Not deployed.**
+**Preview:** https://living-terrain-2ti43xaqc-living-terrain.vercel.app/observatory/celestial-terrain  
+**Deployment:** `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6` · Preview · Ready  
+**Pushed on the feature branch. Not merged. Not on chelseathacker.com.**
 
 The Sprint 08 slice remains at the checkpoint. This pass rebuilds the instrument on top of it.
 
@@ -67,7 +69,7 @@ Further phenomena, azimuth, heliacal risings, and any author notes. Those wait o
 
 ## QA
 
-Verified locally on 2026-12-08. Not pushed.
+Verified locally, then on the public preview, on 2026-12-08. Not merged.
 
 | Check | Result |
 |---|---|

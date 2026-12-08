@@ -1,19 +1,21 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 08.1 living instrument — local, not pushed)  
+**Last updated:** 2026-12-08 (Sprint 08.1 preview deployed — not merged, not production)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
-### Sprint 08 — The Celestial Terrain (local, not pushed)
+### Sprint 08 — The Celestial Terrain (preview deployed, not merged)
 
 | Item | Value |
 |---|---|
 | Branch | `feature/celestial-terrain-sprint08` from `b8d6f7b` |
 | Route | `/observatory/celestial-terrain` · Instrument 02 |
 | Slice | Twilight entrance, date and example-location navigation, Astronomy Engine sky, ecliptic plate, light-and-darkness investigation |
-| Checkpoint | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` |
-| 08.1 | Engraved ecliptic plate, observation location (towns through cities, searched on this site), local time, earthly cycles, sourced interpretive depth |
+| Slice rollback | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` (pushed) |
+| 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth |
+| Preview | https://living-terrain-2ti43xaqc-living-terrain.vercel.app/observatory/celestial-terrain |
+| Vercel | `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6` · Preview · Ready. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Not aliased to production. |
 | Not shown | Observed Life. Visual Maps stay retired. |
-| Not done | Creative review, push, deploy |
+| Not done | Creative review, merge to `main`, production |
 | Report | `docs/references/sprint-08/SPRINT_08_1.md` |
 
 ### Sprint 07 release (shipped 2026-12-08)
