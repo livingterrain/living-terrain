@@ -81,6 +81,25 @@
   width: var(--celestial-bar-width, 100%);
   margin: 0;
   box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.35rem 0.85rem;
+}
+
+.celestial-toolbar__bar.is-stuck .celestial-toolbar__where {
+  flex: 0 1 14rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.celestial-toolbar__bar.is-stuck .celestial-toolbar__row {
+  flex: 1 1 auto;
+  flex-wrap: nowrap;
+  align-items: center;
+  min-width: 0;
+  overflow-x: auto;
 }
 
 .celestial-toolbar__where {
@@ -315,7 +334,7 @@
 .celestial-cycle,
 .celestial-plate,
 .celestial-reading {
-  scroll-margin-top: 12rem;
+  scroll-margin-top: calc(var(--celestial-nav-offset, 3.15rem) + var(--celestial-bar-height, 4.5rem) + 1rem);
 }
 
 .celestial-cycles {

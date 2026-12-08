@@ -226,10 +226,16 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
       const navOffset = nav?.getBoundingClientRect().height ?? 50;
       const bounds = toolbar.getBoundingClientRect();
       const bar = dock.querySelector<HTMLElement>(".celestial-toolbar__bar");
+      const root = document.documentElement;
+      root.style.setProperty("--celestial-nav-offset", `${navOffset}px`);
       dock.style.setProperty("--celestial-nav-offset", `${navOffset}px`);
       dock.style.setProperty("--celestial-bar-left", `${bounds.left}px`);
       dock.style.setProperty("--celestial-bar-width", `${bounds.width}px`);
-      if (bar) dock.style.setProperty("--celestial-bar-height", `${bar.offsetHeight}px`);
+      if (bar) {
+        const height = `${bar.offsetHeight}px`;
+        dock.style.setProperty("--celestial-bar-height", height);
+        root.style.setProperty("--celestial-bar-height", height);
+      }
       const shouldStick = window.innerWidth >= 900 && dock.getBoundingClientRect().top < navOffset;
       setBarStuck((current) => (current === shouldStick ? current : shouldStick));
     };
@@ -247,6 +253,8 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
       observer.disconnect();
       document.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
+      document.documentElement.style.removeProperty("--celestial-nav-offset");
+      document.documentElement.style.removeProperty("--celestial-bar-height");
     };
   }, []);
 

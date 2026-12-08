@@ -21,7 +21,7 @@ Each research entry now leads with the claim. Kind, title, and that lead are vis
 
 The earthly plates are redrawn from the same calculations. Eight schematic lunar discs, with the calculated phase marked, and light drawn growing on the right from new. An annual wheel labels the March equinox, June solstice, September equinox, and December solstice, and places the Sun on that ecliptic. Daylight is a bar within 24 hours when both a sunrise and a sunset exist, with the local clock times. Polar day remains 24 hours and polar night remains 0 hours. A civil day with only one of rise or set still draws no bar. North and South are two wheels of the same solar longitude, named with the opposite astronomical seasons.
 
-On a wide screen the date, local time, place name, and playback stay in a bar under the site navigation while the plate and the studies are in view. On a narrow screen that bar is tall, so it scrolls with the page and does not cover the plates. The research perspectives are a single column of choices. The Sanctuary type and gold rules are the ones already used in this room.
+On a wide screen the date, local time, place name, and playback stay in one row under the site navigation while the plate and the studies are in view. On a narrow screen that row is too tall to keep fixed, so it scrolls with the page and does not cover the plates. The research perspectives are a single column of choices. The Sanctuary type and gold rules are the ones already used in this room.
 
 ## Sources for the four studies
 
@@ -41,7 +41,7 @@ The paraphrases are short. No passage is copied at length. Satellite counts that
 - Mean periods are the fact-sheet means, not the interval from the selected date.
 - The lunar discs are a schematic of illumination, not the Moon’s orientation in the local sky.
 - The observation bar stays on screen only when the window is wide enough for one row. On a phone it scrolls away with the location search.
-- While that bar is fixed, content passing underneath it is covered until the reader scrolls it clear.
+- While that bar is fixed, the instrument passes beneath it. The row is a single line so the plate and the study remain readable below it.
 - Author observations are still not included. Observed Life is still not shown. Visual Maps stay retired.
 
 ## QA
@@ -62,6 +62,7 @@ The added step keeps the Sun’s radius and the measure classification in The Me
 
 Screenshots:
 
+- `docs/references/sprint-08/screenshots/s082-desktop-bar.png`
 - `docs/references/sprint-08/screenshots/s082-desktop-lunar.png`
 - `docs/references/sprint-08/screenshots/s082-desktop-wheel.png`
 - `docs/references/sprint-08/screenshots/s082-desktop-hemispheres.png`
