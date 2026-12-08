@@ -181,7 +181,7 @@ The 72-item `mediumOnlyRepublicationQueue` is an editorial review queue, not a v
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
 
 ### O6 — Push / production promotion
-**Updated 2026-12-07 (Sprint 05.1):** Production `main` @ `d40ce92` on https://chelseathacker.com. Rollback tag: `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Prior: Sprint 04.1 @ `f638d77`; tag `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
+**Updated 2026-12-08 (Sprint 07):** Production `main` @ `671ffaf` on https://chelseathacker.com. Deployment `dpl_BEZaYzXdpem7MuejbC7oeAamsum7`. Rollback tag: `checkpoint/pre-sprint-07-prod` (`c7d9590`), pushed. Prior: Sprint 05.1 @ `d40ce92`; tag `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Sprint 04.1 @ `f638d77`; tag `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
 
 ### O7 — Refresh stale corpus counts in canon prose
 **Source:** Sprint 01 Agent C.  
@@ -201,7 +201,7 @@ Approve, revise, or reject inferred items before agents treat them as normative.
 
 ### O11 — Living Sanctuary production adoption
 **Source:** Chelsea-approved references + Sprint 02–05.1.  
-**Updated (2026-12-07 Sprint 05.1 deploy):** Sanctuary (through Sprint 05.1) is live on production `main` @ `d40ce92`. Rollback: `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Phase 2.3 remains recoverable via older tags/branches.  
+**Updated (2026-12-08 Sprint 07 deploy):** Sanctuary through Sprint 07 is live on production `main` @ `671ffaf`. Rollback: `checkpoint/pre-sprint-07-prod` (`c7d9590`). Prior production: Sprint 05.1 @ `d40ce92`, rollback `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Phase 2.3 remains recoverable via older tags/branches.  
 Still open: whether to retire alternate experimental presentations/branches; territory plate acceptance (O14).
 
 ### O12 — Further Sanctuary chrome (residual rooms)

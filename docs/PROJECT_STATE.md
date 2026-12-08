@@ -1,17 +1,21 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 07 release preparation — local, not pushed)  
+**Last updated:** 2026-12-08 (Sprint 07 production deploy)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
-### Sprint 07 release preparation (local, not pushed)
+### Sprint 07 release (shipped 2026-12-08)
 
 | Item | Value |
 |---|---|
-| Branch | `feature/living-terrain-editorial-sprint07` fast-forwarded onto local `main`; `origin/main` unchanged |
-| Rollback | tag `checkpoint/pre-sprint-07-prod` on production `main` before the merge |
+| Release commit | `671ffaf` on `main` — Prepare Sprint 07 for release |
+| Live URL | https://chelseathacker.com |
+| Vercel deployment | `dpl_BEZaYzXdpem7MuejbC7oeAamsum7` · `living-terrain-fcw6inord-living-terrain.vercel.app` (Ready; aliased to production) |
+| Rollback | tag `checkpoint/pre-sprint-07-prod` → `c7d9590` (pushed to origin) |
+| Prior rollback | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72` |
 | Forming investigations | Four records kept internally. Hidden from Observatory, growing routes, search, and the sitemap. Not dissolved. |
 | The Text | “Read from here” and “Evidence and reasoning” use stronger contrast and larger controls. |
-| Not done | Push, deploy, Sprint 08 |
+| Prod QA | Home, Observatory, The Text, four passages, Atlas, Evolutionary Spiral, Shelves, Writing, and Search verified. Growing routes 404. Visual Maps 307 → `/inquiry`. |
+| Not done | Sprint 08 |
 
 ### Sprint 07.3 — The Scholarly Sanctuary (local, not pushed)
 
@@ -61,16 +65,16 @@
 | Not done | Push, deploy, instrument build, external republication |
 | Verification | `tsc`, lint, production build pass. Click-through 10/10 (Chromium 1280×800, WebKit 390×664). Preview http://127.0.0.1:3001 |
 
-### Production (Verified 2026-12-07)
+### Production (Verified 2026-12-08)
 
 | Item | Value |
 |---|---|
 | Live URL | https://chelseathacker.com |
-| Deployed commit | `d40ce92` on `main` (Sprint 05.1); docs tip `c7d9590` |
-| Vercel deployment | `living-terrain-jjocj3p7q-living-terrain.vercel.app` (Ready; aliased to production) |
-| Rollback tag | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72` |
-| Prior rollback | `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
-| Prod QA | 11/11 PASS (nav, search, Atlas, journey, Spiral, The Text, About, books, essays; Visual Maps → `/inquiry`) |
+| Deployed commit | `671ffaf` on `main` (Sprint 07). Build log: `Cloning github.com/livingterrain/living-terrain (Branch: main, Commit: 671ffaf)`. |
+| Vercel deployment | `dpl_BEZaYzXdpem7MuejbC7oeAamsum7` · `living-terrain-fcw6inord-living-terrain.vercel.app` (Ready; aliased to https://chelseathacker.com) |
+| Rollback tag | `checkpoint/pre-sprint-07-prod` → `c7d9590` |
+| Prior rollback | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72`; `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
+| Prod QA | Desktop Chromium and mobile WebKit: Home, Observatory (four Under Study questions, Text folio, Field Journal, Threads, six archived investigations), The Text and four passages, Atlas, Evolutionary Spiral, Shelves, Writing, Search. Growing index and four slugs return empty 404s. Sitemap omits them. `robots.txt` disallows `/observatory/growing`. Visual Maps `/visual-maps` and nested plates 307 → `/inquiry`. |
 | Aliases | Unchanged (`substack-aliases.json` not modified) |
 
 ### Sprint 05.1 (shipped to production)

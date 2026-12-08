@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-07 (Sprint 05.1 production)  
-**Production:** `main` @ Sprint 05.1 (`d40ce92`); rollback `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`).  
-**Report:** `docs/references/sprint-05.1/SPRINT_05_1_REPORT.md`.
+**Last updated:** 2026-12-08 (Sprint 07 production)  
+**Production:** `main` @ Sprint 07 (`671ffaf`); rollback `checkpoint/pre-sprint-07-prod` (`c7d9590`).  
+**Report:** `docs/references/sprint-07/SPRINT_07_3.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -147,27 +147,27 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M15 — Sprint 07.1 Editorial implementation · **Done** (local feature branch, not pushed)
+### M15 — Sprint 07.1 Editorial implementation · **Done** (production `671ffaf`)
 
 **Evidence:** `docs/references/sprint-07/SPRINT_07_1.md`. Continues `feature/living-terrain-editorial-sprint07` from `8a0ff9e`.  
 **Includes:** Approved homepage rotation, Observatory archive and organization, Substack-primary CTAs for e66 and e92, The Text copy, Celestial Terrain recorded as next priority (not built).  
-**Not included:** push/deploy; aliases; external republication; Celestial Terrain or Living Body build. Visual Maps stay retired.
+**Not included:** aliases; external republication; Celestial Terrain or Living Body build. Visual Maps stay retired.
 
 ---
 
-### M16 — Sprint 07.2 Living Observatory · **Done** (local feature branch, not pushed)
+### M16 — Sprint 07.2 Living Observatory · **Done** (production `671ffaf`)
 
 **Evidence:** `docs/references/sprint-07/SPRINT_07_2.md`. Continues from checkpoint `e9468e9`.  
 **Includes:** Compact Observatory studio; Text passage library; layered manuscript study.  
-**Not included:** Atlas, homepage, Shelves, or Writing redesign; Celestial Terrain; push/deploy.
+**Not included:** Atlas, homepage, Shelves, or Writing redesign; Celestial Terrain.
 
 ---
 
-### M17 — Sprint 07.3 Scholarly Sanctuary · **Done** (local feature branch, not pushed)
+### M17 — Sprint 07.3 Scholarly Sanctuary · **Done** (production `671ffaf`)
 
 **Evidence:** `docs/references/sprint-07/SPRINT_07_3.md`. Continues from checkpoint `969a403`.  
 **Includes:** Instrument folio, journal credit, Text study image, passage catalogue, manuscript reading refinements.  
-**Not included:** Forming-investigation status changes; concept graph; Celestial Terrain; push/deploy.
+**Not included:** Forming-investigation status changes; concept graph; Celestial Terrain. The four forming records stay internal (A30) and are withheld from public discovery.
 
 ---
 

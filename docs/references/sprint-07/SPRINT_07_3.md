@@ -1,12 +1,12 @@
 # Sprint 07.3 — The Scholarly Sanctuary
 
-**Release note (2026-12-08):** Creative review approved. The four forming investigations are withheld from public discovery (`discovery: "internal"`) without deleting their records or marking them dissolved. “Read from here” and “Evidence and reasoning” use clearer contrast. Production `main` is checkpointed at `checkpoint/pre-sprint-07-prod` before the local release merge. Not pushed. Not deployed.
+**Release note (2026-12-08):** Creative review approved and shipped. Release commit `671ffaf` is live at https://chelseathacker.com (Vercel `dpl_BEZaYzXdpem7MuejbC7oeAamsum7`). Rollback tag `checkpoint/pre-sprint-07-prod` points at `c7d9590` and is on origin. The four forming investigations stay withheld from public discovery (`discovery: "internal"`) without deleting their records or marking them dissolved. “Read from here” and “Evidence and reasoning” use clearer contrast.
 
 **Date:** 2026-12-08  
 **Branch:** `feature/living-terrain-editorial-sprint07`  
 **Checkpoint before this work:** `969a403` (`checkpoint/sprint-07.2-observatory`)  
 **Preview:** http://127.0.0.1:3001  
-**Not pushed. Not deployed.**
+**Shipped:** 2026-12-08 to https://chelseathacker.com at `671ffaf`.
 
 Sprint 07.2’s studio and study layers stay. This pass deepens their character. Atlas, the homepage, The Shelves, and Writing were not redesigned. The Celestial Terrain was not built. Living Body stays at `checkpoint/living-body-sprint06.1-7e72948`. Visual Maps stay retired.
 
@@ -86,8 +86,8 @@ The click-through checks the instrument plate, journal credit, catalogue filters
 
 ## Remaining limitations
 
-- The four forming investigations are waiting on Chelsea’s disposition. Their statuses were not changed.
+- The four forming investigations keep their maturity and wording. Release decision A30 withholds them from public discovery; they are not dissolved.
 - The study image is an illustration. A book in the scene may carry unreadable tooling; it is not a cited manuscript. Chelsea can replace the file.
 - Cross-passage concept exploration is documented only.
 - Author inquiry is reserved and hidden.
-- Sprint 07.3 is uncommitted, waiting on creative review before any commit, push, or deploy.
+- Sprint 07 shipped at `671ffaf`. Sprint 08 has not started.
