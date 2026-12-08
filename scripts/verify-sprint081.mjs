@@ -68,7 +68,7 @@ async function run(engine, browserType, contextOptions, prefix) {
     await page.screenshot({ path: path.join(OUT, `${prefix}-toolbar.png`) });
     await page.locator(".celestial-plate__field").scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(OUT, `${prefix}-plate.png`) });
-    await page.locator(".celestial-cycles").scrollIntoViewIfNeeded();
+    await page.locator(".celestial-cycle__sequence").scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(OUT, `${prefix}-cycles.png`) });
   });
 
@@ -86,6 +86,23 @@ async function run(engine, browserType, contextOptions, prefix) {
     await page.getByRole("button", { name: "Pause" }).click();
     await page.waitForTimeout(1000);
     assert.equal(await page.locator("input[type=date]").inputValue(), playing);
+  });
+
+  await step("body folios stay with the research layers", async () => {
+    assert.match(await page.locator(".celestial-object h2").innerText(), /selected body/i);
+    assert.match(await page.locator("#celestial-layer").innerText(), /695,700 km/);
+    assert.match(await page.locator("#celestial-layer").innerText(), /astronomical measure/i);
+    await page.locator(".celestial-list").getByRole("button", { name: /^Jupiter / }).click();
+    await page.getByRole("tab", { name: "The Interpreted Sky" }).click();
+    let layer = await page.locator("#celestial-layer").innerText();
+    assert.match(layer, /temperate/);
+    assert.match(layer, /1610/);
+    assert.match(layer, /Babylonian signs/);
+    await page.locator(".celestial-list").getByRole("button", { name: /^Mercury / }).click();
+    assert.match(await page.locator(".celestial-object").innerText(), /has not been written/i);
+    assert.doesNotMatch(await page.locator("#celestial-layer").innerText(), /71,492 km/);
+    await page.getByRole("tab", { name: "The Measured Sky" }).click();
+    assert.match(await page.locator(".celestial-object h3").innerText(), /Mercury/);
   });
 
   await step("layers keep the selected body", async () => {
@@ -291,7 +308,7 @@ try {
   assert.equal(await geoPage.evaluate(() => window.__ltGeoCalls || 0), 0);
   assert.doesNotMatch(await geoPage.locator("body").innerText(), /Current location/);
   await geoPage.getByRole("button", { name: "Use my location" }).click();
-  await geoPage.getByText("Current location", { exact: true }).waitFor({ timeout: 15000 });
+  await geoPage.locator(".celestial-reference__place", { hasText: "Current location" }).waitFor({ timeout: 15000 });
   await geoPage.getByText("Near Commercial Point, Ohio, United States").waitFor({ timeout: 15000 });
   const reference = await geoPage.locator(".celestial-reference").innerText();
   assert.match(reference, /Current location/);

@@ -16,6 +16,7 @@ import {
   daylightFor,
   getPublicCelestialObservations,
   layoutPlateLabels,
+  getBodyFolio,
   lightClaims,
   moonPhaseName,
   resolveLocalTime,
@@ -161,6 +162,23 @@ assert.ok(kinds.has("historical"));
 assert.ok(kinds.has("symbolic"));
 assert.ok(kinds.has("exploratory-question"));
 assert.equal(kinds.has("author-observation"), false);
+for (const id of ["Sun", "Moon", "Jupiter", "Saturn"] as const) {
+  const folio = getBodyFolio(id);
+  assert.ok(folio, id);
+  assert.ok(folio.measured.length > 0);
+  assert.ok(folio.interpreted.length > 0);
+  assert.ok(folio.measured.every((claim) => claim.kind === "astronomical-measure"));
+  assert.ok(folio.interpreted.every((claim) => claim.kind === "symbolic" || claim.kind === "historical"));
+  assert.ok(folio.measured.every((claim) => claim.sources.length > 0 && claim.lead.length > 40));
+}
+assert.equal(getBodyFolio("Mercury"), null);
+assert.equal(getBodyFolio("Venus"), null);
+assert.equal(getBodyFolio("Mars"), null);
+assert.equal(getBodyFolio("Uranus"), null);
+assert.equal(getBodyFolio("Neptune"), null);
+assert.match(getBodyFolio("Sun")!.measured[0].lead, /695,700 km/);
+assert.match(getBodyFolio("Jupiter")!.interpreted[0].lead, /temperate/);
+assert.match(getBodyFolio("Saturn")!.interpreted[1].lead, /1659/);
 
 for (const relation of PUBLIC_RELATIONS) {
   assert.equal(relation.href.includes("visual-maps"), false);

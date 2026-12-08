@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 08.1 preview deployed — not merged, not production)  
+**Last updated:** 2026-12-08 (Sprint 08.2 body studies — preview follows the feature-branch push, not merged)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Sprint 08 — The Celestial Terrain (preview deployed, not merged)
@@ -11,12 +11,12 @@
 | Route | `/observatory/celestial-terrain` · Instrument 02 |
 | Slice | Twilight entrance, date and example-location navigation, Astronomy Engine sky, ecliptic plate, light-and-darkness investigation |
 | Slice rollback | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` (pushed) |
-| 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth |
-| Preview | https://living-terrain-2ti43xaqc-living-terrain.vercel.app/observatory/celestial-terrain |
-| Vercel | `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6` · Preview · Ready. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Not aliased to production. |
+| 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth. Rollback for 08.2 |
+| 08.2 | Body studies for the Sun, Moon, Jupiter, and Saturn; redrawn earthly plates; research leads visible before Evidence and reasoning. Other bodies stay selectable without a study. Report `docs/references/sprint-08/SPRINT_08_2.md` |
+| Preview | Feature-branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. The 08.1 deployment `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6` is the previous preview. The 08.2 deployment id is recorded after the push. Not aliased to production. |
 | Not shown | Observed Life. Visual Maps stay retired. |
 | Not done | Creative review, merge to `main`, production |
-| Report | `docs/references/sprint-08/SPRINT_08_1.md` |
+| Report | `docs/references/sprint-08/SPRINT_08_2.md` |
 
 ### Sprint 07 release (shipped 2026-12-08)
 

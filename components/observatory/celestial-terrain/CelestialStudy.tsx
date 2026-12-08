@@ -13,6 +13,7 @@ import {
   PUBLIC_LAYERS,
   PUBLIC_RELATIONS,
   claimsForLayer,
+  getBodyFolio,
   civilDateInZone,
   clockInZone,
   dateFromDayOfYear,
@@ -36,6 +37,7 @@ import {
 } from "@/lib/observatory/celestial-terrain";
 import type { EvidenceClaim } from "@/lib/observatory/celestial-terrain";
 import { BodyGlyph } from "./BodyGlyph";
+import { BodyIllustration } from "./BodyIllustration";
 import { CelestialPlate } from "./CelestialPlate";
 import { EarthlyCycles } from "./EarthlyCycles";
 import { ObservationLocation } from "./ObservationLocation";
@@ -51,17 +53,22 @@ type PlaybackStep = "day" | "week" | "month";
 function EvidenceNote({ claim }: { claim: EvidenceClaim }) {
   return (
     <section className="celestial-claim">
-      <h3>{claim.title}</h3>
+      <p className="celestial-kicker">{EVIDENCE_KIND_LABEL[claim.kind]}</p>
+      <h4>{claim.title}</h4>
+      <p>{claim.lead}</p>
       <details className="celestial-evidence">
         <summary>Evidence and reasoning</summary>
         <div className="celestial-evidence__body">
-          <p className="celestial-kicker">{EVIDENCE_KIND_LABEL[claim.kind]}</p>
           <p>{claim.statement}</p>
           {claim.sources.length > 0 && (
             <ul>
               {claim.sources.map((source) => (
                 <li key={source.id}>
-                  {source.href ? <Link href={source.href}>{source.label}</Link> : <strong>{source.label}</strong>}
+                  {source.href ? (
+                    <Link href={source.href}>{source.label}</Link>
+                  ) : (
+                    <strong>{source.label}</strong>
+                  )}
                   <p>{source.detail}</p>
                 </li>
               ))}
@@ -77,37 +84,44 @@ function LayerReading({
   layer,
   sky,
   locationName,
+  bodyId,
 }: {
   layer: PublicLayerId;
   sky: SkyMoment;
   locationName: string;
+  bodyId: SkyBodyId;
 }) {
-  const claims = claimsForLayer(layer, sky, locationName);
+  const claims = claimsForLayer(layer, sky, locationName, bodyId);
+  const folio = getBodyFolio(bodyId);
   return (
     <div>
       {layer === "measured" && (
         <p>
           The plate is the geocentric ecliptic at this instant, the same for every place. Daylight, sunrise, sunset,
           and altitude belong to {locationName}. The Sun stands at ecliptic longitude {formatLongitude(sky.sunLongitude)}.
-          The Moon’s phase angle is {formatLongitude(sky.moonPhaseAngle)},{" "}
-          {sky.moonPhaseName}, with {Math.round(sky.moonIllumination * 100)}% of the disc illuminated. The next
-          seasonal instant is the {sky.nextSeason.label}, {formatInstant(new Date(sky.nextSeason.utc), "UTC")}:{" "}
-          {sky.nextSeason.northern} in the north and {sky.nextSeason.southern} in the south.
+          The Moon’s phase angle is {formatLongitude(sky.moonPhaseAngle)}, {sky.moonPhaseName}, with{" "}
+          {Math.round(sky.moonIllumination * 100)}% of the disc illuminated. The next seasonal instant is the{" "}
+          {sky.nextSeason.label}, {formatInstant(new Date(sky.nextSeason.utc), "UTC")}: {sky.nextSeason.northern} in
+          the north and {sky.nextSeason.southern} in the south.
+          {folio
+            ? ` The measures below belong to ${bodyId} and are published constants, classified apart from these calculations.`
+            : ` A study folio has not been written for ${bodyId}. No further description is supplied.`}
         </p>
       )}
       {layer === "living" && (
         <p>
-          Life answers recurring light, not a planet’s name. Astronomical seasons begin at the equinoxes and
-          solstices. Meteorological seasons are commonly grouped in three-month blocks and do not begin there.
-          Ecological conditions also depend on latitude, hemisphere, and local weather, which are not calculated
-          here. Nothing here infers a person’s hormones, health, or mood.
+          Life keeps time with light. The studies below concern particular organisms and the cues those studies
+          measured. Astronomical seasons begin at the equinoxes and solstices. Weather at a place is a separate
+          condition, and it is not calculated here.
         </p>
       )}
       {layer === "interpreted" && (
         <p>
-          The traditions below are historical and symbolic readings of celestial cycles. On this date the Sun’s
-          tropical sector, as a coordinate name only, is {tropicalSector(sky.sunLongitude)}. That name is not a
-          constellation and not a prediction.
+          These are historical and symbolic readings. On this date the Sun’s tropical sector, as a coordinate name, is{" "}
+          {tropicalSector(sky.sunLongitude)}.
+          {folio
+            ? ` ${bodyId} has a reading of its own, classified with the tradition it comes from.`
+            : ` ${bodyId} has no study folio, so no quality is written for it here.`}
         </p>
       )}
       {claims.map((claim) => (
@@ -129,12 +143,12 @@ function objectReading(id: SkyBodyId, sky: SkyMoment, body: SkyBody): string {
     return `Daylight, sunrise, and sunset belong to this location. Tropical sector, as a coordinate name: ${tropicalSector(sky.sunLongitude)}.${horizon}`;
   }
   if (id === "Moon") {
-    return `Phase angle ${formatLongitude(sky.moonPhaseAngle)}, ${sky.moonPhaseName}, illumination ${Math.round(sky.moonIllumination * 100)}%. The disc at the center is a schematic of that illumination.${horizon}`;
+    return `Phase angle ${formatLongitude(sky.moonPhaseAngle)}, ${sky.moonPhaseName}, illumination ${Math.round(sky.moonIllumination * 100)}%. The disc is a schematic of that illumination.${horizon}`;
   }
-  if (id === "Uranus" || id === "Neptune") {
-    return `Geocentric ecliptic longitude. This body was not part of the ancient planetary traditions gathered in The Interpreted Sky.${horizon}`;
+  if (!getBodyFolio(id)) {
+    return `A study folio has not been written. The longitude and the altitude are calculated, and no further account is supplied.${horizon}`;
   }
-  return `Geocentric ecliptic longitude. Any traditional quality attached to this name is kept in The Interpreted Sky and is not a measured effect.${horizon}`;
+  return horizon.trim();
 }
 
 function advance(date: string, step: PlaybackStep): string {
@@ -153,6 +167,8 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
   const [playing, setPlaying] = useState(false);
   const [step, setStep] = useState<PlaybackStep>("day");
   const pinnedNote = useRef(false);
+  const barDock = useRef<HTMLDivElement>(null);
+  const [barStuck, setBarStuck] = useState(false);
   const sky = useMemo(
     () => skyAt(place, civilDate, localTime, ambiguity),
     [place, civilDate, localTime, ambiguity],
@@ -200,6 +216,40 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
     if (!pinnedNote.current) setClockNote(null);
   }, [civilDate, localTime, place.timeZone]);
 
+  useEffect(() => {
+    const dock = barDock.current;
+    const toolbar = dock?.parentElement;
+    if (!dock || !toolbar) return;
+    let frame = 0;
+    const update = () => {
+      const nav = document.querySelector(".sanctuary-nav");
+      const navOffset = nav?.getBoundingClientRect().height ?? 50;
+      const bounds = toolbar.getBoundingClientRect();
+      const bar = dock.querySelector<HTMLElement>(".celestial-toolbar__bar");
+      dock.style.setProperty("--celestial-nav-offset", `${navOffset}px`);
+      dock.style.setProperty("--celestial-bar-left", `${bounds.left}px`);
+      dock.style.setProperty("--celestial-bar-width", `${bounds.width}px`);
+      if (bar) dock.style.setProperty("--celestial-bar-height", `${bar.offsetHeight}px`);
+      const shouldStick = window.innerWidth >= 900 && dock.getBoundingClientRect().top < navOffset;
+      setBarStuck((current) => (current === shouldStick ? current : shouldStick));
+    };
+    const onScroll = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    };
+    update();
+    const observer = new IntersectionObserver(onScroll, { threshold: [0, 1] });
+    observer.observe(dock);
+    document.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      document.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
   function stopAnd(update: (current: string) => string) {
     setPlaying(false);
     pinnedNote.current = false;
@@ -235,7 +285,11 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
       </header>
 
       <section className="celestial-study" aria-labelledby="light-and-darkness">
-        <form className="celestial-toolbar" onSubmit={(event) => event.preventDefault()}>
+        <form className="celestial-instrument" onSubmit={(event) => event.preventDefault()}>
+          <div className="celestial-toolbar">
+          <div className="celestial-toolbar__dock" ref={barDock}>
+          <div className={barStuck ? "celestial-toolbar__bar is-stuck" : "celestial-toolbar__bar"}>
+          <p className="celestial-toolbar__where">{place.name}</p>
           <div className="celestial-toolbar__row">
             <label>
               Date
@@ -312,6 +366,8 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
               ))}
             </fieldset>
           </div>
+          </div>
+          </div>
           <ObservationLocation
             place={place}
             onPlace={(next) => {
@@ -349,9 +405,9 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
               }}
             />
           </label>
-        </form>
+          </div>
 
-        <div className="celestial-reference">
+          <div className="celestial-reference">
           <p className="celestial-reference__place">{place.name}</p>
           {place.detail ? <p>{place.detail}</p> : null}
           <p>{place.notice}</p>
@@ -384,7 +440,10 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
           </div>
           <div className="celestial-reading">
             <div className="celestial-object">
-              <p className="celestial-kicker">Selected</p>
+              <h2>Selected body</h2>
+              {getBodyFolio(selectedBody.id) ? (
+                <BodyIllustration folio={getBodyFolio(selectedBody.id)!} phase={sky.moonPhaseAngle} />
+              ) : null}
               <h3>
                 <BodyGlyph id={selectedBody.id} />
                 {selectedBody.id}
@@ -412,10 +471,11 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
             </div>
             <div id="celestial-layer" role="tabpanel" aria-labelledby={`layer-${layer}`}>
               <h3>{PUBLIC_LAYERS.find((item) => item.id === layer)?.question}</h3>
-              <LayerReading layer={layer} sky={sky} locationName={place.name} />
+              <LayerReading layer={layer} sky={sky} locationName={place.name} bodyId={selectedBody.id} />
             </div>
           </div>
         </div>
+        </form>
       </section>
 
       <section aria-labelledby="celestial-relations">

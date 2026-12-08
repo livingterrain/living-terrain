@@ -1,5 +1,6 @@
 import type { EvidenceClaim, EvidenceKind } from "./evidence";
-import { formatHours, tropicalSector, type SkyMoment } from "./sky";
+import { getBodyFolio } from "./folios";
+import { formatHours, tropicalSector, type SkyBodyId, type SkyMoment } from "./sky";
 
 export const LIGHT_AND_DARKNESS = {
   id: "light-and-darkness",
@@ -12,8 +13,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "photoperiod",
     kind: "established-mechanism",
     title: "Photoperiod in plants",
-    statement:
-      "Many plants use the relative length of day and night as a cue for flowering. Garner and Allard showed this experimentally in particular species, including Maryland Mammoth tobacco. The mechanism belongs to those organisms. A selected date does not describe a person’s body.",
+    lead: "Many plants use the relative length of day and night as a cue for flowering. Garner and Allard showed this experimentally in particular species, including Maryland Mammoth tobacco.",
+    statement: "The mechanism belongs to those organisms. The selected date is not a description of a person’s body.",
     sources: [
       {
         id: "garner-allard-1920",
@@ -27,8 +28,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "circadian",
     kind: "established-mechanism",
     title: "Circadian timekeeping",
-    statement:
-      "A molecular clock in many organisms, including humans, keeps roughly twenty-four-hour time and is shifted by light. That mechanism was identified in fruit flies and later recognized in other animals. Its existence does not report anyone’s mood, hormones, or health on a chosen date.",
+    lead: "A molecular clock in many organisms, including humans, keeps roughly twenty-four-hour time and is shifted by light. That mechanism was identified in fruit flies and later recognized in other animals.",
+    statement: "The existence of the clock does not report anyone’s mood, hormones, or health on a chosen date.",
     sources: [
       {
         id: "nobel-2017",
@@ -43,8 +44,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "seasonal-mammals",
     kind: "established-mechanism",
     title: "Seasonal timing in some mammals",
-    statement:
-      "In a number of temperate mammals, day length times seasonal reproduction through the photoperiodic system. The evidence is about those species. It is not a reading of an individual human life from the sky.",
+    lead: "In a number of temperate mammals, day length times seasonal reproduction through the photoperiodic system.",
+    statement: "The evidence is about those species. It is not a reading of an individual human life from the sky.",
     sources: [
       {
         id: "goldman-2001",
@@ -58,8 +59,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "dormancy",
     kind: "established-mechanism",
     title: "Dormancy and return",
-    statement:
-      "Perennial plants in seasonal climates use environmental cues, including day length and temperature, in dormancy and its release. An astronomical season and the weather at a place are different conditions. This instrument calculates the first and does not report the second.",
+    lead: "Perennial plants in seasonal climates use environmental cues, including day length and temperature, in dormancy and its release.",
+    statement: "An astronomical season and the weather at a place are different conditions. This instrument calculates the first and does not report the second.",
     sources: [
       {
         id: "rohde-2007",
@@ -73,8 +74,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "migration",
     kind: "established-mechanism",
     title: "Day length and migratory birds",
-    statement:
-      "William Rowan reported that juncos kept through a Canadian winter, and given an artificially lengthening day, showed gonadal recrudescence, while birds left on the shortening natural day were the comparison. He connected that change with the migratory and reproductive cycle of those birds. The report is about those birds. It does not describe a human body, and a chosen date does not apply it to anyone.",
+    lead: "William Rowan reported that juncos kept through a Canadian winter, and given an artificially lengthening day, showed gonadal recrudescence, while birds left on the shortening natural day were the comparison. He connected that change with the migratory and reproductive cycle of those birds.",
+    statement: "The report is about those birds. It does not describe a human body, and a chosen date does not apply it to anyone.",
     sources: [
       {
         id: "rowan-1925",
@@ -96,8 +97,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "genesis-light",
     kind: "historical",
     title: "Light and darkness in Genesis 1",
-    statement:
-      "Genesis 1:1–5, in the passage already studied in The Text, speaks of light divided from darkness. That is an attributed reading of a text. It is not a measurement of the Sun, and it is not a biological mechanism.",
+    lead: "Genesis 1:1–5, in the passage already studied in The Text, speaks of light divided from darkness.",
+    statement: "That is an attributed reading of a text. It is not a measurement of the Sun, and it is not a biological mechanism.",
     sources: [
       {
         id: "the-text-genesis",
@@ -111,8 +112,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "babylonian-signs",
     kind: "historical",
     title: "Babylonian signs and constellations",
-    statement:
-      "Fifth-century BCE cuneiform diaries and horoscopes give planetary positions by zodiacal sign. Francesca Rochberg places the twelve equal signs, distinguished from the constellations whose names they kept and normed by fixed stars, in that century. The sectors drawn on this plate are the later tropical count from the March equinox. The two conventions are not the same. Neither is a map of the stars, and neither is offered as a cause of events.",
+    lead: "Fifth-century BCE cuneiform diaries and horoscopes give planetary positions by zodiacal sign. Francesca Rochberg places the twelve equal signs, distinguished from the constellations whose names they kept and normed by fixed stars, in that century.",
+    statement: "The sectors drawn on this plate are the later tropical count from the March equinox. The two conventions are not the same. Neither is a map of the stars, and neither is offered as a cause of events.",
     sources: [
       {
         id: "rochberg-2004",
@@ -132,8 +133,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "hebrew-seasons",
     kind: "historical",
     title: "Hebrew seasons and appointed times",
-    statement:
-      "Psalm 104:19 says the Moon was made to mark the seasons, and that the Sun knows its time of setting. Leviticus 23 appoints festivals by a lunisolar calendar and by harvest. These are attributed understandings of celestial and agricultural time. They are not a measurement of the selected date, and they are not a biological mechanism.",
+    lead: "Psalm 104:19 says the Moon was made to mark the seasons, and that the Sun knows its time of setting. Leviticus 23 appoints festivals by a lunisolar calendar and by harvest.",
+    statement: "These are attributed understandings of celestial and agricultural time. They are not a measurement of the selected date, and they are not a biological mechanism.",
     sources: [
       {
         id: "psalm-104",
@@ -151,8 +152,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "hesiod-pleiades",
     kind: "historical",
     title: "An agricultural stellar calendar",
-    statement:
-      "Hesiod’s Works and Days tells the farmer to harvest when the Pleiades rise and to plough when they set. That is an agricultural use of a stellar calendar. This instrument does not calculate those risings, and the instruction is not a law of plant physiology.",
+    lead: "Hesiod’s Works and Days tells the farmer to harvest when the Pleiades rise and to plough when they set.",
+    statement: "That is an agricultural use of a stellar calendar. This instrument does not calculate those risings, and the instruction is not a law of plant physiology.",
     sources: [
       {
         id: "hesiod",
@@ -166,8 +167,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "tropical-convention",
     kind: "symbolic",
     title: "A tropical coordinate convention",
-    statement:
-      "Counting twelve sectors of 30° from the March equinox is the tropical zodiac: a coordinate convention used by a long interpretive tradition. Ptolemy’s Tetrabiblos is one historical work in that tradition. The sector named for the Sun on this date is that convention applied to the calculated longitude. It is not a demonstrated cause of character, health, or events.",
+    lead: "Counting twelve sectors of 30° from the March equinox is the tropical zodiac, a coordinate convention used by a long interpretive tradition. Ptolemy’s Tetrabiblos is one historical work in that tradition.",
+    statement: "The sector named for the Sun on this date is that convention applied to the calculated longitude. It is not a demonstrated cause of character, health, or events.",
     sources: [
       {
         id: "ptolemy",
@@ -181,8 +182,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "planetary-qualities",
     kind: "symbolic",
     title: "Planetary qualities in the Tetrabiblos",
-    statement:
-      "Ptolemy’s Tetrabiblos treats the bodies known in his century — Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon — as bearers of qualities used in interpretation. Uranus and Neptune were not part of that tradition. A quality attributed by the text is not a measured effect of the calculated longitude.",
+    lead: "Ptolemy’s Tetrabiblos treats the bodies known in his century — Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon — as bearers of qualities used in interpretation.",
+    statement: "Uranus and Neptune were not part of that tradition. A quality attributed by the text is not a measured effect of the calculated longitude. Where a study folio exists, that body’s chapter is given above this general account.",
     sources: [
       {
         id: "ptolemy-planets",
@@ -196,8 +197,8 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     id: "return-question",
     kind: "exploratory-question",
     title: "What returns, and what does not",
-    statement:
-      "What in a living system changes when a similar day length comes again next year, and what does not return? The question is open here. No answer is supplied.",
+    lead: "What in a living system changes when a similar day length comes again next year, and what does not return?",
+    statement: "The question is open here. No answer is supplied.",
     sources: [],
   },
 ];
@@ -206,12 +207,13 @@ export function daylightClaim(sky: SkyMoment, locationName: string): EvidenceCla
   const duration =
     sky.daylight.hours === null
       ? sky.daylight.note
-      : `At ${locationName}, the calculated daylight on ${sky.civilDate} is ${formatHours(sky.daylight.hours)}. ${sky.daylight.note}`;
+      : `At ${locationName}, the calculated daylight on ${sky.civilDate} is ${formatHours(sky.daylight.hours)}.`;
   return {
     id: "daylight",
     kind: "calculated",
     title: "Daylight at this location",
-    statement: duration,
+    lead: duration,
+    statement: sky.daylight.note,
     sources: [
       {
         id: "astronomy-engine",
@@ -230,7 +232,8 @@ export function tropicalClaim(sky: SkyMoment): EvidenceClaim {
     id: "sun-sector",
     kind: "symbolic",
     title: "Tropical sector of the Sun",
-    statement: `The Sun’s calculated ecliptic longitude on this date falls in the tropical sector called ${sector}. The name is a coordinate label counted from the March equinox. It is not the boundary of a star constellation, and it is not a personal prediction.`,
+    lead: `The Sun’s calculated ecliptic longitude on this date falls in the tropical sector called ${sector}.`,
+    statement: "The name is a coordinate label counted from the March equinox. It is not the boundary of a star constellation, and it is not a personal prediction.",
     sources: STATIC_CLAIMS.find((claim) => claim.id === "tropical-convention")!.sources,
   };
 }
@@ -243,6 +246,7 @@ export function claimsForLayer(
   layer: "measured" | "living" | "interpreted",
   sky: SkyMoment,
   locationName: string,
+  bodyId?: SkyBodyId,
 ): EvidenceClaim[] {
   const claims = lightClaims(sky, locationName);
   const kinds: Record<typeof layer, EvidenceKind[]> = {
@@ -250,6 +254,9 @@ export function claimsForLayer(
     living: ["established-mechanism", "emerging-research", "exploratory-question"],
     interpreted: ["historical", "symbolic"],
   };
-  return claims.filter((claim) => kinds[layer].includes(claim.kind));
+  const shared = claims.filter((claim) => kinds[layer].includes(claim.kind));
+  const folio = bodyId ? getBodyFolio(bodyId) : null;
+  if (!folio || layer === "living") return shared;
+  return [...folio[layer], ...shared];
 }
 

@@ -57,7 +57,39 @@
   margin: 0 0 0.85rem;
   padding: 0.75rem 0.85rem;
   border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 50%, transparent);
-  background: color-mix(in srgb, #0b1220 55%, transparent);
+  background: color-mix(in srgb, #10182b 92%, transparent);
+}
+
+.celestial-toolbar__dock {
+  min-height: var(--celestial-bar-height, auto);
+}
+
+.celestial-toolbar__bar {
+  z-index: 30;
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 -0.85rem;
+  padding: 0.35rem 0.85rem 0.45rem;
+  background: #10182b;
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 40%, transparent);
+}
+
+.celestial-toolbar__bar.is-stuck {
+  position: fixed;
+  top: var(--celestial-nav-offset, 3.15rem);
+  left: var(--celestial-bar-left, 0px);
+  width: var(--celestial-bar-width, 100%);
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.celestial-toolbar__where {
+  margin: 0;
+  font-family: var(--sanctuary-reading);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--sanctuary-cream);
 }
 
 .celestial-toolbar__row {
@@ -279,21 +311,65 @@
   flex: 0 0 auto;
 }
 
+.celestial-cycles,
+.celestial-cycle,
+.celestial-plate,
+.celestial-reading {
+  scroll-margin-top: 12rem;
+}
+
 .celestial-cycles {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.85rem;
-  margin-top: 1rem;
+  gap: 1.35rem;
+  margin-top: 1.35rem;
 }
 
 .celestial-cycle {
   margin: 0;
 }
 
-.celestial-cycle svg {
-  width: 6.5rem;
+.celestial-cycle {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.celestial-cycle svg,
+.celestial-cycle--wide svg,
+.celestial-cycle__sequence,
+.celestial-cycle__wheel,
+.celestial-cycle__day {
+  width: min(100%, 32rem);
   height: auto;
   display: block;
+}
+
+.celestial-hemispheres {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 32rem);
+}
+
+.celestial-hemispheres svg {
+  width: 100%;
+}
+
+.celestial-folio {
+  margin: 0 0 0.85rem;
+}
+
+.celestial-folio svg {
+  width: min(100%, 16rem);
+  height: auto;
+  display: block;
+  background: #10182b;
+}
+
+.celestial-folio figcaption {
+  margin: 0.35rem 0 0;
+  max-width: 36rem;
+  line-height: 1.45;
 }
 
 .celestial-cycle figcaption .celestial-kicker {
@@ -301,13 +377,19 @@
   margin-bottom: 0.2rem;
 }
 
-.celestial-cycle--wide svg {
-  width: min(100%, 16rem);
-}
-
 .celestial-cycle figcaption {
   margin: 0;
   line-height: 1.45;
+}
+
+.celestial-object h2 {
+  margin: 0 0 0.45rem;
+  font-family: var(--sanctuary-label);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
 }
 
 .celestial-object h3 {
@@ -315,6 +397,18 @@
   align-items: center;
   gap: 0.45rem;
   margin: 0.15rem 0 0.35rem;
+  font-size: 1.65rem;
+}
+
+.celestial-claim {
+  margin: 0 0 1.15rem;
+}
+
+.celestial-claim h4 {
+  margin: 0.15rem 0 0.35rem;
+  font-family: var(--sanctuary-display);
+  font-size: 1.2rem;
+  font-weight: 500;
 }
 
 .celestial-conventions {
@@ -404,13 +498,14 @@
 }
 
 .celestial-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.85rem 0 1rem;
 }
 
 .celestial-tabs button {
-  padding: 0.4rem 0.7rem;
+  padding: 0.45rem 0.75rem;
+  text-align: left;
   color: var(--sanctuary-cream);
   background: transparent;
   border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 55%, transparent);
@@ -425,6 +520,18 @@
 .celestial-reading h3 {
   font-family: var(--sanctuary-display);
   font-weight: 500;
+}
+
+.celestial-reading > h2 {
+  margin-bottom: 0.2rem;
+}
+
+.celestial-reading .celestial-object h2 {
+  font-family: var(--sanctuary-label);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
 }
 
 .celestial-reading p,
@@ -501,7 +608,7 @@
   }
 
   .celestial-cycles {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 }
 

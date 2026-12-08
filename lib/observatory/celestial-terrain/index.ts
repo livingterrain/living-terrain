@@ -5,6 +5,8 @@ export type { ExampleLocation, ObservationPlace, ObservationSource, ObserverPlac
 export { coordinateIssue, countryName, timeZoneAt } from "./places";
 export type { CatalogPlace } from "./places";
 export { PUBLIC_RELATIONS } from "./relations";
+export { getBodyFolio } from "./folios";
+export type { BodyFolio } from "./folios";
 export {
   LIGHT_AND_DARKNESS,
   claimsForLayer,
