@@ -82,8 +82,8 @@
 
 .obs-studio-room__inquiries a:hover,
 .obs-studio-room__inquiries a:focus-visible,
-.obs-gallery__plate:hover,
-.obs-gallery__plate:focus-visible,
+.obs-instrument-plate:hover,
+.obs-instrument-plate:focus-visible,
 .obs-forming a:hover,
 .obs-forming a:focus-visible,
 .obs-archive a:hover,
@@ -98,30 +98,50 @@
   margin: 0.75rem 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
   gap: 0.85rem;
 }
 
-.obs-gallery__plate {
-  display: flex;
-  flex-direction: column;
-  min-height: 11.5rem;
-  padding: 1.05rem 1.15rem 1rem;
+.obs-instrument-plate {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.4rem;
+  padding: 0.4rem;
   text-decoration: none;
   color: var(--sanctuary-ink);
   background:
     linear-gradient(180deg, var(--sanctuary-parchment), var(--sanctuary-parchment-deep));
-  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 55%, var(--sanctuary-ink));
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sanctuary-cream) 55%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 62%, var(--sanctuary-ink));
 }
 
-.obs-gallery__plate:focus-visible {
+.obs-instrument-plate:focus-visible {
   outline: 2px solid var(--sanctuary-gold);
   outline-offset: 3px;
 }
 
-.obs-gallery__meta,
-.obs-gallery__enter {
+.obs-instrument-plate__figure {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 55%, var(--sanctuary-ink));
+  height: 8.5rem;
+}
+
+.obs-instrument-plate__figure img {
+  object-fit: cover;
+  object-position: center 72%;
+}
+
+.obs-instrument-plate__copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.45rem 0.7rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 45%, var(--sanctuary-ink));
+}
+
+.obs-instrument-plate__meta,
+.obs-instrument-plate__enter {
   margin: 0;
   font-family: var(--sanctuary-label);
   font-size: 0.62rem;
@@ -130,16 +150,16 @@
   color: color-mix(in srgb, var(--sanctuary-ink) 70%, var(--sanctuary-gold));
 }
 
-.obs-gallery__plate h3 {
-  margin: 0.55rem 0 0;
+.obs-instrument-plate h3 {
+  margin: 0.4rem 0 0;
   font-family: var(--sanctuary-display) !important;
   font-size: 2rem;
   font-weight: 500;
-  color: var(--sanctuary-ink);
+  color: #1c241e;
 }
 
-.obs-gallery__question {
-  margin: 0.45rem 0 0.8rem;
+.obs-instrument-plate__question {
+  margin: 0.35rem 0 0.7rem;
   font-family: var(--sanctuary-reading);
   font-style: italic;
   font-size: 1.05rem;
@@ -147,8 +167,20 @@
   color: var(--sanctuary-ink-soft);
 }
 
-.obs-gallery__enter {
+.obs-instrument-plate__enter {
   margin-top: auto;
+}
+
+@media (min-width: 720px) {
+  .obs-instrument-plate {
+    grid-template-columns: minmax(9.5rem, 14rem) minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .obs-instrument-plate__figure {
+    height: auto;
+    min-height: 9.5rem;
+  }
 }
 
 .obs-forming {
@@ -413,19 +445,20 @@
   }
 }
 
-.obs-library a,
+.obs-library__folio,
 .obs-library__inert {
   display: grid;
-  gap: 0.28rem;
-  min-height: 7.5rem;
-  padding: 0.85rem 0.95rem;
+  gap: 0.35rem;
+  min-height: 0;
+  padding: 0.7rem 0.8rem 0.8rem;
   text-decoration: none;
   color: var(--sanctuary-ink);
   background: linear-gradient(180deg, var(--sanctuary-parchment), var(--sanctuary-parchment-deep));
-  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 40%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 62%, var(--sanctuary-ink));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sanctuary-gold) 38%, transparent);
 }
 
-.obs-library a:focus-visible,
+.obs-library__folio:focus-visible,
 .obs-library__search:focus-visible,
 .obs-library__filters button:focus-visible,
 .obs-study__tabs button:focus-visible,
@@ -451,6 +484,22 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--sanctuary-ink) 68%, var(--sanctuary-gold));
+}
+
+.obs-library__excerpt {
+  margin: 0.15rem 0 0;
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: #1c241e;
+}
+
+.obs-library__excerpt[lang="he"] {
+  font-family: var(--font-hebrew), "Noto Serif Hebrew", serif;
+}
+
+.obs-library__excerpt[lang="grc"],
+.obs-library__excerpt[lang="el"] {
+  font-family: var(--font-greek), "Noto Serif", serif;
 }
 
 .obs-library__whisper {
@@ -489,11 +538,6 @@
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
     align-items: start;
     gap: 1.25rem;
-  }
-
-  .obs-study__manuscript {
-    position: sticky;
-    top: 4.4rem;
   }
 }
 
@@ -580,8 +624,48 @@
 .obs-study__manuscript .obs-text-original__word:hover,
 .obs-study__manuscript .obs-text-original__word.is-selected {
   color: var(--sanctuary-ink);
-  background: color-mix(in srgb, var(--sanctuary-gold) 28%, transparent);
-  border-color: color-mix(in srgb, var(--sanctuary-gold) 70%, var(--sanctuary-ink));
+  background: color-mix(in srgb, var(--sanctuary-gold) 34%, var(--sanctuary-parchment));
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 80%, var(--sanctuary-ink));
+  box-shadow: inset 0 -2px 0 var(--sanctuary-gold);
+}
+
+.obs-study__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+}
+
+.obs-study__controls,
+.obs-instrument__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin: 0;
+}
+
+.obs-instrument__tools {
+  margin-top: 0.85rem;
+}
+
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__caution,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__follow-framing,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__gloss,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__sense-gloss,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__follow-label,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__fields dd,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__note {
+  color: #1c241e;
+}
+
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__folio,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__close,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__sense-conf,
+.sanctuary-instrument .obs-study__manuscript .obs-text-panel__fields dt,
+.sanctuary-instrument .obs-study__manuscript .obs-text-evidence__mark {
+  color: #3e4a42;
 }
 
 .obs-study__manuscript .obs-text-panel {
@@ -621,6 +705,66 @@
 .obs-study__tabs button[aria-selected="true"] {
   color: var(--sanctuary-ink);
   background: var(--sanctuary-parchment);
+  border-color: var(--sanctuary-gold);
+  box-shadow: inset 0 -2px 0 var(--sanctuary-gold);
+}
+
+.obs-study__stratum {
+  margin: 0.15rem 0 0.55rem;
+  font-family: var(--sanctuary-label);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-text-read {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.75rem;
+  color: var(--sanctuary-cream);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 75%, var(--sanctuary-cream));
+  letter-spacing: 0.12em;
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-study__manuscript .obs-text-read {
+  color: #1c241e;
+  background: color-mix(in srgb, white 35%, var(--sanctuary-parchment));
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 80%, #1c241e);
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-text-read:hover,
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-text-read:focus-visible {
+  color: #1c241e;
+  background: var(--sanctuary-parchment);
+  outline: 2px solid var(--sanctuary-gold);
+  outline-offset: 2px;
+}
+
+.obs-study__panel .obs-text-evidence__mark,
+.sanctuary-instrument .obs-study__manuscript .obs-text-evidence__mark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.2rem 0;
+  font-family: var(--sanctuary-label);
+  letter-spacing: 0.12em;
+  color: var(--sanctuary-cream);
+  border-bottom: 1px solid var(--sanctuary-gold);
+}
+
+.sanctuary-instrument .obs-study__manuscript .obs-text-evidence__mark {
+  color: #1c241e;
+  border-bottom-color: #6d5428;
+}
+
+.obs-study__panel .obs-study__reading,
+.obs-study__panel .obs-study__block,
+.obs-study__panel .obs-study__source {
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 22%, transparent);
 }
 
 .obs-study__panel {
@@ -671,16 +815,80 @@
   padding-bottom: 2.5rem;
 }
 
-/* Keep Listen in the forest margin, off the parchment. */
+.obs-text-entrance {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.obs-text-entrance__plate {
+  position: relative;
+  margin: 0;
+  height: 11rem;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 62%, var(--sanctuary-ink));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sanctuary-gold) 35%, transparent);
+}
+
+.obs-text-entrance__plate img {
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+@media (min-width: 900px) {
+  .obs-text-entrance {
+    grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.82fr);
+    align-items: start;
+    gap: 1.6rem;
+  }
+
+  .obs-text-entrance__plate {
+    height: 28rem;
+  }
+
+  .obs-text-entrance__plate img {
+    object-position: center 58%;
+  }
+}
+
+.obs-journal__work {
+  margin: 0.2rem 0 0;
+  font-family: var(--sanctuary-reading);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.obs-journal__work a {
+  color: #1c241e;
+  text-decoration-color: color-mix(in srgb, var(--sanctuary-gold) 70%, var(--sanctuary-ink));
+}
+
+/* Listen belongs to the manuscript controls, and its panel opens downward. */
 .sanctuary-instrument[data-room="observatory-the-text"] .obs-room-tone {
   position: relative;
-  z-index: 2;
+  z-index: 4;
   top: auto;
   right: auto;
   bottom: auto;
   left: auto;
-  width: fit-content;
-  margin: 0.15rem 0 0.35rem max(1rem, env(safe-area-inset-left));
+  width: auto;
+  margin: 0;
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-room-tone__btn {
+  background: transparent;
+  color: #1c241e;
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 70%, var(--sanctuary-ink));
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-text-entrance .obs-room-tone__btn {
+  color: var(--sanctuary-cream);
+  border-color: color-mix(in srgb, var(--sanctuary-gold) 55%, transparent);
+}
+
+.sanctuary-instrument[data-room="observatory-the-text"] .obs-room-tone__panel {
+  top: calc(100% + 0.4rem);
+  bottom: auto;
+  left: 0;
 }
 
 @media (max-width: 699px) {

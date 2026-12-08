@@ -1,5 +1,7 @@
 export type GrowingMaturity = "seed" | "sprout" | "blooming";
 
+export type GrowingDiscovery = "public" | "internal";
+
 export interface GrowingIdea {
   id: string;
   slug: string;
@@ -8,8 +10,18 @@ export interface GrowingIdea {
   body?: string;
   maturity: GrowingMaturity;
   themeIds?: string[];
+  /**
+   * Public discovery gate. Does not change maturity.
+   * `internal` keeps the record and slug, and withholds the fragment
+   * from Observatory listings, search, and the sitemap.
+   */
+  discovery: GrowingDiscovery;
 }
 
+/**
+ * Withheld from public discovery on 2026-12-08.
+ * Maturity, wording, and slugs are unchanged. These are not dissolved investigations.
+ */
 export const GROWING_IDEAS: GrowingIdea[] = [
   {
     id: "gi-trust",
@@ -17,6 +29,7 @@ export const GROWING_IDEAS: GrowingIdea[] = [
     title: "The Architecture of Trust",
     maturity: "seed",
     themeIds: ["th-relationship"],
+    discovery: "internal",
   },
   {
     id: "gi-preservation",
@@ -26,6 +39,7 @@ export const GROWING_IDEAS: GrowingIdea[] = [
       "Every system reveals itself through what it preserves — and what it is willing to lose.",
     maturity: "sprout",
     themeIds: ["th-reality", "th-information"],
+    discovery: "internal",
   },
   {
     id: "gi-silence",
@@ -35,6 +49,7 @@ export const GROWING_IDEAS: GrowingIdea[] = [
       "Before language arranges experience, something else holds the shape. Not emptiness — structure without words.",
     maturity: "sprout",
     themeIds: ["th-language", "th-consciousness"],
+    discovery: "internal",
   },
   {
     id: "gi-constraint",
@@ -44,11 +59,17 @@ export const GROWING_IDEAS: GrowingIdea[] = [
       "Freedom without form dissolves. The heartbeat does not emerge from complete liberty — it emerges from rhythm. Still becoming.",
     maturity: "blooming",
     themeIds: ["th-freedom", "th-embodiment"],
+    discovery: "internal",
   },
 ];
 
 export function getGrowingIdeas(): GrowingIdea[] {
   return GROWING_IDEAS;
+}
+
+/** Ideas approved for Observatory listings, the growing pages, and the sitemap. */
+export function getPublicGrowingIdeas(): GrowingIdea[] {
+  return GROWING_IDEAS.filter((idea) => idea.discovery === "public");
 }
 
 export function getGrowingIdeaBySlug(slug: string): GrowingIdea | undefined {

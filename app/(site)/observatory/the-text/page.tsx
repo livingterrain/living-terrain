@@ -2,10 +2,7 @@ import type { Metadata } from "next";
 import { withCanonical } from "@/lib/seo";
 import { Container } from "@/components/layout/Container";
 import { Room } from "@/components/environment";
-import {
-  InstrumentListen,
-  TheTextLanding,
-} from "@/components/observatory/the-text";
+import { TheTextLanding } from "@/components/observatory/the-text";
 
 export const metadata: Metadata = withCanonical("/observatory/the-text", {
   title: "The Text",
@@ -16,7 +13,6 @@ export const metadata: Metadata = withCanonical("/observatory/the-text", {
 export default function TheTextPage() {
   return (
     <Room kind="observatory">
-      <InstrumentListen />
       <section className="obs-bench obs-bench--instrument">
         <Container className="max-w-[72rem]">
           <TheTextLanding />

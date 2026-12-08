@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { getFeaturedInvestigations } from "@/lib/editorial/featured-investigations";
 import {
@@ -7,11 +8,11 @@ import {
 } from "@/lib/observatory/investigations";
 import {
   getBenchObservations,
-  observationWhen,
+  observationCredit,
   type Observation,
 } from "@/lib/observatory/observations";
 import {
-  getGrowingIdeas,
+  getPublicGrowingIdeas,
   growingMaturityLabel,
 } from "@/lib/observatory/growing-ideas-data";
 import { INSTRUMENT_01, getPassageSummaries } from "@/lib/observatory/the-text";
@@ -26,7 +27,7 @@ const FEATURED_NOTES = 2;
  */
 export function ObservatoryStudio() {
   const inquiries = getFeaturedInvestigations();
-  const ideas = getGrowingIdeas();
+  const ideas = getPublicGrowingIdeas();
   const notes = getBenchObservations();
   const featuredNotes = notes.slice(0, FEATURED_NOTES);
   const earlierNotes = notes.slice(FEATURED_NOTES);
@@ -54,39 +55,55 @@ export function ObservatoryStudio() {
         </h2>
         <ul className="obs-gallery">
           <li>
-            <Link href={INSTRUMENT_01.route} className="obs-gallery__plate">
-              <p className="obs-gallery__meta">
-                Instrument {INSTRUMENT_01.number}
-                <span aria-hidden> · </span>
-                {passages.length} passages
-              </p>
-              <h3>{INSTRUMENT_01.name}</h3>
-              <p className="obs-gallery__question">{INSTRUMENT_01.question}</p>
-              <p className="obs-gallery__enter">Enter the manuscript room</p>
+            <Link href={INSTRUMENT_01.route} className="obs-instrument-plate">
+              <span className="obs-instrument-plate__figure">
+                <Image
+                  src="/images/sanctuary/sanctuary-text-manuscript.jpg"
+                  alt=""
+                  fill
+                  sizes="(min-width: 720px) 14rem, 100vw"
+                />
+              </span>
+              <span className="obs-instrument-plate__copy">
+                <p className="obs-instrument-plate__meta">
+                  Instrument {INSTRUMENT_01.number}
+                  <span aria-hidden> · </span>
+                  {passages.length} passages
+                </p>
+                <h3>{INSTRUMENT_01.name}</h3>
+                <p className="obs-instrument-plate__question">
+                  {INSTRUMENT_01.question}
+                </p>
+                <p className="obs-instrument-plate__enter">
+                  Enter the manuscript room
+                </p>
+              </span>
             </Link>
           </li>
         </ul>
       </section>
 
-      <section aria-labelledby="studio-investigations">
-        <div className="obs-studio-room__head">
-          <h2 id="studio-investigations" className="obs-studio-room__kicker">
-            Investigations still forming
-          </h2>
-          <Link href="/observatory/growing">All forming inquiries</Link>
-        </div>
-        <ul className="obs-forming">
-          {ideas.map((idea) => (
-            <li key={idea.id}>
-              <Link href={`/observatory/growing/${idea.slug}`}>
-                <span>{growingMaturityLabel(idea.maturity)}</span>
-                <strong>{idea.title}</strong>
-                {idea.body && <em>{idea.body}</em>}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {ideas.length > 0 && (
+        <section aria-labelledby="studio-investigations">
+          <div className="obs-studio-room__head">
+            <h2 id="studio-investigations" className="obs-studio-room__kicker">
+              Investigations still forming
+            </h2>
+            <Link href="/observatory/growing">All forming inquiries</Link>
+          </div>
+          <ul className="obs-forming">
+            {ideas.map((idea) => (
+              <li key={idea.id}>
+                <Link href={`/observatory/growing/${idea.slug}`}>
+                  <span>{growingMaturityLabel(idea.maturity)}</span>
+                  <strong>{idea.title}</strong>
+                  {idea.body && <em>{idea.body}</em>}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section id="obs-field" aria-labelledby="studio-notes">
         <h2 id="studio-notes" className="obs-studio-room__kicker">
@@ -149,18 +166,27 @@ export function ObservatoryStudio() {
 }
 
 function JournalEntry({ note }: { note: Observation }) {
-  const when = observationWhen(note);
+  const credit = observationCredit(note);
   const related = (note.investigationIds ?? [])
     .map((id) => getInvestigationById(id))
     .filter((item) => item !== undefined);
 
   return (
     <li className="obs-journal__entry">
-      {(when || note.source) && (
+      {(credit.when || credit.author) && (
         <p className="obs-journal__meta">
-          {when && <time>{when}</time>}
-          {when && note.source && <span aria-hidden> · </span>}
-          {note.source && <span>{note.source}</span>}
+          {credit.when && <time>{credit.when}</time>}
+          {credit.when && credit.author && <span aria-hidden> · </span>}
+          {credit.author && <span>{credit.author}</span>}
+        </p>
+      )}
+      {credit.workTitle && (
+        <p className="obs-journal__work">
+          {credit.workHref ? (
+            <Link href={credit.workHref}>{credit.workTitle}</Link>
+          ) : (
+            credit.workTitle
+          )}
         </p>
       )}
       <p className="obs-journal__body">{note.body}</p>

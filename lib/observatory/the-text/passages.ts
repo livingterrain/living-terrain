@@ -76,3 +76,56 @@ export function passageStatusLabel(status: PassageSummary["status"]): string {
       return "Forming";
   }
 }
+
+/** Stable catalogue number from collection order. Filtering does not renumber. */
+export function passageCatalogueNumber(id: string): string {
+  const index = PASSAGE_SUMMARIES.findIndex((passage) => passage.id === id);
+  return String(Math.max(index, 0) + 1).padStart(2, "0");
+}
+
+/**
+ * Natural collection line for passages whose corpus is unambiguous.
+ * Other passages keep the language name alone.
+ */
+export function passageCorpusLabel(passage: Pick<PassageSummary, "language" | "reference">): string {
+  const language = passage.language === "hebrew" ? "Hebrew" : "Greek";
+  if (
+    passage.language === "hebrew" &&
+    /^(Genesis|Exodus|Leviticus|Numbers|Deuteronomy)\b/.test(passage.reference)
+  ) {
+    return `${language} · Torah`;
+  }
+  if (passage.language === "greek" && /^John\b/.test(passage.reference)) {
+    return `${language} · Gospel`;
+  }
+  return language;
+}
+
+/** A short opening taken from the verified original tokens. */
+export function passageOpeningExcerpt(
+  slug: string,
+  maxWords = 8,
+): { text: string; dir: "rtl" | "ltr"; lang: string } | undefined {
+  const passage = getPassageBySlug(slug);
+  if (!passage) return undefined;
+  let words = 0;
+  let text = "";
+  for (const token of passage.original.tokens) {
+    if (token.type === "text") {
+      if (words > 0) text += token.value;
+      continue;
+    }
+    if (words >= maxWords) break;
+    const word = passage.words.find((item) => item.id === token.wordId);
+    if (!word) continue;
+    text += word.surface;
+    words += 1;
+  }
+  const excerpt = text.replace(/\s+/g, " ").trim();
+  if (!excerpt) return undefined;
+  return {
+    text: excerpt,
+    dir: passage.original.dir,
+    lang: passage.original.lang,
+  };
+}

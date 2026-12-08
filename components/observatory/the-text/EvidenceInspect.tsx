@@ -10,7 +10,7 @@ import {
 import type { EvidenceClaim } from "@/lib/observatory/the-text";
 
 /**
- * Quiet “Why this?” affordance — instrument inspection, not Wikipedia footnotes.
+ * Expandable evidence for a claim. The research stays in the drawer.
  * Not used for Living Terrain exploratory nodes.
  * Authoring flags (FLAG / TBD / awaiting research) stay in data; not shown here.
  */
@@ -43,7 +43,7 @@ export function EvidenceInspect({
         aria-controls={panelId}
         onClick={() => setOpen((v) => !v)}
       >
-        Why this?
+        Evidence and reasoning
       </button>
       {open && (
         <div

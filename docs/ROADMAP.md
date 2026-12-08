@@ -163,6 +163,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
+### M17 — Sprint 07.3 Scholarly Sanctuary · **Done** (local feature branch, not pushed)
+
+**Evidence:** `docs/references/sprint-07/SPRINT_07_3.md`. Continues from checkpoint `969a403`.  
+**Includes:** Instrument folio, journal credit, Text study image, passage catalogue, manuscript reading refinements.  
+**Not included:** Forming-investigation status changes; concept graph; Celestial Terrain; push/deploy.
+
+---
+
 ## Recommended sequence
 
 1. Keep Phase 2.3 landscape as the live Atlas entrance.  

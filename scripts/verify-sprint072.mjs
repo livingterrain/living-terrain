@@ -81,7 +81,8 @@ async function run(engine, browserType, ctx, prefix) {
     assert.match(text, /Under study/i);
     assert.match(text, /What lies beneath the words we inherit/);
     assert.match(text, /Field journal/i);
-    assert.match(text, /Investigations still forming/i);
+    assert.equal(await page.locator("#studio-investigations").count(), 0);
+    assert.doesNotMatch(text, /The Architecture of Trust/);
     assert.equal(await page.locator("details.obs-archive").getAttribute("open"), null);
     await noOverflow(page);
     const height = await page.locator(".sanctuary-obs__media").evaluate((el) => el.getBoundingClientRect().height);

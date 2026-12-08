@@ -80,6 +80,9 @@ export {
   getPassageSummaries,
   getReadyPassageSlugs,
   PASSAGE_SUMMARIES,
+  passageCatalogueNumber,
+  passageCorpusLabel,
+  passageOpeningExcerpt,
   passageStatusLabel,
 } from "./passages";
 

@@ -25,7 +25,17 @@ export function OriginalLine({
   ) as Record<string, PassageWord>;
   const panelId = useId();
   const listRef = useRef<HTMLDivElement>(null);
+  const panelRef = useRef<HTMLDivElement>(null);
   const selectedWord = selectedId ? wordsById[selectedId] : undefined;
+
+  useEffect(() => {
+    if (!selectedWord || !panelRef.current) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    panelRef.current.scrollIntoView({
+      block: "nearest",
+      behavior: reduce ? "auto" : "smooth",
+    });
+  }, [selectedWord]);
 
   const interactiveIds = passage.words.map((w) => w.id);
 
@@ -116,7 +126,7 @@ export function OriginalLine({
         </p>
       )}
       {selectedWord && (
-        <>
+        <div ref={panelRef}>
           <div className="obs-text-original__bridge" aria-hidden="true">
             <span className="obs-text-original__bridge-rule" />
             <span className="obs-text-original__bridge-mark" />
@@ -127,7 +137,7 @@ export function OriginalLine({
             semanticRangeNote={passage.semanticRangeNote}
             onClose={() => onSelect(null)}
           />
-        </>
+        </div>
       )}
     </div>
   );

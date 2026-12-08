@@ -9,7 +9,7 @@ import {
   getStructureSections,
 } from "@/lib/content";
 import { getInvestigations } from "@/lib/observatory/investigations";
-import { getGrowingIdeas } from "@/lib/observatory/growing-ideas-data";
+import { getPublicGrowingIdeas } from "@/lib/observatory/growing-ideas-data";
 import { getAllVisitorObservations } from "@/lib/observatory/visitor-observations.server";
 import { getReadyPassageSlugs } from "@/lib/observatory/the-text";
 import { THREAD_IDS, threadHref } from "@/lib/threads";
@@ -122,7 +122,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
   );
 
-  const growing = getGrowingIdeas().map((g) =>
+  const growing = getPublicGrowingIdeas().map((g) =>
     entry(`/observatory/growing/${g.slug}`, {
       changeFrequency: "weekly",
       priority: 0.6,

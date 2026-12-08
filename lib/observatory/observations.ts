@@ -49,8 +49,13 @@ export interface Observation {
   returningWords?: string[];
   visibility: ObservationVisibility;
   provenance: ObservationProvenance;
-  /** Human-readable provenance for integrity audits */
+  /**
+   * Human-readable provenance for integrity audits.
+   * Kept off the journal. Visitors see observationCredit() instead.
+   */
   source?: string;
+  /** Verified work this note comes from. Omit when there is no such work. */
+  work?: { title: string; href: string };
 }
 
 /**
@@ -59,11 +64,16 @@ export interface Observation {
  * Sources:
  * - User-approved fragments (2026-08-11 session)
  * - Exact sentences from published constraint essay (e1 / Medium)
+ *
+ * A new public note needs: body, visibility, provenance, and source.
+ * Set noticedAt only when that source already establishes an ISO date.
+ * Set work only when the note is drawn from an existing titled piece.
  */
 export const OBSERVATIONS: Observation[] = [
   {
     id: "obs-action-layer",
     body: "The more powerful the action layer becomes, the more accurate the perception and judgment layers have to be.",
+    noticedAt: "2026-08-11",
     timesSeen: 1,
     status: "open",
     form: "fragment",
@@ -74,6 +84,7 @@ export const OBSERVATIONS: Observation[] = [
   {
     id: "obs-power-discernment",
     body: "Power does not reduce the need for discernment. Power multiplies the consequences of its absence.",
+    noticedAt: "2026-08-11",
     timesSeen: 1,
     status: "open",
     form: "fragment",
@@ -84,6 +95,8 @@ export const OBSERVATIONS: Observation[] = [
   {
     id: "obs-heart-authority",
     body: "For most of my life, I assumed important things required a central authority issuing instructions. A boss. A leader. A brain. Something in charge.\n\nThen I learned that the heart does not wait for permission from the brain to beat.",
+    // Atlas essay e1 publishedAt. Not a separate journal session.
+    noticedAt: "2026-06-24",
     timesSeen: 1,
     status: "open",
     form: "quote",
@@ -91,6 +104,10 @@ export const OBSERVATIONS: Observation[] = [
     provenance: "chelsea",
     source:
       "atlas essay e1 / constraint-is-not-the-opposite-of-freedom (exact consecutive sentences; Medium-published)",
+    work: {
+      title: "Constraint Is Not the Opposite of Freedom",
+      href: "/essays/constraint-is-not-the-opposite-of-freedom",
+    },
   },
 ];
 
@@ -157,4 +174,19 @@ export function observationWhen(o: Observation): string | undefined {
   }
   // Reject approximate yyyy-mm aesthetic dates — unknown is better
   return undefined;
+}
+
+/** Visitor credit. Provenance strings stay on the record and off the page. */
+export function observationCredit(o: Observation): {
+  when?: string;
+  author?: string;
+  workTitle?: string;
+  workHref?: string;
+} {
+  return {
+    when: observationWhen(o),
+    author: o.provenance === "chelsea" ? "Chelsea M. Thacker" : undefined,
+    workTitle: o.work?.title,
+    workHref: o.work?.href,
+  };
 }

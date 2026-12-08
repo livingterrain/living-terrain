@@ -1,7 +1,29 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 07.2 living Observatory — local)  
+**Last updated:** 2026-12-08 (Sprint 07 release preparation — local, not pushed)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 07 release preparation (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-terrain-editorial-sprint07` fast-forwarded onto local `main`; `origin/main` unchanged |
+| Rollback | tag `checkpoint/pre-sprint-07-prod` on production `main` before the merge |
+| Forming investigations | Four records kept internally. Hidden from Observatory, growing routes, search, and the sitemap. Not dissolved. |
+| The Text | “Read from here” and “Evidence and reasoning” use stronger contrast and larger controls. |
+| Not done | Push, deploy, Sprint 08 |
+
+### Sprint 07.3 — The Scholarly Sanctuary (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-terrain-editorial-sprint07` |
+| Checkpoint before this work | `969a403` · tag `checkpoint/sprint-07.2-observatory` |
+| Report | `docs/references/sprint-07/SPRINT_07_3.md` |
+| Observatory | Editorial instrument folio for The Text. Field journal credits use verified dates and “Chelsea M. Thacker.” Forming investigations reviewed, not changed. |
+| The Text | Study image, catalogue folios, original language before English, Listen in the manuscript, “Evidence and reasoning.” |
+| Not done | Celestial Terrain, Living Body, concept graph, push, deploy |
+| Verification | `tsc`, lint, production build, Thread checks pass. Click-through 10/10. Preview http://127.0.0.1:3001 |
 
 ### Sprint 07.2 — The Living Observatory (local, not pushed)
 

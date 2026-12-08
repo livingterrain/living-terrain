@@ -134,7 +134,7 @@ export function ObservatoryHub({
         </ul>
       </motion.section>
 
-      {/* Growing Ideas */}
+      {growingIdeas.length > 0 && (
       <motion.section {...fade(0.16)} className="mt-24" aria-labelledby="obs-growing">
         <ObservatoryCollectionDivider label="Growing Ideas" />
         <p
@@ -166,6 +166,7 @@ export function ObservatoryHub({
           ))}
         </ul>
       </motion.section>
+      )}
 
       {/* Quiet observation — secondary, not social */}
       <motion.section

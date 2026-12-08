@@ -17,6 +17,7 @@ const MATURATION_LABEL: Record<GrowingMaturity, string> = {
 };
 
 export function ObservatoryGrowingLights({ lights }: ObservatoryGrowingLightsProps) {
+  if (lights.length === 0) return null;
   return (
     <ObservatoryEmergence minHeight="min-h-[80vh] sm:min-h-[105vh]" delay={0.1}>
       <div className="obs-universe-growing mx-auto w-full max-w-2xl">

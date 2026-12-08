@@ -26,6 +26,7 @@ export default function robots(): MetadataRoute.Robots {
           "/observatory/proto",
           "/observatory/threads",
           "/observatory/q/",
+          "/observatory/growing",
         ],
       },
     ],

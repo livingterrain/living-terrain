@@ -4,7 +4,6 @@ import { withCanonical } from "@/lib/seo";
 import { Container } from "@/components/layout/Container";
 import { Room } from "@/components/environment";
 import {
-  InstrumentListen,
   PassageExperience,
   PassageSpeechProvider,
 } from "@/components/observatory/the-text";
@@ -41,14 +40,6 @@ export default async function PassagePage({ params }: Props) {
   return (
     <Room kind="observatory">
       <PassageSpeechProvider passage={passage}>
-        <InstrumentListen
-          reading={{
-            id: passage.id,
-            reference: passage.reference,
-            englishText: passage.englishPrimary.text,
-            englishLabel: passage.englishPrimary.label,
-          }}
-        />
         <section className="obs-bench obs-bench--instrument">
           <Container className="max-w-[76rem]">
             <PassageExperience passage={passage} />

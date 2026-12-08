@@ -14,6 +14,7 @@ export {
   getObservationsByIds,
   observationCue,
   observationWhen,
+  observationCredit,
 } from "./observations";
 
 export type {

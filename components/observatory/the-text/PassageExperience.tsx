@@ -14,6 +14,7 @@ import type { PassageSpeechSectionId } from "@/lib/observatory/the-text/build-pa
 import { EvidenceInspect } from "./EvidenceInspect";
 import { OriginalLine, useSelectedWord } from "./OriginalLine";
 import { PassageSpeechUnlock } from "./PassageSpeechProvider";
+import { InstrumentListen } from "./InstrumentListen";
 import { SectionReadControl } from "./SectionReadControl";
 import { TranslationCompare } from "./TranslationCompare";
 import "@/components/observatory/observatory-studio.css";
@@ -163,10 +164,30 @@ export function PassageExperience({ passage }: { passage: Passage }) {
 
       <div className="obs-study">
         <section className="obs-study__manuscript" aria-labelledby="obs-text-english">
-          <h1 id="obs-text-english" className="obs-study__ref">
-            {passage.reference}
-          </h1>
-          <p className="obs-study__passage-meta">{passage.themes.join(" · ")}</p>
+          <div className="obs-study__head">
+            <div>
+              <h1 id="obs-text-english" className="obs-study__ref">
+                {passage.reference}
+              </h1>
+              <p className="obs-study__passage-meta">{passage.themes.join(" · ")}</p>
+            </div>
+            <div className="obs-study__controls">
+              <SectionReadControl sectionId="text" />
+              <InstrumentListen
+                reading={{
+                  id: passage.id,
+                  reference: passage.reference,
+                  englishText: passage.englishPrimary.text,
+                  englishLabel: passage.englishPrimary.label,
+                }}
+              />
+            </div>
+          </div>
+          <OriginalLine
+            passage={passage}
+            selectedId={selectedId}
+            onSelect={setSelectedId}
+          />
           <blockquote className="obs-study__english">
             {passage.englishPrimary.text}
           </blockquote>
@@ -175,14 +196,6 @@ export function PassageExperience({ passage }: { passage: Passage }) {
             {" · "}
             {passage.englishPrimary.attribution}
           </p>
-          <div className="obs-study__read">
-            <SectionReadControl sectionId="text" />
-          </div>
-          <OriginalLine
-            passage={passage}
-            selectedId={selectedId}
-            onSelect={setSelectedId}
-          />
         </section>
 
         <div>
@@ -250,7 +263,7 @@ export function PassageExperience({ passage }: { passage: Passage }) {
 function LanguageLayer({ passage }: { passage: Passage }) {
   return (
     <>
-      <p className="obs-study__whisper">Linguistic evidence</p>
+      <p className="obs-study__stratum">Linguistic evidence</p>
       <ul>
         {passage.sections.languageNotes.map((note) => (
           <li key={note.id} className="obs-study__block">
@@ -273,7 +286,7 @@ function TranslationLayer({
 }) {
   return (
     <>
-      <p className="obs-study__whisper">Translation choices</p>
+      <p className="obs-study__stratum">Translation choices</p>
       {passage.translationFraming && <p>{passage.translationFraming}</p>}
       <TranslationCompare
         translations={translations}
@@ -290,7 +303,7 @@ function TranslationLayer({
 function ContextLayer({ passage }: { passage: Passage }) {
   return (
     <>
-      <p className="obs-study__whisper">Historical and literary setting</p>
+      <p className="obs-study__stratum">Historical and literary setting</p>
       {passage.sections.context.map((block) => (
         <div key={block.title} className="obs-study__block">
           <h3>{block.title}</h3>

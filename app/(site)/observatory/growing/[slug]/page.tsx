@@ -4,7 +4,7 @@ import { withCanonical } from "@/lib/seo";
 import { SanctuaryReadingShell } from "@/components/sanctuary";
 import {
   getGrowingIdeaBySlug,
-  getGrowingIdeas,
+  getPublicGrowingIdeas,
   growingMaturityLabel,
 } from "@/lib/observatory/growing-ideas-data";
 
@@ -18,14 +18,16 @@ interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
-  return getGrowingIdeas().map((g) => ({ slug: g.slug }));
+  return getPublicGrowingIdeas().map((g) => ({ slug: g.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const idea = getGrowingIdeaBySlug(slug);
-  if (!idea) return { title: "Growing Idea Not Found" };
+  if (!idea || idea.discovery !== "public") return { title: "Growing Idea Not Found" };
   return withCanonical(`/observatory/growing/${slug}`, {
     title: idea.title,
     description: idea.body ?? "An idea still becoming.",
@@ -35,7 +37,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function GrowingIdeaPage({ params }: PageProps) {
   const { slug } = await params;
   const idea = getGrowingIdeaBySlug(slug);
-  if (!idea) notFound();
+  if (!idea || idea.discovery !== "public") notFound();
 
   return (
     <SanctuaryReadingShell
