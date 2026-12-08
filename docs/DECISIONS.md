@@ -113,7 +113,7 @@ The Text’s study image is an atmospheric illustration with a blank page, share
 
 ### A31 — Sprint 08 Celestial Terrain vertical slice
 **Source:** Human instruction (2026-12-08), Sprint 08.  
-Instrument 02 lives in the Observatory at `/observatory/celestial-terrain`. The opening copy is the supplied entrance. Calculations use Astronomy Engine at local noon for an explicitly labeled example location (Greenwich or Sydney), never an inferred visitor position. One phenomenon, light and darkness, carries classified evidence. The Observed Life layer has a record type and is not shown. Visual Maps stay retired. The Atlas is not redesigned. The slice is local and awaits creative review.
+Instrument 02 lives in the Observatory at `/observatory/celestial-terrain`. The opening copy is the supplied entrance. The slice calculated Astronomy Engine at local noon for an explicitly labeled example location (Greenwich or Sydney), never an inferred visitor position. Sprint 08.1, still before review, replaces that noon-only example with an observation location and an editable local time (D5). One phenomenon, light and darkness, carries classified evidence. The Observed Life layer has a record type and is not shown. Visual Maps stay retired. The Atlas is not redesigned. The slice is local and awaits creative review.
 
 ### A30 — Sprint 07 release: withhold unsubstantiated forming investigations
 **Source:** Human instruction (2026-12-08), creative review of Sprint 07.3 approved.  
@@ -148,7 +148,7 @@ Computed depth-for-reports and visitor-visible inspect whispers — not recommen
 
 ### D5 — Build The Celestial Terrain
 **Source:** A27 (2026-12-07). Updated 2026-12-08, Sprint 08.  
-A vertical slice is built locally on `feature/celestial-terrain-sprint08` and is waiting on creative review before it is extended. Connections stay with Time / emergence and Meaning / orientation. No new territory. Not pushed.
+The vertical slice is checkpointed at `5131f96` (`checkpoint/sprint-08-celestial-terrain`). Sprint 08.1 rebuilds the instrument on that branch: engraved plate, time toolbar, earthly cycles, and a deeper interpreted sky. Before review, the location control becomes an observation instrument: searchable places, featured Greenwich and Sydney, typed coordinates, editable local time, Today and Now. A position is read only after “Use my location,” stays on the page, and is not stored. Place names are matched on this site from a GeoNames cities500 index that is not loaded with the first page; the typed name is not stored, and coordinates are not part of that request. A nearby name after an explicit device position uses map cells, not the exact coordinates. Time-zone lookup stays in the browser. Polar day is 24 hours and polar night is 0 hours. The plate remains the geocentric ecliptic; daylight, sunrise, sunset, and altitude belong to the place. Connections stay with Time / emergence and Meaning / orientation. No new territory. Not pushed. Awaiting creative review.
 
 ---
 

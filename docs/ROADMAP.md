@@ -171,11 +171,11 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M18 — Sprint 08 Celestial Terrain vertical slice · **Ready for review** (local, not pushed)
+### M18 — Sprint 08 Celestial Terrain · **Ready for review** (local, not pushed)
 
-**Evidence:** `docs/references/sprint-08/SPRINT_08_REPORT.md` on `feature/celestial-terrain-sprint08`.  
-**Includes:** Instrument 02, calculated sky, light-and-darkness investigation, Observatory folio.  
-**Not included:** Push, deploy, further phenomena, Observed Life entries, Visual Maps restore, Atlas redesign.
+**Evidence:** `docs/references/sprint-08/SPRINT_08_REPORT.md` and `SPRINT_08_1.md` on `feature/celestial-terrain-sprint08`. Checkpoint `5131f96`.  
+**Includes:** Instrument 02, calculated sky, engraved plate, observation location and local time, earthly cycles, light-and-darkness investigation.  
+**Not included:** Push, deploy, Observed Life entries, Visual Maps restore, Atlas redesign.
 
 ---
 

@@ -46,7 +46,8 @@ async function run(engine, browserType, contextOptions, prefix) {
     const text = await page.locator("body").innerText();
     assert.match(text, /How do we inhabit the cycles of the world around us/);
     assert.match(text, /Observe the sky\. Follow its rhythms\./);
-    assert.match(text, /Example location, not your position/);
+    assert.match(text, /Observation location/i);
+    assert.match(text, /not your position/);
     assert.equal(await page.locator(".celestial-entrance__plate img").count(), 1);
     assert.doesNotMatch(text, /Observed Life|Visual Maps/);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -61,7 +62,7 @@ async function run(engine, browserType, contextOptions, prefix) {
     assert.match(text, /Northern astronomical season: Summer/);
     assert.match(text, /Southern astronomical season: Winter/);
     const greenwich = text.match(/Daylight at Royal Observatory, Greenwich: ([0-9]+)h/);
-    await page.locator("select").selectOption("sydney");
+    await page.getByRole("button", { name: "Sydney Observatory" }).click();
     await settle(page, 200);
     text = await page.locator("body").innerText();
     assert.match(text, /Sydney Observatory/);
@@ -72,11 +73,11 @@ async function run(engine, browserType, contextOptions, prefix) {
     assert.ok(greenwich && sydney && Number(greenwich[1]) > Number(sydney[1]), `${greenwich} vs ${sydney}`);
     await page.getByRole("button", { name: /Moon, ecliptic longitude/i }).click();
     text = await page.locator("body").innerText();
-    assert.match(text, /A separate lunar investigation is not part of this slice/);
+    assert.match(text, /schematic of that illumination/i);
     await page.getByRole("tab", { name: "The Living World" }).click();
     assert.match(await page.locator("body").innerText(), /Photoperiod in plants/);
     assert.match(await page.locator("body").innerText(), /Moon/);
-    const venus = page.getByRole("button", { name: /^Venus / });
+    const venus = page.locator(".celestial-list").getByRole("button", { name: /^Venus / });
     await venus.focus();
     await page.keyboard.press("Enter");
     assert.match(await page.locator(".celestial-object h3").innerText(), /^Venus$/);

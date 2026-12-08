@@ -1,7 +1,9 @@
 import {
   Body,
   Ecliptic,
+  Equator,
   GeoVector,
+  Horizon,
   Illumination,
   MoonPhase,
   Observer,
@@ -10,8 +12,15 @@ import {
   SunPosition,
   type SeasonInfo,
 } from "astronomy-engine";
-import type { ExampleLocation } from "./locations";
-import { formatUtc, zonedMidnight, zonedNoon } from "./time";
+import type { ObserverPlace } from "./locations";
+import {
+  formatUtc,
+  isCivilDate,
+  resolveLocalTime,
+  zonedMidnight,
+  zonedNoon,
+  type LocalTimeResolution,
+} from "./time";
 
 export type SkyBodyId =
   | "Sun"
@@ -26,8 +35,11 @@ export type SkyBodyId =
 
 export interface SkyBody {
   id: SkyBodyId;
+  /** Apparent geocentric ecliptic longitude. Independent of the observer. */
   longitude: number;
-  /** Drawn on the plate. Uranus and Neptune stay in the text list. */
+  /** Topocentric altitude at the observation location. Not drawn on the plate. */
+  altitude: number | null;
+  /** Every calculated body is drawn on the ecliptic. The flag remains for the plate. */
   drawn: boolean;
 }
 
@@ -48,7 +60,9 @@ export interface SeasonMark {
 
 export interface SkyMoment {
   civilDate: string;
+  localTime: string;
   timeZone: string;
+  timeStatus: LocalTimeResolution["kind"];
   instant: Date;
   instantUtc: string;
   sunLongitude: number;
@@ -61,16 +75,6 @@ export interface SkyMoment {
   daylight: Daylight;
   nextSeason: SeasonMark;
 }
-
-const DRAWN = new Set<SkyBodyId>([
-  "Sun",
-  "Moon",
-  "Mercury",
-  "Venus",
-  "Mars",
-  "Jupiter",
-  "Saturn",
-]);
 
 const BODY_ENUM: Record<SkyBodyId, Body> = {
   Sun: Body.Sun,
@@ -185,20 +189,66 @@ export function nextSeasonMark(instant: Date): SeasonMark {
   return upcoming[0];
 }
 
-export function daylightFor(
-  location: Pick<ExampleLocation, "latitude" | "longitude" | "elevationMeters" | "timeZone">,
-  civilDate: string,
-): Daylight {
-  const observer = new Observer(location.latitude, location.longitude, location.elevationMeters);
+function onEarth(location: ObserverPlace): boolean {
+  return (
+    Number.isFinite(location.latitude) &&
+    Number.isFinite(location.longitude) &&
+    location.latitude >= -90 &&
+    location.latitude <= 90 &&
+    location.longitude >= -180 &&
+    location.longitude <= 180
+  );
+}
+
+function observerFor(location: ObserverPlace): Observer {
+  return new Observer(location.latitude, location.longitude, location.elevationMeters);
+}
+
+/** Topocentric altitude in degrees. Null when the place cannot be observed. */
+export function localAltitude(id: SkyBodyId, instant: Date, location: ObserverPlace): number | null {
+  if (!onEarth(location)) return null;
+  try {
+    const observer = observerFor(location);
+    const equatorial = Equator(BODY_ENUM[id], instant, observer, true, true);
+    return Horizon(instant, observer, equatorial.ra, equatorial.dec, "normal").altitude;
+  } catch {
+    return null;
+  }
+}
+
+export function daylightFor(location: ObserverPlace, civilDate: string): Daylight {
+  if (!onEarth(location)) {
+    return {
+      riseUtc: null,
+      setUtc: null,
+      hours: null,
+      note: "These coordinates are outside the Earth. No daylight is calculated.",
+    };
+  }
+  const observer = observerFor(location);
   const start = zonedMidnight(civilDate, location.timeZone);
   const rise = SearchRiseSet(Body.Sun, observer, +1, start, 1);
   const set = SearchRiseSet(Body.Sun, observer, -1, start, 1);
   if (!rise || !set) {
+    const noonAlt = localAltitude("Sun", zonedNoon(civilDate, location.timeZone), location);
+    const nightAlt = localAltitude("Sun", start, location);
+    let hours: number | null = null;
+    let note =
+      "This civil day does not contain both a sunrise and a sunset. No duration is invented.";
+    if (!rise && !set && noonAlt != null && nightAlt != null) {
+      if (noonAlt > 0 && nightAlt > 0) {
+        hours = 24;
+        note = "Polar day. The Sun stays above the horizon for the full 24 hours, so this day has no sunrise or sunset.";
+      } else if (noonAlt < 0 && nightAlt < 0) {
+        hours = 0;
+        note = "Polar night. The Sun stays below the horizon, so daylight is 0 hours.";
+      }
+    }
     return {
       riseUtc: rise ? rise.date.toISOString() : null,
       setUtc: set ? set.date.toISOString() : null,
-      hours: null,
-      note: "No sunrise and sunset both fall inside this civil day at the example location. Near a pole the Sun can stay up or stay down. No duration is invented for that day.",
+      hours,
+      note,
     };
   }
   const riseMs = rise.date.getTime();
@@ -208,23 +258,41 @@ export function daylightFor(
     riseUtc: rise.date.toISOString(),
     setUtc: set.date.toISOString(),
     hours,
-    note: "Topocentric rise and set of the Sun's center for this example location, using Astronomy Engine's standard refraction.",
+    note: "Sunrise and sunset for this location. The Sun’s center, with standard refraction.",
   };
 }
 
-export function skyAt(location: ExampleLocation, civilDate: string): SkyMoment {
-  const instant = zonedNoon(civilDate, location.timeZone);
+export function skyAt(
+  location: ObserverPlace,
+  civilDate: string,
+  localTime = "12:00",
+  ambiguity: "earlier" | "later" = "earlier",
+): SkyMoment {
+  const resolved = resolveLocalTime(civilDate, localTime, location.timeZone);
+  const instant =
+    resolved.kind === "exact"
+      ? resolved.instant
+      : resolved.kind === "ambiguous"
+        ? ambiguity === "later"
+          ? resolved.later
+          : resolved.earlier
+        : resolved.kind === "skipped"
+          ? resolved.instant
+          : zonedNoon(isCivilDate(civilDate) ? civilDate : "2000-01-01", location.timeZone);
   const sunLongitude = eclipticLongitude("Sun", instant);
   const seasons = seasonsFromSun(sunLongitude);
   const bodies: SkyBody[] = (Object.keys(BODY_ENUM) as SkyBodyId[]).map((id) => ({
     id,
     longitude: id === "Sun" ? sunLongitude : eclipticLongitude(id, instant),
-    drawn: DRAWN.has(id),
+    altitude: localAltitude(id, instant, location),
+    drawn: true,
   }));
   const moonPhaseAngle = normalizeDegrees(MoonPhase(instant));
   return {
     civilDate,
+    localTime,
     timeZone: location.timeZone,
+    timeStatus: resolved.kind,
     instant,
     instantUtc: formatUtc(instant),
     sunLongitude,

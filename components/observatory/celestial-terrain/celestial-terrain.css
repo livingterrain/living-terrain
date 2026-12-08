@@ -51,18 +51,27 @@
   object-position: center 45%;
 }
 
-.celestial-moment {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  align-items: end;
-  margin: 0 0 1rem;
+.celestial-toolbar {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 50%, transparent);
+  background: color-mix(in srgb, #0b1220 55%, transparent);
 }
 
-.celestial-moment label {
+.celestial-toolbar__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.65rem;
+  align-items: end;
+}
+
+.celestial-toolbar label,
+.celestial-timeline {
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  gap: 0.28rem;
   font-family: var(--sanctuary-label);
   font-size: 0.66rem;
   letter-spacing: 0.12em;
@@ -70,12 +79,13 @@
   color: var(--sanctuary-gold-soft);
 }
 
-.celestial-moment input,
-.celestial-moment select {
-  min-height: 2.75rem;
-  padding: 0.35rem 0.6rem;
+.celestial-toolbar input[type="date"],
+.celestial-toolbar input[type="time"],
+.celestial-toolbar input[type="text"] {
+  min-height: 2.05rem;
+  padding: 0.2rem 0.45rem;
   font-family: var(--sanctuary-reading);
-  font-size: 1rem;
+  font-size: 0.95rem;
   letter-spacing: 0;
   text-transform: none;
   color: #1c241e;
@@ -83,10 +93,8 @@
   border: 1px solid var(--sanctuary-gold);
 }
 
-.celestial-moment button,
 .celestial-tabs button,
 .celestial-evidence summary,
-.celestial-plate__mark,
 .celestial-list button {
   min-height: 2.75rem;
   font-family: var(--sanctuary-label);
@@ -95,20 +103,218 @@
   cursor: pointer;
 }
 
-.celestial-moment button {
-  padding: 0.4rem 0.8rem;
+.celestial-toolbar button {
+  min-height: 2.05rem;
+  padding: 0.2rem 0.55rem;
+  font-family: var(--sanctuary-label);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
   color: var(--sanctuary-cream);
   background: transparent;
   border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 75%, var(--sanctuary-cream));
 }
 
-.celestial-moment button:focus-visible,
+.celestial-toolbar button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--sanctuary-gold) 24%, transparent);
+}
+
+.celestial-place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.4rem 0.5rem;
+  position: relative;
+}
+
+.celestial-place__search {
+  position: relative;
+  min-width: 11rem;
+}
+
+.celestial-place input[inputmode="decimal"] {
+  width: 6.2rem;
+}
+
+.celestial-suggest {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 0.15rem);
+  left: 0;
+  min-width: 18rem;
+  max-height: 14rem;
+  margin: 0;
+  padding: 0.15rem 0;
+  list-style: none;
+  overflow: auto;
+  background: var(--sanctuary-parchment);
+  border: 1px solid var(--sanctuary-gold);
+}
+
+.celestial-suggest button {
+  width: 100%;
+  min-height: 2rem;
+  padding: 0.3rem 0.6rem;
+  color: #1c241e;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--sanctuary-reading);
+  font-size: 0.95rem;
+}
+
+.celestial-suggest button[aria-selected="true"] {
+  background: color-mix(in srgb, var(--sanctuary-gold) 30%, white);
+}
+
+.celestial-suggest--empty {
+  width: max-content;
+  max-width: min(22rem, 80vw);
+  padding: 0.45rem 0.6rem;
+  color: #1c241e;
+  font-family: var(--sanctuary-reading);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.celestial-toolbar__note {
+  flex-basis: 100%;
+  margin: 0;
+  font-family: var(--sanctuary-reading);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--sanctuary-cream);
+}
+
+.celestial-ambiguity {
+  display: inline-flex;
+  gap: 0.35rem;
+  margin-left: 0.55rem;
+}
+
+.celestial-toolbar button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.celestial-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.55rem;
+  margin: 0;
+  padding: 0.2rem 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--sanctuary-gold) 45%, transparent);
+}
+
+.celestial-steps legend {
+  padding: 0 0.25rem;
+  font-family: var(--sanctuary-label);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sanctuary-gold-soft);
+}
+
+.celestial-steps label {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.62rem;
+}
+
+.celestial-timeline input[type="range"] {
+  width: 100%;
+  accent-color: #b8975a;
+  min-height: 1.4rem;
+}
+
+.celestial-toolbar button:focus-visible,
+.celestial-toolbar input:focus-visible,
 .celestial-tabs button:focus-visible,
 .celestial-plate__mark:focus-visible,
 .celestial-list button:focus-visible,
 .celestial-evidence summary:focus-visible {
   outline: 2px solid var(--sanctuary-gold);
   outline-offset: 2px;
+}
+
+.celestial-reference {
+  max-width: 46rem;
+  margin: 0 0 1.25rem;
+  color: color-mix(in srgb, var(--sanctuary-cream) 88%, white);
+}
+
+.celestial-reference p {
+  margin: 0.25rem 0;
+}
+
+.celestial-reference__place {
+  font-family: var(--sanctuary-reading);
+  font-size: 1.15rem;
+  color: var(--sanctuary-cream);
+}
+
+.celestial-reference__utc {
+  margin-left: 0.85rem;
+}
+
+.celestial-bench {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.celestial-glyph {
+  width: 1.05rem;
+  height: 1.05rem;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: 0 0 auto;
+}
+
+.celestial-cycles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.celestial-cycle {
+  margin: 0;
+}
+
+.celestial-cycle svg {
+  width: 6.5rem;
+  height: auto;
+  display: block;
+}
+
+.celestial-cycle figcaption .celestial-kicker {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.celestial-cycle--wide svg {
+  width: min(100%, 16rem);
+}
+
+.celestial-cycle figcaption {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.celestial-object h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.15rem 0 0.35rem;
 }
 
 .celestial-conventions {
@@ -126,31 +332,51 @@
 }
 
 .celestial-plate {
-  position: relative;
-  width: min(100%, 28rem);
+  width: min(100%, 40rem);
   margin: 0 auto;
+}
+
+.celestial-plate__field {
+  position: relative;
+  width: 100%;
   aspect-ratio: 1;
 }
 
-.celestial-plate svg {
+.celestial-plate__field > svg {
   width: 100%;
   height: 100%;
+  display: block;
+}
+
+.celestial-plate__legend {
+  margin: 0.75rem 0 0;
+  line-height: 1.5;
 }
 
 .celestial-plate__mark {
   position: absolute;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 1.35rem;
+  height: 1.35rem;
   padding: 0;
+  display: grid;
+  place-items: center;
   transform: translate(-50%, -50%);
   color: #1c241e;
   background: var(--sanctuary-parchment);
   border: 1px solid var(--sanctuary-gold);
   border-radius: 999px;
+  z-index: 1;
+  transition: background-color 160ms ease;
 }
 
 .celestial-plate__mark[aria-pressed="true"] {
   background: var(--sanctuary-gold);
+  z-index: 2;
+}
+
+.celestial-plate__mark .celestial-glyph {
+  width: 0.85rem;
+  height: 0.85rem;
 }
 
 .celestial-list {
@@ -163,6 +389,9 @@
 }
 
 .celestial-list button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   padding: 0.35rem 0.7rem;
   color: var(--sanctuary-cream);
   background: transparent;
@@ -203,10 +432,14 @@
   line-height: 1.55;
 }
 
+.celestial-reading {
+  max-width: 40rem;
+}
+
 .celestial-object {
-  margin-top: 1rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid color-mix(in srgb, var(--sanctuary-gold) 45%, transparent);
+  margin: 0 0 1.15rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--sanctuary-gold) 45%, transparent);
 }
 
 .celestial-evidence {
@@ -262,8 +495,20 @@
     min-height: 100%;
   }
 
-  .celestial-study {
-    grid-template-columns: minmax(16rem, 28rem) minmax(0, 1fr);
+  .celestial-bench {
+    grid-template-columns: minmax(22rem, 38rem) minmax(0, 1fr);
     align-items: start;
+  }
+
+  .celestial-cycles {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .celestial-plate__mark,
+  .celestial-toolbar button,
+  .celestial-cycle {
+    transition: none;
   }
 }

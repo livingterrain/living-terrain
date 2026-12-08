@@ -70,6 +70,29 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     ],
   },
   {
+    id: "migration",
+    kind: "established-mechanism",
+    title: "Day length and migratory birds",
+    statement:
+      "William Rowan reported that juncos kept through a Canadian winter, and given an artificially lengthening day, showed gonadal recrudescence, while birds left on the shortening natural day were the comparison. He connected that change with the migratory and reproductive cycle of those birds. The report is about those birds. It does not describe a human body, and a chosen date does not apply it to anyone.",
+    sources: [
+      {
+        id: "rowan-1925",
+        label: "Rowan, 1925",
+        detail:
+          "W. Rowan, “Relation of Light to Bird Migration and Developmental Changes,” Nature 115 (1925): 494–495. https://doi.org/10.1038/115494b0",
+        href: "https://doi.org/10.1038/115494b0",
+      },
+      {
+        id: "rowan-1927",
+        label: "Rowan, 1927",
+        detail:
+          "W. Rowan, “Migration and Reproductive Rhythm in Birds,” Nature 119 (1927): 351–352. The letter describes the repeated junco experiment and refers to the 1925 account. https://doi.org/10.1038/119351c0",
+        href: "https://doi.org/10.1038/119351c0",
+      },
+    ],
+  },
+  {
     id: "genesis-light",
     kind: "historical",
     title: "Light and darkness in Genesis 1",
@@ -85,6 +108,61 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
     ],
   },
   {
+    id: "babylonian-signs",
+    kind: "historical",
+    title: "Babylonian signs and constellations",
+    statement:
+      "Fifth-century BCE cuneiform diaries and horoscopes give planetary positions by zodiacal sign. Francesca Rochberg places the twelve equal signs, distinguished from the constellations whose names they kept and normed by fixed stars, in that century. The sectors drawn on this plate are the later tropical count from the March equinox. The two conventions are not the same. Neither is a map of the stars, and neither is offered as a cause of events.",
+    sources: [
+      {
+        id: "rochberg-2004",
+        label: "Rochberg, 2004",
+        detail:
+          "Francesca Rochberg, The Heavenly Writing: Divination, Horoscopy, and Astronomy in Mesopotamian Culture (Cambridge University Press, 2004), 126–131.",
+      },
+      {
+        id: "rochberg-1998",
+        label: "Rochberg, 1998",
+        detail:
+          "Francesca Rochberg, Babylonian Horoscopes (American Philosophical Society, 1998). Early evidence includes fifth-century astronomical diaries and horoscopes dated 410 BCE.",
+      },
+    ],
+  },
+  {
+    id: "hebrew-seasons",
+    kind: "historical",
+    title: "Hebrew seasons and appointed times",
+    statement:
+      "Psalm 104:19 says the Moon was made to mark the seasons, and that the Sun knows its time of setting. Leviticus 23 appoints festivals by a lunisolar calendar and by harvest. These are attributed understandings of celestial and agricultural time. They are not a measurement of the selected date, and they are not a biological mechanism.",
+    sources: [
+      {
+        id: "psalm-104",
+        label: "Psalm 104:19",
+        detail: "Hebrew Bible, Psalm 104:19. Attributed scriptural interpretation.",
+      },
+      {
+        id: "leviticus-23",
+        label: "Leviticus 23",
+        detail: "Hebrew Bible, Leviticus 23. Appointed times tied to the lunisolar year and to harvest.",
+      },
+    ],
+  },
+  {
+    id: "hesiod-pleiades",
+    kind: "historical",
+    title: "An agricultural stellar calendar",
+    statement:
+      "Hesiod’s Works and Days tells the farmer to harvest when the Pleiades rise and to plough when they set. That is an agricultural use of a stellar calendar. This instrument does not calculate those risings, and the instruction is not a law of plant physiology.",
+    sources: [
+      {
+        id: "hesiod",
+        label: "Hesiod, Works and Days",
+        detail:
+          "Hesiod, Works and Days, the instruction on the Pleiades and the farmer’s year. Attributed ancient agricultural practice.",
+      },
+    ],
+  },
+  {
     id: "tropical-convention",
     kind: "symbolic",
     title: "A tropical coordinate convention",
@@ -96,6 +174,21 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
         label: "Ptolemy, Tetrabiblos",
         detail:
           "Claudius Ptolemy, Tetrabiblos, 2nd century. Attributed historical cosmology and interpretation, distinct from the measured ecliptic longitude.",
+      },
+    ],
+  },
+  {
+    id: "planetary-qualities",
+    kind: "symbolic",
+    title: "Planetary qualities in the Tetrabiblos",
+    statement:
+      "Ptolemy’s Tetrabiblos treats the bodies known in his century — Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon — as bearers of qualities used in interpretation. Uranus and Neptune were not part of that tradition. A quality attributed by the text is not a measured effect of the calculated longitude.",
+    sources: [
+      {
+        id: "ptolemy-planets",
+        label: "Ptolemy, Tetrabiblos",
+        detail:
+          "Claudius Ptolemy, Tetrabiblos, 2nd century. Symbolic attribution, kept apart from the geocentric longitudes on the plate.",
       },
     ],
   },
@@ -117,7 +210,7 @@ export function daylightClaim(sky: SkyMoment, locationName: string): EvidenceCla
   return {
     id: "daylight",
     kind: "calculated",
-    title: "Daylight at the example location",
+    title: "Daylight at this location",
     statement: duration,
     sources: [
       {
