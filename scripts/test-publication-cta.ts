@@ -4,6 +4,7 @@
  */
 
 import assert from "node:assert/strict";
+import { getEssayBySlug } from "../lib/content";
 import {
   getEssayPublicationCta,
   getEssayPublicationHref,
@@ -169,6 +170,40 @@ check("CTA labels reflect actual destination", () => {
   assert.ok(!sub.readLabel?.includes("Medium"));
   assert.ok(med.readLabel?.includes("Medium"));
   assert.ok(!med.readLabel?.includes("Substack"));
+});
+
+check("e66 same-work: Substack CTA, Medium metadata and route kept", () => {
+  const e = getEssayBySlug("the-signal-everyone-is-trying-to-replace");
+  assert.ok(e);
+  assert.equal(e.publishedAt, "2026-02-01");
+  assert.equal(
+    e.mediumUrl,
+    "https://medium.com/illumination/the-signal-everyone-is-trying-to-replace-bfc37e778ace",
+  );
+  const cta = getEssayPublicationCta(e);
+  assert.equal(
+    cta.href,
+    "https://livingterrain.substack.com/p/the-signal-everyone-is-trying-to",
+  );
+  assert.equal(cta.readLabel, "Read on Substack");
+});
+
+check("e92 same-work: Substack CTA, Medium metadata and date kept", () => {
+  const e = getEssayBySlug(
+    "chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-fr",
+  );
+  assert.ok(e);
+  assert.equal(e.publishedAt, "2025-12-18");
+  assert.equal(
+    e.mediumUrl,
+    "https://medium.com/@livingterrain/chronic-illness-is-a-paused-process-and-modern-medicine-keeps-hitting-freeze-23a2d01740be",
+  );
+  const cta = getEssayPublicationCta(e);
+  assert.equal(
+    cta.href,
+    "https://livingterrain.substack.com/p/chronic-illness-is-a-paused-process",
+  );
+  assert.equal(cta.readLabel, "Read on Substack");
 });
 
 if (failed > 0) {

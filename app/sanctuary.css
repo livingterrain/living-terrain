@@ -537,6 +537,14 @@
   color: color-mix(in srgb, var(--sanctuary-cream) 84%, var(--sanctuary-fern));
 }
 
+.sanctuary-obs__organize {
+  margin: 0.85rem 0 0;
+  font-family: var(--sanctuary-reading);
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--sanctuary-cream) 72%, var(--sanctuary-fern));
+}
+
 .sanctuary-obs__list {
   list-style: none;
   margin: 0.55rem 0 0;

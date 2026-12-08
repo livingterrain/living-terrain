@@ -25,7 +25,6 @@ interface ObservatoryHubProps {
 }
 
 export function ObservatoryHub({
-  essays,
   fieldNotes,
   threads,
   growingIdeas,
@@ -46,32 +45,23 @@ export function ObservatoryHub({
 
   return (
     <div ref={ref} className="mx-auto max-w-2xl px-7 pb-28 pt-16 sm:px-12 sm:pb-36 sm:pt-20 lg:px-14">
-      {/* Essays */}
+      {/* Finished essays stay on the Shelves — not repeated here. */}
       <motion.section {...fade(0)} aria-labelledby="obs-essays">
         <ObservatoryCollectionDivider label="Essays" />
         <p
           id="obs-essays"
           className="mt-8 text-[0.8125rem] leading-relaxed text-[var(--obs-faint)]"
         >
-          Long-form finished writing.
+          Finished essays are gathered on the Shelves.
         </p>
-        <ul className="mt-10 space-y-12">
-          {essays.map((essay) => (
-            <li key={essay.id}>
-              <Link href={`/essays/${essay.slug}`} className="group block">
-                <h3 className="font-heading text-xl text-[var(--obs-ivory)] transition-colors duration-700 group-hover:text-[var(--obs-amber)] sm:text-[1.375rem]">
-                  {essay.title}
-                </h3>
-                <p className="mt-3 text-[0.9375rem] leading-[1.82] text-[var(--obs-muted)]">
-                  {essay.excerpt}
-                </p>
-                <p className="mt-4 text-[0.6875rem] tracking-[0.08em] text-[var(--obs-faint)]">
-                  {formatDate(essay.publishedAt)}
-                </p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <p className="mt-6">
+          <Link
+            href="/inquiry"
+            className="text-[0.8125rem] text-[var(--obs-muted)] transition-colors duration-700 hover:text-[var(--obs-amber)]"
+          >
+            Continue to the Shelves →
+          </Link>
+        </p>
       </motion.section>
 
       {/* Field Notes */}

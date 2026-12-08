@@ -1,25 +1,50 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-07",
-  "note": "Homepage “Currently Investigating” entries. Edit this file to refresh featured inquiries without rebuilding page components. Substantive question changes still require Chelsea’s editorial approval.",
+  "note": "Homepage rotation is items[]. retained[] keeps earlier inquiries off the homepage. Each item.essaySlug is an existing published essay already assigned to item.threadId in essay-threads.json. This file does not create Atlas bonds.",
   "items": [
     {
-      "threadId": "boundary",
-      "question": "What happens when a boundary stops regulating exchange?",
-      "context": "Skin · immunity · microbial ecology · relationship",
-      "status": "active"
-    },
-    {
-      "threadId": "intelligence",
-      "question": "If intelligence is no longer scarce, what actually becomes scarce?",
-      "context": "AI · coordination · judgment · meaning",
+      "threadId": "feedback",
+      "question": "What if we are studying the consequences rather than the causes?",
+      "context": "Feedback · What If We Are Studying the Consequences?",
+      "essaySlug": "what-if-we-are-studying-the-consequences",
       "status": "active"
     },
     {
       "threadId": "relationship",
       "question": "Does relationship precede the things being related?",
-      "context": "Physics · biology · Logos · consciousness",
+      "context": "Relationship · physics, biology, Logos, consciousness",
+      "essaySlug": "the-safety-to-become-yourself",
       "status": "active"
+    },
+    {
+      "threadId": "constraint",
+      "question": "What conditions make a living system capable of flourishing?",
+      "context": "Constraint · The Conditions of Capacity",
+      "essaySlug": "the-conditions-of-capacity",
+      "status": "active"
+    },
+    {
+      "threadId": "intelligence",
+      "question": "How is technology changing what we recognize as intelligence?",
+      "context": "Intelligence · The Evolution of What We Recognize as Intelligence",
+      "essaySlug": "the-evolution-of-what-we-recognize",
+      "status": "active"
+    }
+  ],
+  "retained": [
+    {
+      "threadId": "boundary",
+      "question": "What happens when a boundary stops regulating exchange?",
+      "context": "Skin · immunity · microbial ecology · relationship",
+      "essaySlug": "sometimes-my-world-has-to-get-smaller",
+      "status": "historical"
+    },
+    {
+      "threadId": "intelligence",
+      "question": "If intelligence is no longer scarce, what actually becomes scarce?",
+      "context": "AI · coordination · judgment · meaning",
+      "status": "historical"
     }
   ]
 }

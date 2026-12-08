@@ -10,7 +10,7 @@ import {
 export const metadata: Metadata = withCanonical("/observatory/the-text", {
   title: "The Text",
   description:
-    "What survives translation? Look beneath the English at words, grammar, and interpretive choices.",
+    "What lies beneath the words we inherit? An ongoing investigation into original languages, the range of meaning within words, historical context, and interpretation.",
 });
 
 export default function TheTextPage() {

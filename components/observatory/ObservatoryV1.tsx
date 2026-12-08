@@ -1,5 +1,6 @@
 import Link from "next/link";
 import {
+  DISSOLVED_INVESTIGATIONS,
   getInvestigations,
   getInvestigationById,
   statusLabel,
@@ -27,7 +28,7 @@ export function ObservatoryHub() {
 
       <section aria-labelledby="obs-field">
         <h2 id="obs-field" className="obs-studio__folio">
-          Field observations
+          Field notes
         </h2>
         <ul className="obs-studio__pins mt-8 sm:mt-10" role="list">
           {observations.map((o) => (
@@ -37,6 +38,41 @@ export function ObservatoryHub() {
           ))}
         </ul>
       </section>
+
+      {DISSOLVED_INVESTIGATIONS.length > 0 && (
+        <details className="obs-studio__section obs-studio__archive">
+          <summary className="obs-studio__folio">Archived investigations</summary>
+          <ul className="obs-studio__cases mt-8">
+            {DISSOLVED_INVESTIGATIONS.map((investigation) => (
+              <li key={investigation.id}>
+                <Link
+                  href={`/observatory/${investigation.slug}`}
+                  className="obs-studio__case group"
+                >
+                  <p className="obs-studio__status">
+                    <span className="obs-studio__status-live">
+                      {statusLabel(investigation.status)}
+                    </span>
+                    {investigation.revised && (
+                      <>
+                        <span className="obs-studio__status-sep" aria-hidden>
+                          ·
+                        </span>
+                        <span>{investigation.revised}</span>
+                      </>
+                    )}
+                  </p>
+                  {investigation.title && (
+                    <h3 className="obs-studio__case-title">
+                      {investigation.title}
+                    </h3>
+                  )}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
 
       {investigations.length > 0 && (
         <section

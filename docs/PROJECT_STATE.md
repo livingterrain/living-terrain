@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-07 (Sprint 07 editorial cohesion — local)  
+**Last updated:** 2026-12-07 (Sprint 07.1 editorial implementation — local)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Sprint 07 — Editorial and Intellectual Cohesion (local, not pushed)
@@ -12,6 +12,20 @@
 | Living Body checkpoint | tag `checkpoint/living-body-sprint06.1-7e72948` → `7e72948` on `feature/living-body-sprint06.1` (not merged) |
 | Implemented | Featured-investigations JSON loader (same homepage copy); docs audits A–D |
 | Not done | Visitor copy changes, aliases, Celestial Terrain build, The Text copy ship, push/deploy |
+
+### Sprint 07.1 — Editorial implementation (local, not pushed)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-terrain-editorial-sprint07` (continues from `8a0ff9e`) |
+| Report | `docs/references/sprint-07/SPRINT_07_1.md` |
+| Homepage | Lede and byline unchanged. “Currently Investigating” kept. “Open” removed. Four approved questions, each on an existing Thread with a verified essay. Prior inquiries kept in `retained`. |
+| Observatory | Introductory sentence unchanged. Organization line names investigations, field notes, instruments, and threads. Six dissolved investigations archived from active listings; URLs kept. |
+| Publications | e66 and e92 reader CTAs prefer verified Substack URLs. Medium metadata, dates, and routes kept. No aliases or deletions. Republication inventory remains a review queue. |
+| The Text | Approved question, introduction, and closing line. Engine, passages, typography, citations, and method kept. |
+| Celestial Terrain | Recorded as next creative priority (A27 / D5). Not built. Visual Maps retired. Living Body checkpoint unchanged. |
+| Not done | Push, deploy, instrument build, external republication |
+| Verification | `tsc`, lint, production build pass. Click-through 10/10 (Chromium 1280×800, WebKit 390×664). Preview http://127.0.0.1:3001 |
 
 ### Production (Verified 2026-12-07)
 

@@ -21,9 +21,6 @@ export function CurrentlyInvestigating() {
         >
           Currently Investigating
         </h2>
-        <p className="lt-v2__investigating-status">
-          <span className="lt-v2__investigating-live">Open</span>
-        </p>
       </header>
       <ul className="lt-v2__investigating-list">
         {investigations.map((item) => (

@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-07 (Sprint 07 editorial cohesion)  
+**Last updated:** 2026-12-07 (Sprint 07.1 editorial implementation)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -83,6 +83,26 @@ Approved visitor copy: homepage byline “An evolving body of work by Chelsea M.
 **Source:** Human instruction (2026-12-07): checkpoint Living Body at `7e72948`; create branch from production main; four audits (Homepage/Observatory, editorial organization, publication reconciliation, The Text + Celestial Terrain brief); implement only unambiguous maintenance; substantive editorial changes for approval; no push/deploy.  
 Living Body remains a preserved local prototype — not merged by this sprint.
 
+### A23 — Sprint 07.1 homepage rotation
+**Source:** Human instruction (2026-12-07), Sprint 07.1.  
+Keep the existing homepage lede and the byline “An evolving body of work by Chelsea M. Thacker.” Keep the heading “Currently Investigating.” Remove the “Open” status. Feature four questions through `data/editorial/featured-investigations.json`, each linked to a Thread that already holds the named essay: feedback (*What If We Are Studying the Consequences?*), relationship (prior question retained), constraint (*The Conditions of Capacity*), intelligence (*The Evolution of What We Recognize as Intelligence*). Earlier boundary and intelligence-scarcity inquiries stay in `retained`, off the homepage. No new Threads, Territories, or Atlas bonds.
+
+### A24 — Sprint 07.1 Observatory organization and archive
+**Source:** Human instruction (2026-12-07), Sprint 07.1.  
+Keep the Observatory sentence “Ideas and investigations still forming — research as it exists before it becomes a map.” Name the existing rooms as investigations, field notes, instruments, and threads. Do not describe notebooks that do not exist. The six dissolved investigations leave active listings, keep their URLs, and are labeled Archived. Finished essays are not repeated as an Observatory archive.
+
+### A25 — Sprint 07.1 Substack-primary CTAs for the two same-work pairs
+**Source:** Human instruction (2026-12-07), Sprint 07.1.  
+Reader-facing CTAs for e66 and e92 prefer the verified Substack post URLs. Medium URLs, original dates, and existing routes remain. No aliases, record deletions, or external republication. `docs/references/sprint-07/publication-reconciliation.json` stays an editorial review queue, not a verified list of unpublished Substack works.
+
+### A26 — Sprint 07.1 The Text copy
+**Source:** Human instruction (2026-12-07), Sprint 07.1, verbatim.  
+Question: “What lies beneath the words we inherit?” Introductory paragraphs and closing line as supplied in that instruction. Instrument engine, passages, original-language typography, citations, and methodological distinctions stay.
+
+### A27 — The Celestial Terrain is the next creative priority, not built
+**Source:** Human instruction (2026-12-07), Sprint 07.1.  
+Record only. House it in the Observatory when it is built, with meaningful connections to the existing root territories Time / emergence (`r5-time-emergence`) and Meaning / orientation (`r4-meaning-orientation`). Proposed central question: “How do we inhabit the cycles of the world around us?” Visual Maps stay retired. Living Body stays checkpointed at `7e72948`. No route, plate, or journey was added in this sprint.
+
 ---
 
 ## Rejected (verified)
@@ -109,6 +129,10 @@ Requires approval; publication ≠ canonical Atlas relation. Sprint 01 count: 61
 ### D4 — Atlas architecture proposal Phases 2 + 5
 **Source:** Sprint 01 proposal (`docs/proposals/sprint-01-atlas-architecture.md`).  
 Computed depth-for-reports and visitor-visible inspect whispers — not recommended to start now; require separate approval.
+
+### D5 — Build The Celestial Terrain
+**Source:** A27 (2026-12-07).  
+Next creative priority. Do not build until a later approved sprint. Connections, when built, are to Time / emergence and Meaning / orientation — not new Territories.
 
 ---
 
@@ -138,20 +162,8 @@ Evidence: `docs/references/sprint-05.1/o3-verification.md`.
 **Still open (separate approval):** aliases, `EXCLUDED_DUPLICATE_SLUGS` removal, duplicate-route redirect policy, whether Atlas e66 title should follow the live published title. Recording a decision does not merge or re-route.
 
 ### O4 — Medium-only republication backlog
-**Source:** Cohesion notes + Sprint 01 review + Sprint 07 WS C.  
-74 Medium inventory rows historically listed; Sprint 07 confirms *The Ancient Purpose of Looking Up* has no Substack registry edition (high-priority queue). Sequencing for the broader Medium-only set still undecided. See `docs/references/sprint-07/WS_C_PUBLICATION_RECONCILIATION.md`.
-
-### O15 — Sprint 07 homepage / Observatory copy proposals
-**Source:** Sprint 07 WS A.  
-Rotate featured investigations from recent Substack titles; soften “Open” while notebooks are empty; optional homepage lede revision.
-
-### O16 — The Text question + intro revision
-**Source:** Sprint 07 WS D.  
-Adopt “What lies beneath the words we inherit?” and drafted landing copy — or revise. Not implemented.
-
-### O17 — The Celestial Terrain instrument
-**Source:** Sprint 07 WS D brief.  
-Whether/when to build; Observatory vs Atlas home; Visual Maps restore vs migrate; relation to *Looking Up* republication. Not built.
+**Source:** Cohesion notes + Sprint 01 review + Sprint 07 WS C. Updated Sprint 07.1 (A25).  
+The 72-item `mediumOnlyRepublicationQueue` is an editorial review queue, not a verified list of works unpublished on Substack. *The Ancient Purpose of Looking Up* still has no Substack registry edition. Sequencing and any external republication remain undecided. See `docs/references/sprint-07/WS_C_PUBLICATION_RECONCILIATION.md`.
 
 ### O5 — When to deepen Observatory creatively
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.

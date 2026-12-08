@@ -129,11 +129,16 @@ export const INSTRUMENT_01 = {
   id: "instrument-01",
   number: "01",
   name: "The Text",
-  question: "What survives translation?",
+  question: "What lies beneath the words we inherit?",
   route: "/observatory/the-text",
+  introduction: [
+    "We encounter ancient texts through layers of language, history, culture, and interpretation. Each shapes what becomes available to our understanding.",
+    "The Text is an ongoing investigation into these relationships, exploring original languages, the range of meaning within words, historical contexts, and the ways interpretations develop across generations.",
+  ],
+  closing:
+    "Return to the language. Explore its possibilities. Leave room for what remains unknown.",
   supporting: [
-    "Translation carries meaning across languages, cultures, and centuries. It also requires choices.",
-    "Look beneath the English.",
+    "We encounter ancient texts through layers of language, history, culture, and interpretation.",
   ],
   cta: "Enter the Text",
   methodTitle: "How this works",

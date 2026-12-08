@@ -1,6 +1,8 @@
 {
   "version": 1,
   "generatedAt": "2026-12-07",
+  "inventoryRole": "editorial-review-queue",
+  "note": "mediumOnlyRepublicationQueue is an editorial review queue. It is not a verified list of works unpublished on Substack. Only the two O3 body-verified pairs are treated as the same work. Sprint 07.1 points reader CTAs for those two pairs at Substack and does not republish anything.",
   "sources": {
     "substack": "data/publications/substack-posts.json",
     "mediumInventory": "docs/references/sprint-04.1/essay-inventory.md",

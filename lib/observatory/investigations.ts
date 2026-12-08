@@ -45,7 +45,7 @@ export function statusLabel(status: InvestigationStatus): string {
     case "dormant":
       return "Dormant";
     case "dissolved":
-      return "Dissolved";
+      return "Archived";
   }
 }
 
@@ -63,7 +63,10 @@ export function echoKindLabel(kind: DownstreamEcho["kind"]): string {
 /** Live notebooks — empty until real observations force one */
 export const INVESTIGATIONS: ObservatoryInvestigation[] = [];
 
-/** Dissolved — history only */
+/**
+ * Archived from active listings. Slugs and pages remain so the history
+ * stays reachable. Not live notebooks.
+ */
 export const DISSOLVED_INVESTIGATIONS: ObservatoryInvestigation[] = [
   {
     id: "inv-barriers",

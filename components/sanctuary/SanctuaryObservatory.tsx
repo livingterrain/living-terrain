@@ -7,9 +7,9 @@ import { SanctuaryShell } from "@/components/sanctuary/SanctuaryShell";
 
 const PATHWAYS = [
   { href: "/observatory/growing", label: "Investigations still forming" },
-  { href: "/observatory#obs-field", label: "Observations" },
-  { href: "/observatory/the-text", label: "The text" },
-  { href: "/threads", label: "Threads across the work" },
+  { href: "/observatory#obs-field", label: "Field notes" },
+  { href: "/observatory/the-text", label: "The Text" },
+  { href: "/threads", label: "Threads" },
 ] as const;
 
 export function SanctuaryObservatory() {
@@ -36,6 +36,9 @@ export function SanctuaryObservatory() {
             <p className="sanctuary-obs__lede">
               Ideas and investigations still forming — research as it exists
               before it becomes a map.
+            </p>
+            <p className="sanctuary-obs__organize">
+              Investigations, field notes, instruments, and threads.
             </p>
             <ul className="sanctuary-obs__list">
               {PATHWAYS.map((item) => (

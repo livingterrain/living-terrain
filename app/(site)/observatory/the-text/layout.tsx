@@ -6,7 +6,7 @@ import { SanctuaryInstrumentShell } from "@/components/sanctuary";
 export const metadata: Metadata = {
   title: "The Text",
   description:
-    "What survives translation? Look beneath the English at words, grammar, and interpretive choices.",
+    "What lies beneath the words we inherit? An ongoing investigation into original languages, the range of meaning within words, historical context, and interpretation.",
 };
 
 export default function TheTextLayout({ children }: { children: ReactNode }) {

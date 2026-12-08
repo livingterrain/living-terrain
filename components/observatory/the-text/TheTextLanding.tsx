@@ -26,18 +26,10 @@ export function TheTextLanding() {
           {INSTRUMENT_01.question}
         </p>
         <div className="obs-studio__file-desc obs-text-landing__desc mt-6 max-w-xl space-y-4">
-          <p>
-            Translation carries meaning across languages, cultures, and
-            centuries. It also requires choices.
-          </p>
-          <p>
-            This instrument lets you look beneath the English: at words,
-            grammar, semantic range, textual relationships, and competing
-            interpretations.
-          </p>
-          <p className="obs-text__principle">
-            Don’t replace the translation. Reveal the terrain beneath it.
-          </p>
+          {INSTRUMENT_01.introduction.map((paragraph) => (
+            <p key={paragraph.slice(0, 48)}>{paragraph}</p>
+          ))}
+          <p className="obs-text__principle">{INSTRUMENT_01.closing}</p>
         </div>
       </header>
 

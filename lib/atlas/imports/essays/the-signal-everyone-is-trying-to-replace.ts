@@ -1,6 +1,7 @@
 /**
  * Imported Medium essay — Medium-backed record (profile audit 2026-08-17).
- * Do not invent themes/relationships; Medium remains the publication source.
+ * Reader CTA prefers the body-verified Substack edition of the same work.
+ * Medium URL, original date, and this route stay. Not an alias.
  */
 import type { AtlasConnection, AtlasEntry } from "../../types";
 
@@ -19,6 +20,8 @@ export const ENTRY: AtlasEntry = {
   "meta": {
     "topics": [],
     "externalUrl": "https://medium.com/illumination/the-signal-everyone-is-trying-to-replace-bfc37e778ace",
+    "mediumUrl": "https://medium.com/illumination/the-signal-everyone-is-trying-to-replace-bfc37e778ace",
+    "substackUrl": "https://livingterrain.substack.com/p/the-signal-everyone-is-trying-to",
     "style": "essay",
     "subtitle": "Why modern metabolic medicine keeps missing the difference between suppression and direction",
     "excerpt": "Why modern metabolic medicine keeps missing the difference between suppression and direction"

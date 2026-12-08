@@ -147,6 +147,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
+### M15 — Sprint 07.1 Editorial implementation · **Done** (local feature branch, not pushed)
+
+**Evidence:** `docs/references/sprint-07/SPRINT_07_1.md`. Continues `feature/living-terrain-editorial-sprint07` from `8a0ff9e`.  
+**Includes:** Approved homepage rotation, Observatory archive and organization, Substack-primary CTAs for e66 and e92, The Text copy, Celestial Terrain recorded as next priority (not built).  
+**Not included:** push/deploy; aliases; external republication; Celestial Terrain or Living Body build. Visual Maps stay retired.
+
+---
+
 ## Recommended sequence
 
 1. Keep Phase 2.3 landscape as the live Atlas entrance.  
