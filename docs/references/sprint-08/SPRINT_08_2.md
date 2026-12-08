@@ -4,7 +4,10 @@
 **Continues from:** `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument`  
 **Earlier rollback:** `5131f96` · tag `checkpoint/sprint-08-celestial-terrain`  
 **Date:** 2026-12-08  
-**Preview:** the feature-branch alias, recorded with the deployment id after this push. Not merged. Not on chelseathacker.com.
+**Preview:** https://living-terrain-813dmzbt9-living-terrain.vercel.app/observatory/celestial-terrain  
+**Deployment:** `dpl_5uae4XoBRMxxysdr4cBPa5nE1yZs` · Preview · Ready  
+**Branch alias:** https://living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app/observatory/celestial-terrain  
+**Pushed on the feature branch. Not merged. Not on chelseathacker.com.**
 
 The astronomical engine, the place catalog, the entrance artwork, and the site’s rooms stay as they were in Sprint 08.1. This pass is the study of a chosen body, the earthly plates, and the way a research entry introduces itself.
 
@@ -43,7 +46,7 @@ The paraphrases are short. No passage is copied at length. Satellite counts that
 
 ## QA
 
-Verified locally on 2026-12-08 against the production build at `http://127.0.0.1:3001`. The public preview is checked after the branch push. Not merged.
+Verified locally on 2026-12-08 against the production build at `http://127.0.0.1:3001`, then on the public preview. The preview returned the instrument without a login, including the Sun’s fact-sheet radius, Jupiter’s 1610 reading, and an unwritten study for Mercury. chelseathacker.com still serves the earlier Investigation page at this route. Not merged.
 
 | Check | Result |
 |---|---|

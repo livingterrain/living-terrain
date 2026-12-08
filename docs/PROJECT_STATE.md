@@ -1,6 +1,6 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 08.2 body studies — preview follows the feature-branch push, not merged)  
+**Last updated:** 2026-12-08 (Sprint 08.2 preview deployed — not merged, not production)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
 ### Sprint 08 — The Celestial Terrain (preview deployed, not merged)
@@ -13,7 +13,8 @@
 | Slice rollback | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` (pushed) |
 | 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth. Rollback for 08.2 |
 | 08.2 | Body studies for the Sun, Moon, Jupiter, and Saturn; redrawn earthly plates; research leads visible before Evidence and reasoning. Other bodies stay selectable without a study. Report `docs/references/sprint-08/SPRINT_08_2.md` |
-| Preview | Feature-branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. The 08.1 deployment `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6` is the previous preview. The 08.2 deployment id is recorded after the push. Not aliased to production. |
+| Preview | https://living-terrain-813dmzbt9-living-terrain.vercel.app/observatory/celestial-terrain |
+| Vercel | `dpl_5uae4XoBRMxxysdr4cBPa5nE1yZs` · Preview · Ready. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Previous preview `dpl_8bD5fna8bXepCNJow7vD1bvsCRz6`. Not aliased to production. |
 | Not shown | Observed Life. Visual Maps stay retired. |
 | Not done | Creative review, merge to `main`, production |
 | Report | `docs/references/sprint-08/SPRINT_08_2.md` |
