@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-08 (Sprint 07 production)  
-**Production:** `main` @ Sprint 07 (`671ffaf`); rollback `checkpoint/pre-sprint-07-prod` (`c7d9590`).  
-**Report:** `docs/references/sprint-07/SPRINT_07_3.md`.
+**Last updated:** 2026-12-10 (Sprint 08.3 production)  
+**Production:** `main` @ Sprint 08.3 (`5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
+**Report:** `docs/references/sprint-08/SPRINT_08_3.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -171,11 +171,11 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M18 — Sprint 08 Celestial Terrain · **Ready for review** (preview deployed, not merged)
+### M18 — Sprint 08 Celestial Terrain · **Done** (production 2026-12-10)
 
-**Evidence:** `docs/references/sprint-08/SPRINT_08_REPORT.md`, `SPRINT_08_1.md`, and `SPRINT_08_2.md` on `feature/celestial-terrain-sprint08`. Instrument checkpoint `51e9de8`. Slice rollback `5131f96`.  
-**Includes:** Instrument 02, calculated sky, engraved plate, observation location and local time, earthly cycles, light-and-darkness investigation, and studies of the Sun, the Moon, Jupiter, and Saturn. Public preview only.  
-**Not included:** Merge to `main`, production, Observed Life entries, Visual Maps restore, Atlas redesign.
+**Evidence:** `docs/references/sprint-08/SPRINT_08_3.md`. Release `5916b93`. Deployment `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F`. Rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`). Instrument checkpoint `51e9de8`. Slice rollback `5131f96`.  
+**Includes:** Instrument 02 on the Observatory, calculated sky, engraved plate, observation location and local time, earthly cycles, light-and-darkness investigation, and studies of the Sun, the Moon, Jupiter, and Saturn. The opening date is the observatory’s current civil day.  
+**Not included:** Observed Life entries, Visual Maps restore, Atlas redesign, Sprint 09.
 
 ---
 

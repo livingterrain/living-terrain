@@ -1,23 +1,31 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-08 (Sprint 08.2 preview deployed — not merged, not production)  
+**Last updated:** 2026-12-10 (Sprint 08.3 production release)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
-### Sprint 08 — The Celestial Terrain (preview deployed, not merged)
+### Sprint 08.3 — The Celestial Terrain (shipped 2026-12-10)
 
 | Item | Value |
 |---|---|
-| Branch | `feature/celestial-terrain-sprint08` from `b8d6f7b` |
+| Release commit | `5916b93` on `main` |
+| Live URL | https://chelseathacker.com/observatory/celestial-terrain |
+| Vercel deployment | `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F` · `living-terrain-1kkuh702f-living-terrain.vercel.app` (Ready; aliased to production). Commit `5916b93`. |
+| Rollback | tag `checkpoint/pre-sprint-08-prod` → `b8d6f7b` (pushed). That commit was production deployment `dpl_6b2YTiy9GpqrNVXVyV8YuMCgprqk`. |
+| Opening date | Current civil day at the default observatory (Greenwich, Europe/London), rendered per request. Today keeps the clock. Now sets the clock. Opening time remains local noon. |
+| Kept | Approved 08.2 artwork, plate, cycles, studies, sources, and observation controls. |
+| Not shown | Observed Life. Visual Maps stay retired. Living Body stays on its own branch. Forming investigations stay internal. |
+| Report | `docs/references/sprint-08/SPRINT_08_3.md` |
+
+### Sprint 08 — The Celestial Terrain (preview, then released)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/celestial-terrain-sprint08` from `b8d6f7b`, fast-forwarded onto `main` at `5916b93` |
 | Route | `/observatory/celestial-terrain` · Instrument 02 |
-| Slice | Twilight entrance, date and example-location navigation, Astronomy Engine sky, ecliptic plate, light-and-darkness investigation |
 | Slice rollback | `5131f96` · tag `checkpoint/sprint-08-celestial-terrain` (pushed) |
-| 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed). Engraved plate, observation location, local time, earthly cycles, sourced interpretive depth. Rollback for 08.2 |
-| 08.2 | Body studies for the Sun, Moon, Jupiter, and Saturn; redrawn earthly plates; research leads visible before Evidence and reasoning. Other bodies stay selectable without a study. Report `docs/references/sprint-08/SPRINT_08_2.md` |
-| Preview | https://living-terrain-emurv168z-living-terrain.vercel.app/observatory/celestial-terrain |
-| Vercel | `dpl_7RBRxXiyURFEP2WsoBk3bJdZbsjb` · Preview · Ready · commit `ffc2d42`, tag `checkpoint/sprint-08.2-celestial-studies`. Branch alias `living-terrain-git-feature-celestial-terr-c5b169-living-terrain.vercel.app`. Not aliased to production. |
-| Not shown | Observed Life. Visual Maps stay retired. |
-| Not done | Creative review, merge to `main`, production |
-| Report | `docs/references/sprint-08/SPRINT_08_2.md` |
+| 08.1 | `51e9de8` · tag `checkpoint/sprint-08.1-celestial-instrument` (pushed) |
+| 08.2 | `ffc2d42` · tag `checkpoint/sprint-08.2-celestial-studies` (pushed). Report `docs/references/sprint-08/SPRINT_08_2.md` |
+| Preview | https://living-terrain-emurv168z-living-terrain.vercel.app/observatory/celestial-terrain · `dpl_7RBRxXiyURFEP2WsoBk3bJdZbsjb` |
 
 ### Sprint 07 release (shipped 2026-12-08)
 
@@ -81,16 +89,16 @@
 | Not done | Push, deploy, instrument build, external republication |
 | Verification | `tsc`, lint, production build pass. Click-through 10/10 (Chromium 1280×800, WebKit 390×664). Preview http://127.0.0.1:3001 |
 
-### Production (Verified 2026-12-08)
+### Production (Verified 2026-12-10)
 
 | Item | Value |
 |---|---|
 | Live URL | https://chelseathacker.com |
-| Deployed commit | `671ffaf` on `main` (Sprint 07). Build log: `Cloning github.com/livingterrain/living-terrain (Branch: main, Commit: 671ffaf)`. |
-| Vercel deployment | `dpl_BEZaYzXdpem7MuejbC7oeAamsum7` · `living-terrain-fcw6inord-living-terrain.vercel.app` (Ready; aliased to https://chelseathacker.com) |
-| Rollback tag | `checkpoint/pre-sprint-07-prod` → `c7d9590` |
-| Prior rollback | `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72`; `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
-| Prod QA | Desktop Chromium and mobile WebKit: Home, Observatory (four Under Study questions, Text folio, Field Journal, Threads, six archived investigations), The Text and four passages, Atlas, Evolutionary Spiral, Shelves, Writing, Search. Growing index and four slugs return empty 404s. Sitemap omits them. `robots.txt` disallows `/observatory/growing`. Visual Maps `/visual-maps` and nested plates 307 → `/inquiry`. |
+| Deployed commit | `5916b93` on `main` (Sprint 08.3). |
+| Vercel deployment | `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F` · `living-terrain-1kkuh702f-living-terrain.vercel.app` (Ready; aliased to https://chelseathacker.com) |
+| Rollback tag | `checkpoint/pre-sprint-08-prod` → `b8d6f7b` |
+| Prior rollback | `checkpoint/pre-sprint-07-prod` → `c7d9590`; `checkpoint/pre-sanctuary-05.1-prod` → `fe64e72`; `checkpoint/pre-sanctuary-04.1-prod` → `4e52c87` |
+| Prod QA | 2026-12-10: Observatory opens Instrument 02; `/observatory/celestial-terrain` opens on the current Greenwich civil day at local noon. Home, The Shelves, Writing, Atlas, Evolutionary Spiral, and The Text still return their existing pages. Growing index 404. Sitemap includes the instrument and omits growing routes. Visual Maps `/visual-maps` 307 → `/inquiry`. |
 | Aliases | Unchanged (`substack-aliases.json` not modified) |
 
 ### Sprint 05.1 (shipped to production)
