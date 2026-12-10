@@ -167,6 +167,8 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
   const [playing, setPlaying] = useState(false);
   const [step, setStep] = useState<PlaybackStep>("day");
   const pinnedNote = useRef(false);
+  const openedDate = useRef(initialDate);
+  const openedZone = useRef(place.timeZone);
   const barDock = useRef<HTMLDivElement>(null);
   const [barStuck, setBarStuck] = useState(false);
   const sky = useMemo(
@@ -175,6 +177,11 @@ export function CelestialStudy({ initialDate }: CelestialStudyProps) {
   );
   const selectedBody = sky.bodies.find((body) => body.id === selected) ?? sky.bodies[0];
   const year = Number(civilDate.slice(0, 4));
+
+  useEffect(() => {
+    const today = civilDateInZone(new Date(), openedZone.current);
+    setCivilDate((current) => (current === openedDate.current ? today : current));
+  }, []);
 
   useEffect(() => {
     if (!playing) return;

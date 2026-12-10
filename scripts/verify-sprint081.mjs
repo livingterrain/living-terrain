@@ -55,6 +55,21 @@ async function run(engine, browserType, contextOptions, prefix) {
   await settle(page);
 
   await step("plate, toolbar, and cycles", async () => {
+    const londonToday = await page.evaluate(() => {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Europe/London",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).formatToParts(new Date());
+      const value = (type) => parts.find((part) => part.type === type)?.value ?? "";
+      return `${value("year")}-${value("month")}-${value("day")}`;
+    });
+    await page.waitForFunction(
+      (expected) => document.querySelector("input[type=date]")?.value === expected,
+      londonToday,
+      { timeout: 5000 },
+    );
     assert.equal(await page.evaluate(() => window.__ltGeoCalls || 0), 0);
     assert.equal(await page.locator(".celestial-plate__mark").count(), 9);
     assert.equal(await page.locator(".celestial-cycle").count(), 4);

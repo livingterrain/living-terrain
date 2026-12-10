@@ -3,7 +3,10 @@ import { withCanonical } from "@/lib/seo";
 import { Container } from "@/components/layout/Container";
 import { Room } from "@/components/environment";
 import { CelestialStudy } from "@/components/observatory/celestial-terrain/CelestialStudy";
-import { civilDateInZone } from "@/lib/observatory/celestial-terrain";
+import { EXAMPLE_LOCATIONS, civilDateInZone } from "@/lib/observatory/celestial-terrain";
+
+/** The date is the observatory’s current civil day, not the day the site was built. */
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = withCanonical("/observatory/celestial-terrain", {
   title: "The Celestial Terrain",
@@ -12,7 +15,7 @@ export const metadata: Metadata = withCanonical("/observatory/celestial-terrain"
 });
 
 export default function CelestialTerrainPage() {
-  const initialDate = civilDateInZone(new Date(), "Europe/London");
+  const initialDate = civilDateInZone(new Date(), EXAMPLE_LOCATIONS[0].timeZone);
   return (
     <Room kind="observatory">
       <section className="obs-bench obs-bench--instrument">
