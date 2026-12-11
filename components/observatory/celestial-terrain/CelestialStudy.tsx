@@ -50,7 +50,22 @@ interface CelestialStudyProps {
 
 type PlaybackStep = "day" | "week" | "month";
 
+function SourceList({ sources }: { sources: EvidenceClaim["sources"] }) {
+  if (sources.length === 0) return null;
+  return (
+    <ul>
+      {sources.map((source) => (
+        <li key={source.id}>
+          {source.href ? <Link href={source.href}>{source.label}</Link> : <strong>{source.label}</strong>}
+          <p>{source.detail}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function EvidenceNote({ claim }: { claim: EvidenceClaim }) {
+  const example = claim.example;
   return (
     <section className="celestial-claim">
       <p className="celestial-kicker">{EVIDENCE_KIND_LABEL[claim.kind]}</p>
@@ -60,19 +75,15 @@ function EvidenceNote({ claim }: { claim: EvidenceClaim }) {
         <summary>Evidence and reasoning</summary>
         <div className="celestial-evidence__body">
           <p>{claim.statement}</p>
-          {claim.sources.length > 0 && (
-            <ul>
-              {claim.sources.map((source) => (
-                <li key={source.id}>
-                  {source.href ? (
-                    <Link href={source.href}>{source.label}</Link>
-                  ) : (
-                    <strong>{source.label}</strong>
-                  )}
-                  <p>{source.detail}</p>
-                </li>
-              ))}
-            </ul>
+          <SourceList sources={claim.sources} />
+          {example && (
+            <div className="celestial-example">
+              <p className="celestial-kicker">{EVIDENCE_KIND_LABEL[example.kind]}</p>
+              <h5>{example.title}</h5>
+              <p>{example.lead}</p>
+              <p>{example.statement}</p>
+              <SourceList sources={example.sources} />
+            </div>
           )}
         </div>
       </details>

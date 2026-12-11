@@ -15,6 +15,19 @@ export interface EvidenceSource {
   href?: string;
 }
 
+/**
+ * A single study kept inside another claim’s disclosure.
+ * Its kind stays distinct from the claim that holds it.
+ */
+export interface EvidenceExample {
+  kind: EvidenceKind;
+  title: string;
+  /** Approved public wording. */
+  lead: string;
+  statement: string;
+  sources: EvidenceSource[];
+}
+
 export interface EvidenceClaim {
   id: string;
   kind: EvidenceKind;
@@ -23,6 +36,8 @@ export interface EvidenceClaim {
   lead: string;
   statement: string;
   sources: EvidenceSource[];
+  /** A bounded study. It does not change the claim’s own kind. */
+  example?: EvidenceExample;
 }
 
 export const EVIDENCE_KIND_LABEL: Record<EvidenceKind, string> = {

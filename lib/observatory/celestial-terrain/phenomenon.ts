@@ -39,6 +39,22 @@ const STATIC_CLAIMS: EvidenceClaim[] = [
         href: "https://www.nobelprize.org/prizes/medicine/2017/summary/",
       },
     ],
+    example: {
+      kind: "emerging-research",
+      title: "The Human Biological Night",
+      lead: "A 2017 field study in Colorado found that human biological night, measured through the duration of melatonin secretion, was longer following exposure to natural winter light cycles than following summer light cycles. This suggests that human internal timing can respond to seasonal changes in environmental light.",
+      statement:
+        "The winter experiment involved five adults. Camping also changed activity, temperature and sleeping conditions, limiting the ability to isolate the effects of light alone. The study does not establish how every individual responds to winter.",
+      sources: [
+        {
+          id: "stothard-2017",
+          label: "Stothard et al., 2017",
+          detail:
+            "Stothard ER et al. (2017). Circadian Entrainment to the Natural Light-Dark Cycle across Seasons and the Weekend. Current Biology, 27(4), 508–513. DOI: 10.1016/j.cub.2016.12.041.",
+          href: "https://doi.org/10.1016/j.cub.2016.12.041",
+        },
+      ],
+    },
   },
   {
     id: "seasonal-mammals",

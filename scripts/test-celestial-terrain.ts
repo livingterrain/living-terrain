@@ -237,6 +237,19 @@ if (angularSeparation(jupiter.longitude, mars.longitude) < PLATE.collisionDegree
   assert.notEqual(`${jLabel?.labelLongitude}:${jLabel?.labelRadius}`, `${mLabel?.labelLongitude}:${mLabel?.labelRadius}`);
 }
 
+const circadian = claims.find((claim) => claim.id === "circadian");
+assert.equal(circadian?.kind, "established-mechanism");
+assert.match(circadian?.lead ?? "", /fruit flies/);
+assert.equal(circadian?.example?.kind, "emerging-research");
+assert.equal(circadian?.example?.title, "The Human Biological Night");
+assert.doesNotMatch(circadian?.example?.lead ?? "", /five adults/);
+assert.match(
+  circadian?.example?.lead ?? "",
+  /longer following exposure to natural winter light cycles than following summer light cycles/,
+);
+assert.match(circadian?.example?.statement ?? "", /five adults/);
+assert.match(circadian?.example?.statement ?? "", /does not establish how every individual responds/);
+assert.equal(circadian?.example?.sources[0]?.href, "https://doi.org/10.1016/j.cub.2016.12.041");
 assert.ok(claims.some((claim) => claim.id === "migration"));
 assert.ok(claims.some((claim) => claim.id === "babylonian-signs"));
 assert.equal(claims.some((claim) => /this slice/i.test(claim.statement)), false);
