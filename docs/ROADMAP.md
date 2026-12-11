@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-10 (Sprint 08.3 production)  
-**Production:** `main` @ Sprint 08.3 (`5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
-**Report:** `docs/references/sprint-08/SPRINT_08_3.md`.
+**Last updated:** 2026-12-11 (Sprint 09.0 approved; production remains Sprint 08.3)  
+**Production:** `main` @ Sprint 08.3 (`5a78021`, instrument `5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
+**Report:** `docs/references/sprint-08/SPRINT_08_3.md`. Sprint 09.0: `docs/references/sprint-09/SPRINT_09_0.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -176,6 +176,14 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 **Evidence:** `docs/references/sprint-08/SPRINT_08_3.md`. Release `5916b93`. Deployment `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F`. Rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`). Instrument checkpoint `51e9de8`. Slice rollback `5131f96`.  
 **Includes:** Instrument 02 on the Observatory, calculated sky, engraved plate, observation location and local time, earthly cycles, light-and-darkness investigation, and studies of the Sun, the Moon, Jupiter, and Saturn. The opening date is the observatory’s current civil day.  
 **Not included:** Observed Life entries, Visual Maps restore, Atlas redesign, Sprint 09.
+
+---
+
+### M19 — Sprint 09.0 Living Research Architecture · **Done** (approved 2026-12-11, not production)
+
+**Evidence:** `docs/references/sprint-09/SPRINT_09_0.md` on `feature/living-research-sprint09`, from production `5a78021`. Decision A32.  
+**Includes:** The audit, the handoff packet, and the approved resolutions: the Research Institute workspace, a Git boundary for private and withheld research, cross-instrument contradictions that keep each evidence language, and Living Body remaining closed.  
+**Not included:** The handoff template (Sprint 09.1), public pages, new canonical relations, a dashboard, Visual Maps, a Living Body merge, planetary studies, production.
 
 ---
 

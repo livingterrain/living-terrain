@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-08 (Sprint 07 release preparation)  
+**Last updated:** 2026-12-11 (Sprint 09.0 approval, A32)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -114,6 +114,10 @@ The Text’s study image is an atmospheric illustration with a blank page, share
 ### A31 — Sprint 08 Celestial Terrain vertical slice
 **Source:** Human instruction (2026-12-08), Sprint 08.  
 Instrument 02 lives in the Observatory at `/observatory/celestial-terrain`. The opening copy is the supplied entrance. The slice calculated Astronomy Engine at local noon for an explicitly labeled example location (Greenwich or Sydney), never an inferred visitor position. Sprint 08.1, still before review, replaces that noon-only example with an observation location and an editable local time (D5). One phenomenon, light and darkness, carries classified evidence. The Observed Life layer has a record type and is not shown. Visual Maps stay retired. The Atlas is not redesigned. The slice is local and awaits creative review.
+
+### A32 — Living Research Architecture
+**Source:** Human approval (2026-12-11), Sprint 09.0. Closes O15.  
+Research reaches Living Terrain through a handoff packet from the Living Terrain Research Institute, the existing ChatGPT workspace of seven research dossiers, a Research Charter, an Evidence and Hypothesis Register, and Weekly Research Briefings. Real private or withheld research never enters Git. Ignoring `/research/private/` is a secondary safeguard, not the privacy boundary. A contradiction may later cross instruments, and each instrument keeps its own evidence language. Living Body stays closed as a public research destination until its architecture is separately approved. A submission does not create a page, a canonical relationship, or a conclusion. Workspace programs are not Territories or Threads.
 
 ### A30 — Sprint 07 release: withhold unsubstantiated forming investigations
 **Source:** Human instruction (2026-12-08), creative review of Sprint 07.3 approved.  

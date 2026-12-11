@@ -46,3 +46,7 @@ next-env.d.ts
 
 # local agent worktrees
 .worktrees/
+
+# Secondary safeguard only. The privacy boundary is that private and withheld
+# research from the Research Institute is never copied into this repository.
+/research/private/

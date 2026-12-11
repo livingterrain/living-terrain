@@ -1,7 +1,19 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-10 (Sprint 08.3 production release)  
+**Last updated:** 2026-12-11 (Sprint 09.0 approved — not production)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 09.0 — Living Research Architecture (approved 2026-12-11)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-research-sprint09` from production `5a78021` |
+| Production checkpoint | unchanged. `checkpoint/pre-sprint-08-prod` → `b8d6f7b` |
+| Decision | A32. The workspace is the Living Terrain Research Institute in ChatGPT. Private and withheld research stay out of Git. |
+| Status | Approved architecture. No public change. Not deployed. |
+| Report | `docs/references/sprint-09/SPRINT_09_0.md` |
+| Next | Sprint 09.1 handoff template, on this branch, before any public claim is written |
+| Not done | A public interface, Visual Maps, Living Body as a destination, planetary studies, production |
 
 ### Sprint 08.3 — The Celestial Terrain (shipped 2026-12-10)
 
