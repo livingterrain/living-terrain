@@ -1,7 +1,19 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-11 (Sprint 09.1 template ready for review — not production)  
+**Last updated:** 2026-12-11 (Sprint 09.2 preview — not production)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
+
+### Sprint 09.2 — The Human Biological Night (preview)
+
+| Item | Value |
+|---|---|
+| Branch | `feature/living-research-sprint09` |
+| Implementation | `84d5a44`, after the 09.1 checkpoint `86c9c21` |
+| Preview | https://living-terrain-acwm78e61-living-terrain.vercel.app/observatory/celestial-terrain |
+| Vercel | `dpl_39n6QPv33BkZXX66sjFVKWcEsqtV` · Preview · Ready. Not production. |
+| Placement | The Living World, inside Circadian timekeeping. The clock stays an established mechanism. The Colorado study is emerging research. |
+| Report | `docs/references/sprint-09/SPRINT_09_2.md` |
+| Not done | Production, a canonical bond, the private handoff |
 
 ### Sprint 09.1 — Research handoff template (review)
 

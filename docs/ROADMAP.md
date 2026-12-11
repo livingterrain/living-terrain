@@ -2,7 +2,7 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-11 (Sprint 09.1 ready for review; production remains Sprint 08.3)  
+**Last updated:** 2026-12-11 (Sprint 09.2 preview; production remains Sprint 08.3)  
 **Production:** `main` @ Sprint 08.3 (`5a78021`, instrument `5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
 **Report:** `docs/references/sprint-08/SPRINT_08_3.md`. Sprint 09: `docs/references/sprint-09/`.
 
@@ -191,7 +191,15 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 **Evidence:** `docs/references/sprint-09/SPRINT_09_1.md` and `HANDOFF_TEMPLATE.md` on `feature/living-research-sprint09`, after checkpoint `e9a4ddd`.  
 **Includes:** A portable blank template, a synthetic revision that keeps its earlier decline, and the transfer steps a person follows before any public file changes.  
-**Not included:** Sprint 09.2, imported research, automated publishing, a database or dashboard, interface changes, production.
+**Not included:** Imported research, automated publishing, a database or dashboard, interface changes, production.
+
+---
+
+### M21 — Sprint 09.2 first public research wording · **Ready for review** (preview, not production)
+
+**Evidence:** `docs/references/sprint-09/SPRINT_09_2.md`. Commit `84d5a44`. Preview `dpl_39n6QPv33BkZXX66sjFVKWcEsqtV`.  
+**Includes:** The approved Colorado winter-light sentence inside the existing circadian disclosure, classified as emerging research, with the study’s limitations and citation.  
+**Not included:** Production, canonical objects or relations, Atlas changes, the private handoff.
 
 ---
 
