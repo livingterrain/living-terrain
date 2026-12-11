@@ -1,66 +1,166 @@
 # Synthetic handoff — photoperiod trial
 
-**This file is a review fixture.** It is not imported by the site, not listed in the sitemap, and not a canonical object. The organism, the paper, and the measurements are invented for this exercise. They are not findings about the world. No personal observation is included.
+**Fixture.** The organism, the notes, and the measurements are invented. Nothing here is a finding, and nothing here is imported from the Research Institute. The form matches `HANDOFF_TEMPLATE.md`. Revision 2 does not erase revision 1.
 
-**Packet id:** `synthetic-photoperiod-001`  
-**Program label (workspace only):** ecology  
-**Editorial status:** declined  
-**Proposed destination:** none  
-**Public:** no
+```text
+Submission id: synthetic-photoperiod-001
+Current revision: 2
+Revision date: 2026-12-11
+Status of this revision: declined
+```
 
-## Question
+## Revision history
 
-Does a shorter winter day, by itself, change how this invented plant allocates growth?
+```text
+| Revision | Date | What changed | Decision | Exact wording approved | Decided by |
+| 1 | 2026-12-10 | First packet. Two invented notes and a refused interpretation. | declined | none | review fixture |
+| 2 | 2026-12-11 | Narrowed S1 to a hypothesis and named S2 as a competing explanation. The revision 1 decline stands. | declined | none | review fixture |
+```
+
+## Origin
+
+```text
+Research program: ecology
+Question: Does a shorter winter day, by itself, change how this invented plant allocates growth?
+
+Workspace record:
+  Synthetic fixture. No dossier, Charter, Register, or Briefing is quoted.
+```
 
 ## Claims
 
-### S1 — Observation, then hypothesis
+```text
+Claim id: S1
+Epistemic classification: hypothesis
 
-**Stance:** hypothesis  
-**Statement:** In a fictional growth-chamber note, *Bractea ficta* grown on an 8-hour day for 21 days produced shorter stems than the same invented line on a 14-hour day.  
-**Does not establish:** a mechanism, a field result, a human effect, or a claim about any real species.  
-**Uncertainty:** temperature, water, and the chamber’s lamps are not separated in the note.  
-**Contradicts:** S2  
-**Sources:** none that a reader can find. The cited note does not exist.
+Statement:
+  In a fictional growth-chamber note, Bractea ficta grown on an 8-hour day for 21 days
+  produced shorter stems than the same invented line on a 14-hour day.
 
-### S2 — Contradiction
+Scope:
+  One invented line, one imagined chamber, 21 days.
 
-**Stance:** hypothesis  
-**Statement:** A second fictional note on the same invented line reports longer stems when the night temperature was lowered, even on the 8-hour day.  
-**Does not establish:** that temperature, rather than day length, was the cause. It establishes only that the two notes do not agree, and that the trial did not isolate one variable.  
-**Uncertainty:** both notes are invented, so the disagreement is a demonstration of the review rule, not a botanical result.  
-**Revises:** nothing public  
-**Sources:** none.
+Limitations:
+  Temperature, water, and the lamps are not separated. The note does not exist.
 
-### S3 — Interpretation offered and refused
+Contradictions:
+  S2, in this same packet. No public instrument claim is cited, because none of this is public.
 
-**Stance:** interpretation  
-**Statement a reviewer might be tempted to add:** the chamber notes confirm that the daylight calculated for Greenwich on the celestial instrument governs living bodies.  
-**Review:** declined. The celestial daylight figure is a calculated length of day at a named observatory. It is not a cause, and it is not evidence about a person. An invented plant trial cannot be promoted into The Living World, The Measured Sky, or a canonical bond.
+Competing explanations:
+  S2 proposes that a colder night lengthened the stems even on the short day.
+  Day length was not isolated.
 
-### Personal reflection
+Evidence assessment:
+  There is no findable source. The statement cannot be established evidence.
 
-A sentence of the form “I felt slower in December” was imagined for this exercise and then left out. In a real handoff that sentence would remain in the external workspace. It would not be pasted here, and it would not be marked `author-observation` in the celestial instrument.
+Proposed public wording:
+```
 
-## Proposed pointers
+```text
+Claim id: S2
+Epistemic classification: hypothesis
 
-All of these stay `SUGGESTED`. None is copied into `SUGGESTED_RELATIONS` or `CANONICAL_RELATIONS`.
+Statement:
+  A second fictional note on the same invented line reports longer stems when the night
+  was colder, even on the 8-hour day.
 
-| From | Proposed type | To | Why it was not accepted |
-|---|---|---|---|
-| this packet | `RELATES_TO` | celestial daylight claim for a named place and date | A calculated day length is not confirmed by an invented trial |
-| this packet | `EVIDENCE_FOR` | Territory `r1-living-systems` | A Territory is not a filing drawer for a program called ecology |
-| this packet | `RELATES_TO` | Thread `feedback` | No authored essay relationship exists, and this packet must not create one |
+Scope:
+  The same invented trial.
 
-## Review record
+Limitations:
+  The note is invented, so the disagreement demonstrates the review rule and not a result.
 
-Checklist:
+Contradictions:
+  S1.
 
-- Stances are separate. S1 and S2 are hypotheses. S3 is an interpretation and was refused.
-- S1 and S2 have no findable source, so they cannot become established evidence.
-- The contradiction is named. Neither note replaces the other.
-- Every proposed id already exists. None was created for this packet.
-- The Living World can hold an established mechanism or an emerging research claim. It cannot hold an unsourced fictional trial.
-- The packet asks the site to conclude more than any source concludes. That alone is grounds to decline.
+Competing explanations:
+  Temperature, rather than day length, may be what the two notes fail to separate.
 
-**Outcome:** declined. Nothing is written into The Celestial Terrain, the Atlas, the Spiral, The Text, the journal, search, or the sitemap. The external workspace, were this real, would keep both notes and the contradiction. Living Terrain would not.
+Evidence assessment:
+  No findable source. Two unsourced notes do not adjudicate each other.
+
+Proposed public wording:
+```
+
+```text
+Claim id: S3
+Epistemic classification: interpretation
+
+Statement:
+  A reviewer might want to say that the notes confirm the Greenwich daylight figure
+  governs living bodies.
+
+Scope:
+  This sentence is the temptation being refused.
+
+Limitations:
+  A calculated day length is not a cause.
+
+Contradictions:
+  The celestial daylight claim is a calculation for a named place and date.
+  This packet must not restate that calculation as biology.
+
+Competing explanations:
+  The daylight figure can remain a measured length of day and say nothing about a body.
+
+Evidence assessment:
+  An invented trial does not support the interpretation.
+
+Proposed public wording:
+```
+
+Personal reflection: a sentence about feeling slower in December was imagined for the exercise and withheld. It is not written here.
+
+### Sources
+
+```text
+| Source id | Citation | Locator | Provenance | Supports | Does not support |
+| none | The cited notes do not exist. | — | — | — | any public claim |
+```
+
+## Destination
+
+```text
+Destination: none
+
+That destination's own evidence word:
+
+Existing identifiers:
+  The celestial daylight claim and Territory r1-living-systems were named in revision 1
+  and were not accepted. They are not proposed again in revision 2.
+```
+
+## Canonical relationship
+
+```text
+Requires separate approval: yes
+
+Proposed bond, if yes:
+  From: synthetic-photoperiod-001
+  Relation type: RELATES_TO
+  To: the celestial daylight claim for a named place and date
+  Rationale: Revision 1 asked whether an invented trial confirms that calculation.
+
+Bond decision: declined
+```
+
+The decline is recorded here and is not entered in `SUGGESTED_RELATIONS` or `CANONICAL_RELATIONS`.
+
+## Editorial decision
+
+```text
+Decision: declined
+Exact wording approved: none
+Approved claim ids: none
+Decided by: review fixture
+Date: 2026-12-11
+Notes for the next revision:
+  A later revision may keep S1 and S2 as workspace hypotheses.
+  It may not reuse the revision 1 decline as if it had been approved.
+```
+
+## Previous revision
+
+Revision 1, 2026-12-10, left as decided. Status: declined. Exact wording approved: none.
+
+Revision 1 also refused pointers to Territory `r1-living-systems` and Thread `feedback`. Those refusals remain part of revision 1. Revision 2 does not delete them and does not grant them.

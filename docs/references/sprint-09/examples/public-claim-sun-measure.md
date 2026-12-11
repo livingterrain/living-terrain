@@ -1,46 +1,109 @@
 # Existing public claim — the Sun as a star
 
-**This file is a review fixture.** It describes a claim that is already public. It does not add a claim, a source, or a relationship.
+**Fixture.** This reads a claim that is already public. It adds no sentence, source, or bond. The form matches `HANDOFF_TEMPLATE.md`, as revision 1, already carried out.
 
-The claim was written in Sprint 08.2 and released with Sprint 08.3. It is the worked example of a handoff that has already crossed into a destination.
+```text
+Submission id: public-sun-measure
+Current revision: 1
+Revision date: 2026-12-08
+Status of this revision: approved
+```
 
-## Where it lives
+The date is the Sprint 08.2 authoring of the claim. The public release was Sprint 08.3.
 
-| Item | Value |
-|---|---|
-| Instrument | The Celestial Terrain, Instrument 02 |
-| File | `lib/observatory/celestial-terrain/folios.ts` |
-| Claim id | `sun-measure` |
-| Title | The Sun as a star |
-| Kind | `astronomical-measure` |
-| Public perspective | The Measured Sky |
-| Source id | `nasa-sun` |
-| Citation | Dr. David R. Williams, NASA Goddard Space Flight Center, planetary fact sheet |
-| Locator | https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html |
+## Revision history
 
-The lead states the fact-sheet figures: spectral type G2 V, volumetric mean radius 695,700 km, mass 332,900 times the Earth’s, effective temperature 5,772 K, mean distance 149.6 million km, light-time about 499 seconds. The statement underneath says these are the sheet’s published figures, not a longitude calculated for the selected date. The plate’s longitude is a separate, calculated quantity.
+```text
+| Revision | Date | What changed | Decision | Exact wording approved | Decided by |
+| 1 | 2026-12-08 | Fact-sheet figures entered The Measured Sky, apart from the calculated longitude. | approved | The lead in sun-measure | Sprint 08.2 review |
+```
 
-## How the five stances fall out
+## Origin
 
-| Stance | What this claim does |
-|---|---|
-| Observation | The sheet’s figures are reported as published measures. They are not a new measurement made for the site. |
-| Established evidence | The kind is astronomical measure, which this instrument keeps apart from a mechanism and from a symbol. |
-| Interpretation | Not this claim. Ptolemy’s powers of the planets are a different claim, kind `symbolic`, in The Interpreted Sky. |
-| Hypothesis | Not this claim. The sunspot period is another fact-sheet mean, in `sun-cycles`, and the lead says it is not the interval from the selected date. |
-| Personal reflection | None. Author observations are not rendered. |
+```text
+Research program: not a Research Institute dossier
+Question: What published measures describe the Sun, apart from the longitude calculated for a selected date?
 
-## What approval already did, and what it did not do
+Workspace record:
+  None. The source is the public NASA fact sheet already cited in the instrument.
+```
 
-The public wording sits in the folio the instrument already renders. Evidence and reasoning holds the qualification and the citation. The kind label is the classification.
+## Claims
 
-This claim is not a canonical object. The registry’s `EVIDENCE` type is an Atlas evidence-pack pointer, and there are 11 of those. `sun-measure` is not one of them. No `CANONICAL_RELATIONS` row was added for the Sun, the fact sheet, or a Territory. The Evolutionary Spiral model still has no inferred bonds. The Living World was not asked to treat the solar radius as a biological cause.
+```text
+Claim id: sun-measure
+Epistemic classification: established evidence
 
-## If the same claim arrived as a packet today
+Statement:
+  The Sun is a G2 V star. The fact sheet gives a volumetric mean radius of 695,700 km,
+  a mass 332,900 times the Earth’s, and an effective temperature of 5,772 K.
+  The mean distance from Earth is 149.6 million km, a light-time of about 499 seconds.
 
-**Packet status:** approved, and already carried out  
-**Destination:** Celestial Terrain, The Measured Sky, kind `astronomical-measure`  
-**Proposed canonical bond:** none  
-**Personal material:** none to withhold
+Scope:
+  The NASA fact sheet’s published figures. Not the longitude on the plate.
 
-A later packet could contradict or revise a figure only by naming `sun-measure`, citing the sheet or a successor a reader can find, and waiting for a person to change the public wording. Until then the published figures and the qualification stay as they are.
+Limitations:
+  These are not calculated from the selected date. The light-time follows from the mean
+  distance at the speed of light.
+
+Contradictions:
+  None recorded.
+
+Competing explanations:
+  A symbolic reading of the Sun’s powers lives in a different claim, kind symbolic,
+  and is not this one.
+
+Evidence assessment:
+  The sheet is the source of the figures. The instrument labels the claim
+  astronomical-measure so it is not read as a mechanism or a symbol.
+
+Proposed public wording:
+  The lead and statement already published for sun-measure.
+```
+
+### Sources
+
+```text
+| Source id | Citation | Locator | Provenance | Supports | Does not support |
+| nasa-sun | Dr. David R. Williams, NASA Goddard Space Flight Center, planetary fact sheet | https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html | primary | the figures in the lead | the plate’s longitude; a biological effect |
+```
+
+## Destination
+
+```text
+Destination: Celestial Terrain
+
+That destination's own evidence word: astronomical-measure
+
+Existing identifiers:
+  Claim id sun-measure in lib/observatory/celestial-terrain/folios.ts
+  Public perspective: The Measured Sky
+  No canonical object id. This claim is not one of the 11 EVIDENCE rows.
+```
+
+## Canonical relationship
+
+```text
+Requires separate approval: no
+
+Proposed bond, if yes:
+
+Bond decision: not requested
+```
+
+No row was added to `CANONICAL_RELATIONS`. The Evolutionary Spiral still has no inferred bond to this claim.
+
+## Editorial decision
+
+```text
+Decision: approved
+Exact wording approved:
+  The lead and the qualifying statement now in the folio for sun-measure.
+Approved claim ids: sun-measure
+Decided by: Sprint 08.2 creative review, released in Sprint 08.3
+Date: 2026-12-08
+Notes for the next revision:
+  A later revision names sun-measure, cites the sheet or a successor a reader can find,
+  and waits for a new approval before the public wording changes.
+  This row stays.
+```

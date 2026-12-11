@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-11 (Sprint 09.0 approved; production remains Sprint 08.3)  
+**Last updated:** 2026-12-11 (Sprint 09.1 ready for review; production remains Sprint 08.3)  
 **Production:** `main` @ Sprint 08.3 (`5a78021`, instrument `5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
-**Report:** `docs/references/sprint-08/SPRINT_08_3.md`. Sprint 09.0: `docs/references/sprint-09/SPRINT_09_0.md`.
+**Report:** `docs/references/sprint-08/SPRINT_08_3.md`. Sprint 09: `docs/references/sprint-09/`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -183,7 +183,15 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 **Evidence:** `docs/references/sprint-09/SPRINT_09_0.md` on `feature/living-research-sprint09`, from production `5a78021`. Decision A32.  
 **Includes:** The audit, the handoff packet, and the approved resolutions: the Research Institute workspace, a Git boundary for private and withheld research, cross-instrument contradictions that keep each evidence language, and Living Body remaining closed.  
-**Not included:** The handoff template (Sprint 09.1), public pages, new canonical relations, a dashboard, Visual Maps, a Living Body merge, planetary studies, production.
+**Not included:** Public pages, new canonical relations, a dashboard, Visual Maps, a Living Body merge, planetary studies, production.
+
+---
+
+### M20 — Sprint 09.1 research handoff · **Ready for review**
+
+**Evidence:** `docs/references/sprint-09/SPRINT_09_1.md` and `HANDOFF_TEMPLATE.md` on `feature/living-research-sprint09`, after checkpoint `e9a4ddd`.  
+**Includes:** A portable blank template, a synthetic revision that keeps its earlier decline, and the transfer steps a person follows before any public file changes.  
+**Not included:** Sprint 09.2, imported research, automated publishing, a database or dashboard, interface changes, production.
 
 ---
 
