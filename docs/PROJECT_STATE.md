@@ -1,19 +1,23 @@
 # Living Terrain — Project State
 
-**Last updated:** 2026-12-11 (Sprint 09.2 preview — not production)  
+**Last updated:** 2026-12-15 (Sprint 09.2 production release)  
 **Discipline:** Prefer **Verified**. Mark **Inferred** and **Unresolved** explicitly.
 
-### Sprint 09.2 — The Human Biological Night (preview)
+### Sprint 09.2 — The Human Biological Night (shipped 2026-12-15)
 
 | Item | Value |
 |---|---|
-| Branch | `feature/living-research-sprint09` |
+| Release commit | `4c805f9` on `main` |
 | Implementation | `84d5a44`, after the 09.1 checkpoint `86c9c21` |
-| Preview | https://living-terrain-acwm78e61-living-terrain.vercel.app/observatory/celestial-terrain |
-| Vercel | `dpl_39n6QPv33BkZXX66sjFVKWcEsqtV` · Preview · Ready. Not production. |
+| Reviewed checkpoint | `checkpoint/sprint-09.2-human-biological-night` → `4b2b3eb` |
+| Live URL | https://chelseathacker.com/observatory/celestial-terrain |
+| Vercel deployment | `dpl_2rZpNLTpZGCbusgAfMK3f2R1XJbY` · `living-terrain-4k0eport2-living-terrain.vercel.app` (Ready; aliased to production). Commit `4c805f9`. |
+| Rollback | `checkpoint/pre-sprint-09.2-prod` → `b1f26a3` (pushed). That was production deployment `dpl_GoRYyC6GEyNbkd9xjsb1mCQeEt3P`. |
+| Earlier rollback | `checkpoint/pre-sprint-08-prod` → `b8d6f7b`, unchanged |
 | Placement | The Living World, inside Circadian timekeeping. The clock stays an established mechanism. The Colorado study is emerging research. |
 | Report | `docs/references/sprint-09/SPRINT_09_2.md` |
-| Not done | Production, a canonical bond, the private handoff |
+| Kept | The December 13 published-essay sync. Canonical registry 175 / 71. Private research stays out of Git. |
+| Not done | A canonical bond, the private handoff, Sprint 09.3 |
 
 ### Sprint 09.1 — Research handoff template (review)
 
@@ -24,16 +28,16 @@
 | Template | `docs/references/sprint-09/HANDOFF_TEMPLATE.md` |
 | Transfer | `docs/references/sprint-09/SPRINT_09_1.md` |
 | Examples | Synthetic declined revision; the already-public Sun claim read through the same form |
-| Status | Ready for review before Sprint 09.2. No public change. Not deployed. |
+| Status | Template is on `main` with the 09.2 release. No automated publishing. |
 
 ### Sprint 09.0 — Living Research Architecture (approved 2026-12-11)
 
 | Item | Value |
 |---|---|
 | Branch | `feature/living-research-sprint09` from production `5a78021` |
-| Production checkpoint | unchanged. `checkpoint/pre-sprint-08-prod` → `b8d6f7b` |
+| Production checkpoint | `checkpoint/pre-sprint-08-prod` → `b8d6f7b`, unchanged |
 | Decision | A32. The workspace is the Living Terrain Research Institute in ChatGPT. Private and withheld research stay out of Git. |
-| Status | Approved architecture. No public change. Not deployed. |
+| Status | Approved architecture. The record is on `main` with the 09.2 release. No public interface was added. |
 | Checkpoint | `e9a4ddd` |
 | Report | `docs/references/sprint-09/SPRINT_09_0.md` |
 | Not done | A public interface, Visual Maps, Living Body as a destination, planetary studies, production |

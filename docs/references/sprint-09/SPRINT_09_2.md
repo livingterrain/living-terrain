@@ -1,14 +1,16 @@
 # Sprint 09.2 — The Human Biological Night
 
-**Status:** Preview for review. Not production.  
-**Branch:** `feature/living-research-sprint09`  
-**Continues from:** `86c9c21`  
+**Status:** Released 2026-12-15.  
+**Release commit:** `4c805f9` on `main` — Keep the published essay sync with the reviewed circadian study.  
 **Implementation:** `84d5a44`  
-**Preview:** https://living-terrain-acwm78e61-living-terrain.vercel.app/observatory/celestial-terrain  
-**Deployment:** `dpl_39n6QPv33BkZXX66sjFVKWcEsqtV` · Preview · Ready  
-**Branch alias:** https://living-terrain-git-feature-living-researc-affa89-living-terrain.vercel.app/observatory/celestial-terrain  
-**Production checkpoint:** `checkpoint/pre-sprint-08-prod` remains `b8d6f7b`. Nothing was deployed to chelseathacker.com.  
-**Date:** 2026-12-11
+**Reviewed checkpoint:** `checkpoint/sprint-09.2-human-biological-night` → `4b2b3eb` (pushed)  
+**Production:** https://chelseathacker.com/observatory/celestial-terrain  
+**Deployment:** `dpl_2rZpNLTpZGCbusgAfMK3f2R1XJbY` · Ready · production · https://living-terrain-4k0eport2-living-terrain.vercel.app  
+**Aliases:** https://chelseathacker.com · https://living-terrain.vercel.app  
+**Rollback for this release:** `checkpoint/pre-sprint-09.2-prod` → `b1f26a3` (pushed). That commit is the production deployment `dpl_GoRYyC6GEyNbkd9xjsb1mCQeEt3P`, the published-essay sync that was live before this release.  
+**Earlier rollback, unchanged:** `checkpoint/pre-sprint-08-prod` → `b8d6f7b`  
+**Preview that was reviewed:** https://living-terrain-dyurjmopx-living-terrain.vercel.app/observatory/celestial-terrain · `dpl_2FJFnELHUNJK1bcJa7mJ7tikntfD` · commit `4b2b3eb`  
+**Date:** 2026-12-15
 
 The private handoff stays in the Living Terrain Research Institute. Only the approved public wording, its limitations, and the published citation were written into the instrument.
 
@@ -24,12 +26,15 @@ The Human Biological Night is an emerging-research example inside that disclosur
 
 | Check | Result |
 |---|---|
-| `npx tsc --noEmit` | Pass |
+| `npx tsc --noEmit` | Pass, on the release commit before it was pushed |
 | `npm run lint` | Pass, with the existing warnings outside this change |
-| `npm run build` | Pass. Canonical 175 objects / 71 relations. Evolutionary Spiral pass. Celestial calculations pass. |
-| Local browser | Desktop and a 390-wide viewport. The Living World opens Circadian timekeeping as Established mechanism. Inside it, The Human Biological Night is Emerging research, with the approved sentence, the five-adult limitation, and the DOI. |
-| Preview | The same disclosure on the deployment above. Date on the preview was 2026-12-11 at local noon, Greenwich. |
+| `npm run build` | Pass. Canonical 175 objects / 71 relations, validation issues 0. Evolutionary Spiral pass. Celestial calculations pass. |
+| `npm run test:threads` | Pass |
+| Preview review | The Living World opened Circadian timekeeping as Established mechanism. Inside it, The Human Biological Night was Emerging research. |
+| Production | https://chelseathacker.com/observatory/celestial-terrain on 2026-12-15. Date `2026-12-15`, clock `12:00`, Royal Observatory, Greenwich. Circadian timekeeping remains Established mechanism, with the fruit-fly clock sentence and the Nobel source. The Human Biological Night is Emerging research, with the approved winter-light sentence, the five-adult limitation, and the Stothard et al. 2017 DOI. |
+
+The December 13 essay sync on `main` (`b1f26a3`) was kept. It changes only `data/publications/substack-posts.json`. No other instrument was edited for this release.
 
 ## Not done
 
-No production deployment. No private packet in Git. No new planetary study, no Atlas edit, no Living Body work.
+No private packet in Git. No canonical object or relation. No Atlas edit. No Living Body work. No new planetary study. Sprint 09.3 was not started.

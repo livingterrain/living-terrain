@@ -2,9 +2,9 @@
 
 **Role:** Implementation milestones for agents and collaborators.  
 **Not:** The writing/editorial roadmap (`LIVING_TERRAIN_ROADMAP.md`).  
-**Last updated:** 2026-12-11 (Sprint 09.2 preview; production remains Sprint 08.3)  
-**Production:** `main` @ Sprint 08.3 (`5a78021`, instrument `5916b93`); rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`).  
-**Report:** `docs/references/sprint-08/SPRINT_08_3.md`. Sprint 09: `docs/references/sprint-09/`.
+**Last updated:** 2026-12-15 (Sprint 09.2 production release)  
+**Production:** `main` @ `4c805f9` (study `84d5a44`); rollback `checkpoint/pre-sprint-09.2-prod` (`b1f26a3`). Earlier rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`) is unchanged.  
+**Report:** `docs/references/sprint-09/SPRINT_09_2.md`. Prior production report: `docs/references/sprint-08/SPRINT_08_3.md`.
 
 Status labels: **Done** · **Ready** (scoped enough to execute after approval) · **Blocked** (needs human decision/assets) · **Deferred** (explicitly postponed)
 
@@ -195,11 +195,11 @@ After Chelsea/integration review: merge `sprint01/engineering-integrity` and `sp
 
 ---
 
-### M21 — Sprint 09.2 first public research wording · **Ready for review** (preview, not production)
+### M21 — Sprint 09.2 first public research wording · **Done** (production 2026-12-15)
 
-**Evidence:** `docs/references/sprint-09/SPRINT_09_2.md`. Commit `84d5a44`. Preview `dpl_39n6QPv33BkZXX66sjFVKWcEsqtV`.  
+**Evidence:** `docs/references/sprint-09/SPRINT_09_2.md`. Release `4c805f9`. Deployment `dpl_2rZpNLTpZGCbusgAfMK3f2R1XJbY`. Rollback `checkpoint/pre-sprint-09.2-prod` (`b1f26a3`). Reviewed checkpoint `4b2b3eb`. Study commit `84d5a44`.  
 **Includes:** The approved Colorado winter-light sentence inside the existing circadian disclosure, classified as emerging research, with the study’s limitations and citation.  
-**Not included:** Production, canonical objects or relations, Atlas changes, the private handoff.
+**Not included:** Canonical objects or relations, Atlas changes, the private handoff, Sprint 09.3.
 
 ---
 

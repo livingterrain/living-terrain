@@ -1,6 +1,6 @@
 # Living Terrain — Decisions Log
 
-**Last updated:** 2026-12-11 (Sprint 09.0 approval, A32)  
+**Last updated:** 2026-12-15 (Sprint 09.2 production release)  
 **Rule:** Record **human** decisions and explicit freezes. Do not invent decisions.  
 **Labels:** Accepted · Deferred · Open · Rejected
 
@@ -189,7 +189,7 @@ The 72-item `mediumOnlyRepublicationQueue` is an editorial review queue, not a v
 Foundation exists (Phase 2.1 retint + existing Observatory surfaces). Further redesign needs an approved brief.
 
 ### O6 — Push / production promotion
-**Updated 2026-12-10 (Sprint 08.3):** Production `main` @ `5916b93` on https://chelseathacker.com. Deployment `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F`. Rollback tag: `checkpoint/pre-sprint-08-prod` (`b8d6f7b`), pushed. Prior: Sprint 07 records `671ffaf` / `dpl_BEZaYzXdpem7MuejbC7oeAamsum7`; the deployment live immediately before 08.3 was the docs commit `b8d6f7b` / `dpl_6b2YTiy9GpqrNVXVyV8YuMCgprqk`. Tag `checkpoint/pre-sprint-07-prod` (`c7d9590`). Sprint 05.1 @ `d40ce92`; tag `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Sprint 04.1 @ `f638d77`; tag `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
+**Updated 2026-12-15 (Sprint 09.2):** Production `main` @ `4c805f9` on https://chelseathacker.com. Deployment `dpl_2rZpNLTpZGCbusgAfMK3f2R1XJbY`. Rollback tag: `checkpoint/pre-sprint-09.2-prod` (`b1f26a3`), pushed. That commit was the published-essay sync, deployment `dpl_GoRYyC6GEyNbkd9xjsb1mCQeEt3P`. Earlier rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`) was not moved. Prior: Sprint 08.3 records `5916b93` / `dpl_Bzwc5bKFRgk3fFK5dfGJXGTaaB9F`. Tag `checkpoint/pre-sprint-07-prod` (`c7d9590`). Sprint 05.1 @ `d40ce92`; tag `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Sprint 04.1 @ `f638d77`; tag `checkpoint/pre-sanctuary-04.1-prod` (`4e52c87`). Future pushes/deploys still require explicit ask.
 
 ### O7 — Refresh stale corpus counts in canon prose
 **Source:** Sprint 01 Agent C.  
@@ -209,7 +209,7 @@ Approve, revise, or reject inferred items before agents treat them as normative.
 
 ### O11 — Living Sanctuary production adoption
 **Source:** Chelsea-approved references + Sprint 02–05.1.  
-**Updated (2026-12-10 Sprint 08.3 deploy):** Sanctuary through Sprint 08.3 is live on production `main` @ `5916b93`. Rollback: `checkpoint/pre-sprint-08-prod` (`b8d6f7b`). Prior production rollback: `checkpoint/pre-sprint-07-prod` (`c7d9590`); Sprint 05.1 @ `d40ce92`, rollback `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Phase 2.3 remains recoverable via older tags/branches.  
+**Updated (2026-12-15 Sprint 09.2 deploy):** Sanctuary through Sprint 09.2 is live on production `main` @ `4c805f9`. Rollback: `checkpoint/pre-sprint-09.2-prod` (`b1f26a3`). Earlier rollback `checkpoint/pre-sprint-08-prod` (`b8d6f7b`) remains. Prior production rollback: `checkpoint/pre-sprint-07-prod` (`c7d9590`); Sprint 05.1 @ `d40ce92`, rollback `checkpoint/pre-sanctuary-05.1-prod` (`fe64e72`). Phase 2.3 remains recoverable via older tags/branches.  
 Still open: whether to retire alternate experimental presentations/branches; territory plate acceptance (O14).
 
 ### O12 — Further Sanctuary chrome (residual rooms)
